@@ -1,0 +1,6 @@
+Original source: https://github.com/ChetanMadan/LQ-Adapter
+Resolved source: https://github.com/ChetanMadan/LQ-Adapter
+Imported upstream SHA: dea3372a788cf0936d189d21c67dd004c14a1111
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
