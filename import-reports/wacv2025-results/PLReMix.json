@@ -1,0 +1,300 @@
+{
+  "folder": "PLReMix",
+  "repo": "lxysl/PLReMix",
+  "resolved_repo": "lxysl/PLReMix",
+  "status": "imported",
+  "upstream_commit": "b0c4ec373068705e5eba63202341738617a56711",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "33c42803fa75b54971348dfa1f9e0b5460b9224bdbe7a69dff834490fc4f2ba9",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 46,
+  "code_file_count": 24,
+  "source_bytes": 5961050,
+  "example_file": "train.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "4c284f7ac77eca068218f1783e96c121571ddf96",
+      "mode": "100644",
+      "bytes": 14717
+    },
+    {
+      "path": "LICENSE",
+      "sha": "9ba5f83be10f3f7ebde91f6ffdad95fe41338996",
+      "mode": "100644",
+      "bytes": 1061
+    },
+    {
+      "path": "data/asymmetric_noise.py",
+      "sha": "734038d76a2898b964748e8655319ca000175a5f",
+      "mode": "100644",
+      "bytes": 8726
+    },
+    {
+      "path": "data/auto_augment.py",
+      "sha": "8e664a3e800552a8f480547c846a7874928a3373",
+      "mode": "100644",
+      "bytes": 11505
+    },
+    {
+      "path": "data/cifar.py",
+      "sha": "8b9352d3f8ad837cd0e870a3706f2ac5ce337c09",
+      "mode": "100644",
+      "bytes": 8073
+    },
+    {
+      "path": "data/clothing1m.py",
+      "sha": "a836328b1a04ed438b173f534d05f3d908f7f368",
+      "mode": "100644",
+      "bytes": 7201
+    },
+    {
+      "path": "data/custom_dataset.py",
+      "sha": "87b4e4d220156841098694df328b258ee1b2ca69",
+      "mode": "100644",
+      "bytes": 5026
+    },
+    {
+      "path": "data/data_loader.py",
+      "sha": "ed6a8fc2449e5168594dc48e84ca86f3ee4d2e4e",
+      "mode": "100644",
+      "bytes": 17921
+    },
+    {
+      "path": "data/noise_file/cifar10/0.20.json",
+      "sha": "4ad9541e14b1df084ef672ac00d140e25eb4497a",
+      "mode": "100755",
+      "bytes": 150000
+    },
+    {
+      "path": "data/noise_file/cifar10/0.40_asym.json",
+      "sha": "828955fda7d547e9a533146484eb43b8d877b111",
+      "mode": "100755",
+      "bytes": 150000
+    },
+    {
+      "path": "data/noise_file/cifar10/0.50.json",
+      "sha": "fc7fd82b5a0525a1c989aa9a3dec01e0fe2256a5",
+      "mode": "100755",
+      "bytes": 150000
+    },
+    {
+      "path": "data/noise_file/cifar10/0.80.json",
+      "sha": "12794aa23b843cc3d1fbf28881355f8464bd12e4",
+      "mode": "100755",
+      "bytes": 150000
+    },
+    {
+      "path": "data/noise_file/cifar10/0.90.json",
+      "sha": "b39aeee13dfa5c63e87b6797ced5550bea3f9239",
+      "mode": "100755",
+      "bytes": 150000
+    },
+    {
+      "path": "data/noise_file/cifar100/0.20.json",
+      "sha": "783d82b75d2f7a8f9e1145af35954506d5f44835",
+      "mode": "100755",
+      "bytes": 194991
+    },
+    {
+      "path": "data/noise_file/cifar100/0.40_asym.json",
+      "sha": "b14d75a902826dea0d3c3230c484a5e5e19e8456",
+      "mode": "100755",
+      "bytes": 195000
+    },
+    {
+      "path": "data/noise_file/cifar100/0.50.json",
+      "sha": "302ce0096c767d3504eeeef9ada17c6bc3a93344",
+      "mode": "100755",
+      "bytes": 194966
+    },
+    {
+      "path": "data/noise_file/cifar100/0.80.json",
+      "sha": "efb51ccb54a77269d90879238227c9e48c340013",
+      "mode": "100755",
+      "bytes": 194893
+    },
+    {
+      "path": "data/noise_file/cifar100/0.90.json",
+      "sha": "a71bee46da9fffc7e7e59fe842deade68966c59e",
+      "mode": "100755",
+      "bytes": 194904
+    },
+    {
+      "path": "data/noise_file/tinyimagenet/0.00.json",
+      "sha": "7596fc8658e22130e4583e8fc2351dd9d5446572",
+      "mode": "100755",
+      "bytes": 445000
+    },
+    {
+      "path": "data/noise_file/tinyimagenet/0.20.json",
+      "sha": "a9e60e77bf6fdcd0f0b9614b12f2f8670719a2ea",
+      "mode": "100755",
+      "bytes": 445107
+    },
+    {
+      "path": "data/noise_file/tinyimagenet/0.40.json",
+      "sha": "0269f24dba83525a9b56d59f4d3600f626ca1d82",
+      "mode": "100755",
+      "bytes": 445272
+    },
+    {
+      "path": "data/noise_file/tinyimagenet/0.45_asym.json",
+      "sha": "56e6f269000ec846912bad202b34f41d978f5835",
+      "mode": "100755",
+      "bytes": 444998
+    },
+    {
+      "path": "data/noise_file/tinyimagenet/0.50.json",
+      "sha": "f25d56028af95fc3311257f67d7ad7702adb0a54",
+      "mode": "100755",
+      "bytes": 445136
+    },
+    {
+      "path": "data/noise_file/tinyimagenet/0.60.json",
+      "sha": "62bcc1b7bdf6d237a83ba7b6222fba43e1f5f1ac",
+      "mode": "100755",
+      "bytes": 445202
+    },
+    {
+      "path": "data/noise_file/tinyimagenet/0.80.json",
+      "sha": "14237551098db6ae1666044af773ee97ca2a2fa9",
+      "mode": "100755",
+      "bytes": 445360
+    },
+    {
+      "path": "data/prepare_tiny_imagenet.sh",
+      "sha": "99881c001712f4bc75d09afd5c5ab18ca56966a2",
+      "mode": "100644",
+      "bytes": 694
+    },
+    {
+      "path": "data/rand_augment.py",
+      "sha": "09d2dfa3293e417187087b42bebe188877ef77c4",
+      "mode": "100644",
+      "bytes": 4166
+    },
+    {
+      "path": "data/rearrange.py",
+      "sha": "a5d25e8b03ee3725a5c7b5aee83e94eef8189eaa",
+      "mode": "100755",
+      "bytes": 1346
+    },
+    {
+      "path": "data/scan_augment.py",
+      "sha": "428bff749918e5fd7a92010b17271871ff6993a1",
+      "mode": "100644",
+      "bytes": 4196
+    },
+    {
+      "path": "data/tiny_imagenet.py",
+      "sha": "3df09ed0827b811c698ce312efa623ae92cb244a",
+      "mode": "100644",
+      "bytes": 5711
+    },
+    {
+      "path": "data/webvision.py",
+      "sha": "2c758a35b45f0317eb35783320ed50ce8ba61a89",
+      "mode": "100644",
+      "bytes": 6880
+    },
+    {
+      "path": "img/framework.png",
+      "sha": "08db3fa9ca16c96d8bf28b0166e9aca198315adc",
+      "mode": "100644",
+      "bytes": 890527
+    },
+    {
+      "path": "losses/losses.py",
+      "sha": "75b85d32422573e91737a4b3f8feed6c30609abc",
+      "mode": "100644",
+      "bytes": 8611
+    },
+    {
+      "path": "models/inception_resnet_v2.py",
+      "sha": "1d86380abfa63ff9f36e573c92c9355a69225938",
+      "mode": "100644",
+      "bytes": 9486
+    },
+    {
+      "path": "models/model.py",
+      "sha": "00100cb933c03558208d48dc0af795439405de01",
+      "mode": "100644",
+      "bytes": 3776
+    },
+    {
+      "path": "models/model_loader.py",
+      "sha": "5dea40303d7bc669ec146c788091b05d3dbb9a6b",
+      "mode": "100644",
+      "bytes": 1012
+    },
+    {
+      "path": "models/resnet.py",
+      "sha": "15fca5cea614e8e7ee755f48a454ebb5f2a5c87f",
+      "mode": "100644",
+      "bytes": 6373
+    },
+    {
+      "path": "readme.md",
+      "sha": "3e2c37310052299c0e3289294b7195c4a847578a",
+      "mode": "100644",
+      "bytes": 7249
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "b470d73e75c367f37c88b0bcc59a3edaedcff3e1",
+      "mode": "100644",
+      "bytes": 48
+    },
+    {
+      "path": "train.py",
+      "sha": "ea3c2a619bd35a3e03c39e8aecfab7107887b4da",
+      "mode": "100644",
+      "bytes": 10007
+    },
+    {
+      "path": "train_clothing1m.py",
+      "sha": "1c8a46e752bbb3c6572494a25c3b7b9448ac8a1f",
+      "mode": "100644",
+      "bytes": 10105
+    },
+    {
+      "path": "train_webvision.py",
+      "sha": "68229ba19c4b325a30f9292c78f542d852932fb5",
+      "mode": "100644",
+      "bytes": 10458
+    },
+    {
+      "path": "utils/common_utils.py",
+      "sha": "6d079cbe45a4203e6c71381ce47deaecb5984890",
+      "mode": "100644",
+      "bytes": 2088
+    },
+    {
+      "path": "utils/train_utils.py",
+      "sha": "0648061489230d0e4c34bcf0f77858316403e210",
+      "mode": "100644",
+      "bytes": 20495
+    },
+    {
+      "path": "utils/train_utils_clothing1m.py",
+      "sha": "2c6da9c5b5575410802f966259a7baaed2231155",
+      "mode": "100644",
+      "bytes": 21297
+    },
+    {
+      "path": "utils/train_utils_webvision.py",
+      "sha": "aff8e465914f31b43a9888b609849c40e6ff15fb",
+      "mode": "100644",
+      "bytes": 21466
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/lxysl/PLReMix
+Resolved source: https://github.com/lxysl/PLReMix
+Imported upstream SHA: b0c4ec373068705e5eba63202341738617a56711
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
