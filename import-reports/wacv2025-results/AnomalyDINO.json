@@ -1,0 +1,144 @@
+{
+  "folder": "AnomalyDINO",
+  "repo": "dammsi/AnomalyDINO",
+  "resolved_repo": "dammsi/AnomalyDINO",
+  "status": "imported",
+  "upstream_commit": "dd35b0f1f6ff6146d196fe4efd3457a58ebcb1e0",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "19a0cecab697e7283ea09301d7acbe09c9feb624fbd708894ecb7c26364447e5",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 20,
+  "code_file_count": 15,
+  "source_bytes": 2032872,
+  "example_file": "run_anomalydino.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "8bdfc43bd75f36fcff9c05a74ea5b617e1d44709",
+      "mode": "100644",
+      "bytes": 179
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "c34642ef81509f9b4547a7211bcde44eb56b5455",
+      "mode": "100644",
+      "bytes": 8390
+    },
+    {
+      "path": "demo_AnomalyDINO.ipynb",
+      "sha": "2961d57284ab450f6161cfc46e9773d72ec56fd0",
+      "mode": "100644",
+      "bytes": 1599549
+    },
+    {
+      "path": "media/AnomalyDINO.png",
+      "sha": "e215514a373dbdeaaa02ade11210db84bb7b84a3",
+      "mode": "100644",
+      "bytes": 302943
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "1d14c96c9f659d3c907a1d780aebfc5d4e966463",
+      "mode": "100644",
+      "bytes": 379
+    },
+    {
+      "path": "run_anomalydino.py",
+      "sha": "0f0626df6f0e8ee1a3efffce7d3c3ff9078ca13d",
+      "mode": "100644",
+      "bytes": 12957
+    },
+    {
+      "path": "run_anomalydino_batched.py",
+      "sha": "97dd3698ac90512b1da4e708bceef9e06e824a32",
+      "mode": "100644",
+      "bytes": 11187
+    },
+    {
+      "path": "src/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/backbones.py",
+      "sha": "fa0ccee2beadb5756a3dc70b0f9ff38e61df3b41",
+      "mode": "100644",
+      "bytes": 11950
+    },
+    {
+      "path": "src/detection.py",
+      "sha": "bf2f2278e1f7e09d813a04659de39558048459bc",
+      "mode": "100644",
+      "bytes": 11231
+    },
+    {
+      "path": "src/post_eval.py",
+      "sha": "7887b6c9b726b63289c12a2898ee74438204e90d",
+      "mode": "100644",
+      "bytes": 23430
+    },
+    {
+      "path": "src/utils.py",
+      "sha": "749d4fb7dd44d8a60f23eb4b8f2a5ace5bb7a7a3",
+      "mode": "100644",
+      "bytes": 11677
+    },
+    {
+      "path": "src/visualize.py",
+      "sha": "272cacc06709737b890f2ac9f4663849629858d6",
+      "mode": "100644",
+      "bytes": 3790
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha": "102d30e29270d42be17a290b26f56e8dfa91def9",
+      "mode": "100644",
+      "bytes": 2455
+    },
+    {
+      "path": "tests/test_args.py",
+      "sha": "03ca7f8ae1b7fcde6a3254b78c33f9db4c18f59a",
+      "mode": "100644",
+      "bytes": 2103
+    },
+    {
+      "path": "tests/test_backbones.py",
+      "sha": "6af4d09761e470882d717672fa2c4409b9ac78c7",
+      "mode": "100644",
+      "bytes": 6900
+    },
+    {
+      "path": "tests/test_detection.py",
+      "sha": "5824dc8eac4541d0a3975dd43346a95dd4e6c0e7",
+      "mode": "100644",
+      "bytes": 4204
+    },
+    {
+      "path": "tests/test_post_eval.py",
+      "sha": "75be611818b67e140d20aee137a6bba5aaceba35",
+      "mode": "100644",
+      "bytes": 4509
+    },
+    {
+      "path": "tests/test_utils.py",
+      "sha": "ee5c3a897d5e50af14fd56d5a9d1f34232a0e5fb",
+      "mode": "100644",
+      "bytes": 3682
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

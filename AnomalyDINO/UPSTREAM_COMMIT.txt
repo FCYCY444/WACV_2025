@@ -1,0 +1,6 @@
+Original source: https://github.com/dammsi/AnomalyDINO
+Resolved source: https://github.com/dammsi/AnomalyDINO
+Imported upstream SHA: dd35b0f1f6ff6146d196fe4efd3457a58ebcb1e0
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
