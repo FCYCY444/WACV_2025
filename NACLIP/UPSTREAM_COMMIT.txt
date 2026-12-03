@@ -1,0 +1,6 @@
+Original source: https://github.com/sinahmr/NACLIP
+Resolved source: https://github.com/sinahmr/NACLIP
+Imported upstream SHA: 7f2bb0ab8389e270bae1c4750ffcfe161a73e42c
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

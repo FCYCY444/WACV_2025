@@ -1,0 +1,222 @@
+{
+  "folder": "NACLIP",
+  "repo": "sinahmr/NACLIP",
+  "resolved_repo": "sinahmr/NACLIP",
+  "status": "imported",
+  "upstream_commit": "7f2bb0ab8389e270bae1c4750ffcfe161a73e42c",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "d00798c945440d67026ba7e27cbf8291268f25cb074ae6bea30bcb4cb6ea1d61",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 33,
+  "code_file_count": 20,
+  "source_bytes": 2677220,
+  "example_file": "custom_datasets.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".assets/naclip-illustration.png",
+      "sha": "e314b4663b7c6562bf2f6af7988446dcda23c6cf",
+      "mode": "100644",
+      "bytes": 1237040
+    },
+    {
+      "path": ".gitignore",
+      "sha": "173ab88577a1ee822793a3020a02a7332d4e7941",
+      "mode": "100644",
+      "bytes": 3162
+    },
+    {
+      "path": "LICENSE",
+      "sha": "32d851d663838f0281f8d89a40a4fe9132512849",
+      "mode": "100644",
+      "bytes": 1070
+    },
+    {
+      "path": "README.md",
+      "sha": "a7517fe8ba6c0b4ae7972a992ba752dd600e7d0f",
+      "mode": "100644",
+      "bytes": 4872
+    },
+    {
+      "path": "clip/__init__.py",
+      "sha": "8ba4daf5f48dd91454429b4aa0c58dc752241c0b",
+      "mode": "100644",
+      "bytes": 41
+    },
+    {
+      "path": "clip/bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "clip/clip.py",
+      "sha": "f3ee756cfcee37876600f296c97feb1e2d788974",
+      "mode": "100644",
+      "bytes": 8386
+    },
+    {
+      "path": "clip/model.py",
+      "sha": "42f50b99ce7f664b6028b6998557a605bcc8da6f",
+      "mode": "100644",
+      "bytes": 16817
+    },
+    {
+      "path": "clip/simple_tokenizer.py",
+      "sha": "83a0934ad126da88d677eea6a739fbc70bb6b104",
+      "mode": "100644",
+      "bytes": 4723
+    },
+    {
+      "path": "configs/base_config.py",
+      "sha": "2c7808264f5ab0c7b2772bb78135d6d3ab273533",
+      "mode": "100644",
+      "bytes": 957
+    },
+    {
+      "path": "configs/cfg_ade20k.py",
+      "sha": "276932ecdf2acbe818712e7a280d8aa60061dc8c",
+      "mode": "100644",
+      "bytes": 750
+    },
+    {
+      "path": "configs/cfg_city_scapes.py",
+      "sha": "812e4e85aace16446cdbbbbfec8e5ad0dfc0b631",
+      "mode": "100644",
+      "bytes": 818
+    },
+    {
+      "path": "configs/cfg_coco_object.py",
+      "sha": "9d440deb6cc7315ad2ce012e40ff3e1096fd288a",
+      "mode": "100644",
+      "bytes": 877
+    },
+    {
+      "path": "configs/cfg_coco_stuff164k.py",
+      "sha": "5039ad23447af590795cfeceef07b7b2a5f0ede0",
+      "mode": "100644",
+      "bytes": 715
+    },
+    {
+      "path": "configs/cfg_context59.py",
+      "sha": "2bed77f621c7465e6bc03b8db79bcf07f223a1ba",
+      "mode": "100644",
+      "bytes": 803
+    },
+    {
+      "path": "configs/cfg_context60.py",
+      "sha": "b3535307bfe201f7a1d4ed35fcedfa6eab93037c",
+      "mode": "100644",
+      "bytes": 797
+    },
+    {
+      "path": "configs/cfg_voc20.py",
+      "sha": "1ddbcf12bea1af4b9fb7f9f7404c334ffd07660e",
+      "mode": "100644",
+      "bytes": 776
+    },
+    {
+      "path": "configs/cfg_voc21.py",
+      "sha": "0095b79b67196fe3d07b0f03063a3a7d3860ac97",
+      "mode": "100644",
+      "bytes": 792
+    },
+    {
+      "path": "configs/cls_ade20k.txt",
+      "sha": "dba5aa2ce0c703b9dbf07dea5ee5e5230c8b51d3",
+      "mode": "100644",
+      "bytes": 1103
+    },
+    {
+      "path": "configs/cls_city_scapes.txt",
+      "sha": "a1560efb268b4c8a52a68e41df402a4b33171d44",
+      "mode": "100644",
+      "bytes": 138
+    },
+    {
+      "path": "configs/cls_coco_object.txt",
+      "sha": "3fdfe261f558b6502f0d5bfe32fdcc466df808ed",
+      "mode": "100644",
+      "bytes": 911
+    },
+    {
+      "path": "configs/cls_coco_stuff.txt",
+      "sha": "b76c5a676308c9f328635938cf86f6fd27a985bb",
+      "mode": "100644",
+      "bytes": 1374
+    },
+    {
+      "path": "configs/cls_context59.txt",
+      "sha": "f9fb2a22f62cbd5a5a27cb2677636506fbbbc551",
+      "mode": "100644",
+      "bytes": 378
+    },
+    {
+      "path": "configs/cls_context60.txt",
+      "sha": "a6209938e2a6e57018af0ed6896176a7f1ace54f",
+      "mode": "100644",
+      "bytes": 390
+    },
+    {
+      "path": "configs/cls_voc20.txt",
+      "sha": "5f1ce8355a724fd73af74adc6022281da9542973",
+      "mode": "100644",
+      "bytes": 283
+    },
+    {
+      "path": "configs/cls_voc21.txt",
+      "sha": "a618275ddc2525ab2fbede9c81649da47b57de76",
+      "mode": "100644",
+      "bytes": 463
+    },
+    {
+      "path": "custom_datasets.py",
+      "sha": "d298dcacf225bc06ae612d431e8ab0b18db60090",
+      "mode": "100644",
+      "bytes": 9176
+    },
+    {
+      "path": "datasets/cvt_coco_object.py",
+      "sha": "e5da77a77e7d3e0bab98972bf087a481f771e263",
+      "mode": "100644",
+      "bytes": 5424
+    },
+    {
+      "path": "eval.py",
+      "sha": "e877440ea09489b284f4f67bed0ec98b9c429446",
+      "mode": "100644",
+      "bytes": 2013
+    },
+    {
+      "path": "naclip.py",
+      "sha": "e6f49312c3d46ec851a134896e899dd1cd96ee80",
+      "mode": "100644",
+      "bytes": 7649
+    },
+    {
+      "path": "pamr.py",
+      "sha": "2e637d1d08545e0d02fcd03cc0c93f343a2e6757",
+      "mode": "100644",
+      "bytes": 3767
+    },
+    {
+      "path": "prompts/imagenet_template.py",
+      "sha": "0ef09049df58a98bb85950c93442e565bacd4638",
+      "mode": "100644",
+      "bytes": 3299
+    },
+    {
+      "path": "test_all.sh",
+      "sha": "da78af39c5f6baaf83eb9b5c521f0fd4ab4bfb9d",
+      "mode": "100644",
+      "bytes": 539
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
