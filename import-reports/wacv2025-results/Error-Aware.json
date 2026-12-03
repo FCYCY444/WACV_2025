@@ -1,0 +1,13 @@
+{
+  "folder": "Error-Aware",
+  "repo": "Artcs1/Error-Aware",
+  "status": "link_only",
+  "resolved_repo": "Artcs1/Error-Aware",
+  "checked_on": "2026-12-03",
+  "license_label": "unverified",
+  "reason": "No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only.",
+  "source_file_count": 0,
+  "code_file_count": 0,
+  "omitted": [],
+  "provenance_file": "SOURCE.md"
+}
