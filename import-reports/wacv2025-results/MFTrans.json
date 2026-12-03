@@ -1,0 +1,198 @@
+{
+  "folder": "MFTrans",
+  "repo": "aimed-gist/MFTrans",
+  "resolved_repo": "aimed-gist/MFTrans",
+  "status": "imported",
+  "upstream_commit": "7a4b95517616721bb21c631842df06e8d29a741b",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "3902c23a395027e51723098a9befd49d8261c3b974ed3eae8b11dde9960b4a0e",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 29,
+  "code_file_count": 13,
+  "source_bytes": 225641,
+  "example_file": "data.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "b2d3a831a821f8ffc568a94e27c42dea14e54fa7",
+      "mode": "100644",
+      "bytes": 3395
+    },
+    {
+      "path": "data.py",
+      "sha": "cd14ec137674bb65763a3702d703807c773c3e07",
+      "mode": "100644",
+      "bytes": 12101
+    },
+    {
+      "path": "model.py",
+      "sha": "b9c7d74d63faf00af1494bffc3e2c7853f074d27",
+      "mode": "100644",
+      "bytes": 14240
+    },
+    {
+      "path": "model/ConvNeXt/ConvNeXt.py",
+      "sha": "7ee1545614826d568a693cbde6e1f227b0031947",
+      "mode": "100644",
+      "bytes": 8889
+    },
+    {
+      "path": "model/ConvNeXt/ConvNeXt2.py",
+      "sha": "de70dc39174971516f6acb726d6c66aede7a689a",
+      "mode": "100644",
+      "bytes": 5945
+    },
+    {
+      "path": "model/ConvNeXt/__init__.py",
+      "sha": "f9b1fb68c34d4a9c34b00d13df03e32d5625fb8a",
+      "mode": "100644",
+      "bytes": 38
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/ConvNeXt.cpython-310.pyc",
+      "sha": "bff58edefaabd3fdaabdc32d77e95407ad0a7cb4",
+      "mode": "100644",
+      "bytes": 7263
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/ConvNeXt.cpython-37.pyc",
+      "sha": "b2eb85acaa24a5cd8340bc786bfdc29a074b9f8e",
+      "mode": "100644",
+      "bytes": 7229
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/ConvNeXt.cpython-38.pyc",
+      "sha": "8236c5082c14dad7f6e774acf52f563816bd08cf",
+      "mode": "100644",
+      "bytes": 7237
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/ConvNeXt2.cpython-310.pyc",
+      "sha": "5938020b5c56949fa888aa9a69d7e3674f9d8591",
+      "mode": "100644",
+      "bytes": 5811
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/ConvNeXt3.cpython-310.pyc",
+      "sha": "48cf0d6658f2049d0facdac96faedcb5dfede533",
+      "mode": "100644",
+      "bytes": 5825
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/ConvNeXtUnet.cpython-310.pyc",
+      "sha": "89ca60fb1e3406538ed6d9f359f5c2c5c80d6807",
+      "mode": "100644",
+      "bytes": 12533
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/ConvNeXtUnet.cpython-37.pyc",
+      "sha": "2829abfd5f395219b085680c4ba1dfa7710babf7",
+      "mode": "100644",
+      "bytes": 13241
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/ConvNeXtUnet.cpython-38.pyc",
+      "sha": "68a059b63dd4478c0383a0afc37ef3d55287643e",
+      "mode": "100644",
+      "bytes": 12679
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/__init__.cpython-310.pyc",
+      "sha": "fe521882e160cd7e2b846071b743be356412b5f6",
+      "mode": "100644",
+      "bytes": 198
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/__init__.cpython-37.pyc",
+      "sha": "9414d92b3bbc8230dd19f78a867fb6e28d7453c7",
+      "mode": "100644",
+      "bytes": 185
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/__init__.cpython-38.pyc",
+      "sha": "317159629e544c07575bdf881a97995bf856a21c",
+      "mode": "100644",
+      "bytes": 176
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/convNet.cpython-310.pyc",
+      "sha": "931a98ebb6b5b7e51ef1dbefe3cb75560348b63f",
+      "mode": "100644",
+      "bytes": 6707
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/convNet.cpython-37.pyc",
+      "sha": "8b904f2c2ce0224d4e9c02612d5c498fbd1da5f1",
+      "mode": "100644",
+      "bytes": 6704
+    },
+    {
+      "path": "model/ConvNeXt/__pycache__/convNet.cpython-38.pyc",
+      "sha": "8349d79a4249bd70e0a47a26466081d1a7ef88c2",
+      "mode": "100644",
+      "bytes": 6679
+    },
+    {
+      "path": "model/ConvNeXt/convNet.py",
+      "sha": "d8db5fa47dd1c8ccf60f0ebcb0d78f60297a1e74",
+      "mode": "100644",
+      "bytes": 7519
+    },
+    {
+      "path": "model/GT.py",
+      "sha": "75625cbc9f4cb934a838d40ef03dc47675a40a9f",
+      "mode": "100644",
+      "bytes": 23167
+    },
+    {
+      "path": "model/MFNet.py",
+      "sha": "d38c68c05a8508f1ab27f743dc8408677bbb0f21",
+      "mode": "100644",
+      "bytes": 14586
+    },
+    {
+      "path": "model/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "test.py",
+      "sha": "2d15d0324ce9bffe5da001dfe081ab8113c19e1f",
+      "mode": "100644",
+      "bytes": 3492
+    },
+    {
+      "path": "train.py",
+      "sha": "e57e7a2247506ae4bfb9da6bb316d54b95660ba5",
+      "mode": "100644",
+      "bytes": 4739
+    },
+    {
+      "path": "utils.py",
+      "sha": "4b8ee23828aebc206781cb288e6ce8029a5f6c0b",
+      "mode": "100644",
+      "bytes": 21597
+    },
+    {
+      "path": "wsi_utils.py",
+      "sha": "697e54ef485197bae7735510ff89e0785ecf8c2e",
+      "mode": "100644",
+      "bytes": 2109
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

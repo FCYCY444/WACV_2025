@@ -1,0 +1,6 @@
+Original source: https://github.com/aimed-gist/MFTrans
+Resolved source: https://github.com/aimed-gist/MFTrans
+Imported upstream SHA: 7a4b95517616721bb21c631842df06e8d29a741b
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
