@@ -1,0 +1,6 @@
+Original source: https://github.com/timbervision/timbervision
+Resolved source: https://github.com/timbervision/timbervision
+Imported upstream SHA: a28f5da381edc645b6389ffc55f2dbf113464d57
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

@@ -1,0 +1,144 @@
+{
+  "folder": "timbervision",
+  "repo": "timbervision/timbervision",
+  "resolved_repo": "timbervision/timbervision",
+  "status": "imported",
+  "upstream_commit": "a28f5da381edc645b6389ffc55f2dbf113464d57",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "bb53da8341d5a4e97325ab722ef62d467aaf869fed784c04899b02758edda0e0",
+  "scope_paths": [],
+  "license_label": "CC-BY-NC-SA-4.0",
+  "source_file_count": 20,
+  "code_file_count": 13,
+  "source_bytes": 2579546,
+  "example_file": "__init__.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "84a8f92ad76c0706977eca1750cd76a30a6805cc",
+      "mode": "100644",
+      "bytes": 54
+    },
+    {
+      "path": "LICENSE",
+      "sha": "cbe5ad1670406e4402217edfb82d2c56af7e8631",
+      "mode": "100644",
+      "bytes": 20849
+    },
+    {
+      "path": "README.md",
+      "sha": "0ae8be8b6667de058ba304b1ef18330a3f0a6985",
+      "mode": "100644",
+      "bytes": 6067
+    },
+    {
+      "path": "__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "config/botsort_optimized.yaml",
+      "sha": "cc176c2bca5e28ae662a1ae7b956c92ca4de6400",
+      "mode": "100644",
+      "bytes": 804
+    },
+    {
+      "path": "demo.py",
+      "sha": "59237ef8913a54b9cfd2e00970358d1d82734de2",
+      "mode": "100644",
+      "bytes": 4629
+    },
+    {
+      "path": "eval_fusion.py",
+      "sha": "2980c540edad4f8ef0cbe6cb298b43bf97a13948",
+      "mode": "100644",
+      "bytes": 9883
+    },
+    {
+      "path": "eval_mot.py",
+      "sha": "aa2f78fb5c1526dfc19d1cfe982acdfddd77c489",
+      "mode": "100644",
+      "bytes": 11754
+    },
+    {
+      "path": "figures/timbervision_poster.pdf",
+      "sha": "4a5e72f512d008b90fe060a1f57badebd95db876",
+      "mode": "100644",
+      "bytes": 1473542
+    },
+    {
+      "path": "figures/timbervision_results.png",
+      "sha": "b559f2d564256f2ad9c607e2211bddc7dff3133a",
+      "mode": "100644",
+      "bytes": 987320
+    },
+    {
+      "path": "fusion/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "fusion/detector.py",
+      "sha": "4db3d43a7e0beceea413daeadd918c95cc3d8e9f",
+      "mode": "100644",
+      "bytes": 13891
+    },
+    {
+      "path": "fusion/formats.py",
+      "sha": "fcc55ec7e6f1325d5c9a67e3f1979c4b04a2c4b1",
+      "mode": "100644",
+      "bytes": 14993
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "76c61f27d3f522ac7da4c2930983e3f182166417",
+      "mode": "100644",
+      "bytes": 134
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "utils/calculate_stats.py",
+      "sha": "fc45702021aee659d23d298df003dbeb9538516e",
+      "mode": "100644",
+      "bytes": 7249
+    },
+    {
+      "path": "utils/convert_coco.py",
+      "sha": "0a57d6b3c2716e0b86032bd3bbf58641c96cca85",
+      "mode": "100644",
+      "bytes": 3132
+    },
+    {
+      "path": "utils/extract_instances.py",
+      "sha": "f13536bac219a49f5e03e74e6fd91e1542fa8a0d",
+      "mode": "100644",
+      "bytes": 15419
+    },
+    {
+      "path": "utils/extract_keyframes.py",
+      "sha": "ab260e9b3b82544bf1713b2b904164ba4cf4913f",
+      "mode": "100644",
+      "bytes": 1941
+    },
+    {
+      "path": "utils/visualize_instances.py",
+      "sha": "1460d53c7b9195cfe1731618c898f35659ddec08",
+      "mode": "100644",
+      "bytes": 7885
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
