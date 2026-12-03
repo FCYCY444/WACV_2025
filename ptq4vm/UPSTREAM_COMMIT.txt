@@ -1,0 +1,6 @@
+Original source: https://github.com/YoungHyun197/ptq4vm
+Resolved source: https://github.com/YoungHyun197/ptq4vm
+Imported upstream SHA: dbfccb252fca57ca48d3c01d82a1f284b6bdff45
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
