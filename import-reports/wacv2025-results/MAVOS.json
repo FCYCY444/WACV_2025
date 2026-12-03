@@ -1,0 +1,583 @@
+{
+  "folder": "MAVOS",
+  "repo": "Amshaker/MAVOS",
+  "resolved_repo": "Amshaker/MAVOS",
+  "status": "imported",
+  "upstream_commit": "e30876fbd248ebf91c7fff6b9606a70235f38944",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "6f18a7ae0a71b072076474663c5052226d5bc3ff50a2256f445005411fdc2c91",
+  "scope_paths": [],
+  "license_label": "BSD (see original terms)",
+  "source_file_count": 92,
+  "code_file_count": 76,
+  "source_bytes": 18021786,
+  "example_file": "configs/default.py",
+  "omitted": [
+    {
+      "path": "source/dancing_girls.mp4",
+      "sha": "980068e1c6d63593e633dd59ba411895e42d903b",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    }
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "e8e2099ee3aa9fc16e1aacbb95c58d036ec7a874",
+      "mode": "100644",
+      "bytes": 1506
+    },
+    {
+      "path": "MODEL_ZOO.md",
+      "sha": "ffcd9fb1f1adae9438d92d2f75bbcde6160355a6",
+      "mode": "100644",
+      "bytes": 2615
+    },
+    {
+      "path": "README.md",
+      "sha": "35c9a43304b290312e8d2f33f0e6e5d730ccd507",
+      "mode": "100644",
+      "bytes": 7885
+    },
+    {
+      "path": "configs/default.py",
+      "sha": "ebd7537bec297d97d899d09d170d9860e88030ee",
+      "mode": "100755",
+      "bytes": 5848
+    },
+    {
+      "path": "configs/models/aotb.py",
+      "sha": "9d0bc396f04e399e5d06f4cb40dd86e8dedd2019",
+      "mode": "100644",
+      "bytes": 207
+    },
+    {
+      "path": "configs/models/aotl.py",
+      "sha": "4fcedefa3b39bc3e49e70eae357273757c332778",
+      "mode": "100644",
+      "bytes": 289
+    },
+    {
+      "path": "configs/models/aots.py",
+      "sha": "cb5e8458e5747116fc3da7101fc70413452aebd4",
+      "mode": "100644",
+      "bytes": 207
+    },
+    {
+      "path": "configs/models/aott.py",
+      "sha": "587fce66d43c23ddc2eed105e1033650f3ef5080",
+      "mode": "100644",
+      "bytes": 174
+    },
+    {
+      "path": "configs/models/deaotb.py",
+      "sha": "6fcf2c1251f5a7e032375d425b1e979ff68bdaee",
+      "mode": "100644",
+      "bytes": 206
+    },
+    {
+      "path": "configs/models/deaotl.py",
+      "sha": "20d8c0f57ec7219b6ca935ed00728ed0d15dfd88",
+      "mode": "100644",
+      "bytes": 290
+    },
+    {
+      "path": "configs/models/deaots.py",
+      "sha": "632916c59e9c92cf26c6d12c9a0d2aadd2cd07cf",
+      "mode": "100644",
+      "bytes": 206
+    },
+    {
+      "path": "configs/models/deaott.py",
+      "sha": "78a414b74e53572ac34e30d74c0dd91a61cae4a1",
+      "mode": "100644",
+      "bytes": 173
+    },
+    {
+      "path": "configs/models/default.py",
+      "sha": "2ec250c637882027824483babaef3618044a347d",
+      "mode": "100755",
+      "bytes": 957
+    },
+    {
+      "path": "configs/models/default_deaot.py",
+      "sha": "f28a52e99ab79c37346848ea9f6329521da91e36",
+      "mode": "100755",
+      "bytes": 420
+    },
+    {
+      "path": "configs/models/default_mavos.py",
+      "sha": "28185a38c56c775b51f26b548750bf00c42609c8",
+      "mode": "100755",
+      "bytes": 420
+    },
+    {
+      "path": "configs/models/mavos.py",
+      "sha": "086d75b933dea56eeba29364ec445fd4409140e0",
+      "mode": "100644",
+      "bytes": 289
+    },
+    {
+      "path": "configs/models/r50_aotl.py",
+      "sha": "941b9228f06e7b7fe7ef8fda6596c19120a254c0",
+      "mode": "100644",
+      "bytes": 541
+    },
+    {
+      "path": "configs/models/r50_deaotl.py",
+      "sha": "208599fc23a8d4aa126820d8bf83aeb6ce1bbc46",
+      "mode": "100644",
+      "bytes": 552
+    },
+    {
+      "path": "configs/models/r50_mavos.py",
+      "sha": "5d3f0647f565385b3d36b59ec4caf736e3712dc0",
+      "mode": "100644",
+      "bytes": 551
+    },
+    {
+      "path": "configs/models/swinb_aotl.py",
+      "sha": "360a16d33184ca6e265bbe5a7315f72ce755b53a",
+      "mode": "100644",
+      "bytes": 645
+    },
+    {
+      "path": "configs/models/swinb_deaotl.py",
+      "sha": "724d27523e9a06cc0353357a82dda027995a789a",
+      "mode": "100644",
+      "bytes": 656
+    },
+    {
+      "path": "configs/models/swinb_mavos.py",
+      "sha": "2c954b5a2c28a8dc3339c9e5e999fc20cece4564",
+      "mode": "100644",
+      "bytes": 655
+    },
+    {
+      "path": "configs/pre.py",
+      "sha": "53b8b0283a59eb3c048e64ce200836a33c5be7ab",
+      "mode": "100644",
+      "bytes": 513
+    },
+    {
+      "path": "configs/pre_dav.py",
+      "sha": "2abf75f557815ba2c0499d6c7f68539079b25293",
+      "mode": "100644",
+      "bytes": 690
+    },
+    {
+      "path": "configs/pre_ytb.py",
+      "sha": "a1edbb1103b2d9fcc5606cf41ee03bece7cb2d93",
+      "mode": "100644",
+      "bytes": 611
+    },
+    {
+      "path": "configs/pre_ytb_dav.py",
+      "sha": "0d58a5dc20af434394d157750a3f0f2f19095027",
+      "mode": "100644",
+      "bytes": 668
+    },
+    {
+      "path": "configs/pre_ytb_dav_long.py",
+      "sha": "1ae76b17d613d736c7f990c28425679515d00d3e",
+      "mode": "100644",
+      "bytes": 654
+    },
+    {
+      "path": "configs/pre_ytb_dav_long_lvos.py",
+      "sha": "a89d841df7a033477ee9ffd7c11fbf66d26124b9",
+      "mode": "100644",
+      "bytes": 649
+    },
+    {
+      "path": "dataloaders/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "dataloaders/eval_datasets.py",
+      "sha": "84c4caf7e9c939f943b281fbd1990478221625fc",
+      "mode": "100644",
+      "bytes": 25157
+    },
+    {
+      "path": "dataloaders/image_transforms.py",
+      "sha": "0c90be41e911f8770820277474b3b782d9be3024",
+      "mode": "100755",
+      "bytes": 19828
+    },
+    {
+      "path": "dataloaders/train_datasets.py",
+      "sha": "295e39a04e25afb0622544c8a46eb181f48487c0",
+      "mode": "100755",
+      "bytes": 26416
+    },
+    {
+      "path": "dataloaders/video_transforms.py",
+      "sha": "b7c3eaafbff595730b747d36170edee3ff5e16b6",
+      "mode": "100755",
+      "bytes": 23571
+    },
+    {
+      "path": "datasets/DAVIS/README.md",
+      "sha": "d1c18f61dc18ce6fd6d012e983d90253b139762d",
+      "mode": "100755",
+      "bytes": 20
+    },
+    {
+      "path": "datasets/Static/README.md",
+      "sha": "084f78a76a0b82ea59555db819e9ca4137e69d0a",
+      "mode": "100755",
+      "bytes": 168
+    },
+    {
+      "path": "evaluate.sh",
+      "sha": "a7a41f4c6ae24b7092304986ed11ef9f8151c3ed",
+      "mode": "100644",
+      "bytes": 962
+    },
+    {
+      "path": "networks/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "networks/decoders/__init__.py",
+      "sha": "c5cd58d425f47367ef77c97e89a5f005cc2d2001",
+      "mode": "100644",
+      "bytes": 203
+    },
+    {
+      "path": "networks/decoders/fpn.py",
+      "sha": "4ce4d3f0a380078b646cc0b28ffd8e91b9810adb",
+      "mode": "100644",
+      "bytes": 2068
+    },
+    {
+      "path": "networks/encoders/__init__.py",
+      "sha": "bf240be6ec6c2ce2f6e1c81adb86af4196223c83",
+      "mode": "100755",
+      "bytes": 1381
+    },
+    {
+      "path": "networks/encoders/mobilenetv2.py",
+      "sha": "7ff40d99f609c2c443110d02dd16875a9209b3b1",
+      "mode": "100644",
+      "bytes": 8416
+    },
+    {
+      "path": "networks/encoders/mobilenetv3.py",
+      "sha": "47bd0db64f62f6c36d17ca7d8f586b86a01d35bb",
+      "mode": "100755",
+      "bytes": 7895
+    },
+    {
+      "path": "networks/encoders/resnest/__init__.py",
+      "sha": "d46216bfb8fed8ea1f951bf23211d6e9d44b4148",
+      "mode": "100755",
+      "bytes": 23
+    },
+    {
+      "path": "networks/encoders/resnest/resnest.py",
+      "sha": "b22600e8717fedaa8b95077c428eaac3ea300ba1",
+      "mode": "100755",
+      "bytes": 3343
+    },
+    {
+      "path": "networks/encoders/resnest/resnet.py",
+      "sha": "ce8c99b3c236bfd6934599d30949bb92bb0124d7",
+      "mode": "100755",
+      "bytes": 16470
+    },
+    {
+      "path": "networks/encoders/resnest/splat.py",
+      "sha": "147d684332e378ac390e2be2cfed2daf9a94ad87",
+      "mode": "100755",
+      "bytes": 4467
+    },
+    {
+      "path": "networks/encoders/resnet.py",
+      "sha": "0ba2845e98990b3baadb02dff820f9da6d0e8d37",
+      "mode": "100755",
+      "bytes": 6688
+    },
+    {
+      "path": "networks/encoders/swin/__init__.py",
+      "sha": "828b95150cbc9f2cd42ead98a85d0370a62e8b9a",
+      "mode": "100644",
+      "bytes": 35
+    },
+    {
+      "path": "networks/encoders/swin/build.py",
+      "sha": "4d832de035be764f7e3caac25ee595c36cacc575",
+      "mode": "100644",
+      "bytes": 987
+    },
+    {
+      "path": "networks/encoders/swin/swin_transformer.py",
+      "sha": "743cfaae8888d919cd131b2e33736bafd0f53991",
+      "mode": "100644",
+      "bytes": 27341
+    },
+    {
+      "path": "networks/engines/__init__.py",
+      "sha": "fcfa80a1ee8121eadcc2763869cab973207b5c41",
+      "mode": "100755",
+      "bytes": 685
+    },
+    {
+      "path": "networks/engines/__pycache__/__init__.cpython-38.pyc",
+      "sha": "f94d8aab5fab3ae6c5403b4200bb0dddef74b4c5",
+      "mode": "100644",
+      "bytes": 723
+    },
+    {
+      "path": "networks/engines/__pycache__/aot_engine.cpython-38.pyc",
+      "sha": "6327447d529e18d36f0a69fe0b8dddc0109b15ee",
+      "mode": "100644",
+      "bytes": 15572
+    },
+    {
+      "path": "networks/engines/__pycache__/deaot_engine.cpython-38.pyc",
+      "sha": "fb5d339eccef74abbc2175f93339571a0c964d9d",
+      "mode": "100644",
+      "bytes": 3067
+    },
+    {
+      "path": "networks/engines/aot_engine.py",
+      "sha": "66299ddc048bf3e1f5b82f3ebb653986985ba487",
+      "mode": "100644",
+      "bytes": 24973
+    },
+    {
+      "path": "networks/engines/deaot_engine.py",
+      "sha": "c450aa4698f48ccd216ab2058444e07bb684fd96",
+      "mode": "100644",
+      "bytes": 4061
+    },
+    {
+      "path": "networks/layers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "networks/layers/attention.py",
+      "sha": "2bd2598a7ca768c99187bbdacbecac8e3fbd3adb",
+      "mode": "100644",
+      "bytes": 32778
+    },
+    {
+      "path": "networks/layers/basic.py",
+      "sha": "1c9137c1c99c04f33658fc3cf0442ec5d23c50fa",
+      "mode": "100755",
+      "bytes": 5111
+    },
+    {
+      "path": "networks/layers/externel_utils.py",
+      "sha": "cc5dfdacf1ff0b64d11dc0d4b2507c3a9003f768",
+      "mode": "100644",
+      "bytes": 8004
+    },
+    {
+      "path": "networks/layers/loss.py",
+      "sha": "acdd4daef65eb768f5696a11c07615a2fd2d5d8e",
+      "mode": "100755",
+      "bytes": 6698
+    },
+    {
+      "path": "networks/layers/normalization.py",
+      "sha": "3d89d9c43e5273c4141983fa0654ef5b912f2b92",
+      "mode": "100755",
+      "bytes": 1700
+    },
+    {
+      "path": "networks/layers/position.py",
+      "sha": "8d37f7273bcf509dd90f67d6ced7534339611ed0",
+      "mode": "100755",
+      "bytes": 2806
+    },
+    {
+      "path": "networks/layers/transformer.py",
+      "sha": "5f20ab82112214101b9481b793e2b1931539b34b",
+      "mode": "100755",
+      "bytes": 24828
+    },
+    {
+      "path": "networks/managers/evaluator.py",
+      "sha": "fba2aa668dd8467c610a14e4f57c1301b1463d99",
+      "mode": "100755",
+      "bytes": 26854
+    },
+    {
+      "path": "networks/managers/trainer.py",
+      "sha": "4abae9d722559f3609932561d2a8fd3d3e7a69b8",
+      "mode": "100755",
+      "bytes": 30748
+    },
+    {
+      "path": "networks/models/__init__.py",
+      "sha": "41f4782f9e293ad508476aeb6abe6d11c7b3b688",
+      "mode": "100755",
+      "bytes": 464
+    },
+    {
+      "path": "networks/models/aot.py",
+      "sha": "813ee04be9028fe342310574d6f73793c4d506a8",
+      "mode": "100755",
+      "bytes": 4530
+    },
+    {
+      "path": "networks/models/deaot.py",
+      "sha": "09778c493b13f558de80b19880ad13bcca9e6ffb",
+      "mode": "100644",
+      "bytes": 2446
+    },
+    {
+      "path": "networks/models/mavos.py",
+      "sha": "d4080a5f855d7352f3d6891afe47ad892b88b747",
+      "mode": "100644",
+      "bytes": 2447
+    },
+    {
+      "path": "pretrain_models/README.md",
+      "sha": "6c72d93391cd314e85690ab2514b2d22642c4d97",
+      "mode": "100755",
+      "bytes": 27
+    },
+    {
+      "path": "source/Intro_figure.png",
+      "sha": "2367bb3a00052cff646245b1efa1afd9cf3c821b",
+      "mode": "100644",
+      "bytes": 401459
+    },
+    {
+      "path": "source/LTV.png",
+      "sha": "54ab02c5987cb4e8ef2ba5e7cd530583209bcd0f",
+      "mode": "100644",
+      "bytes": 566214
+    },
+    {
+      "path": "source/LVOS.png",
+      "sha": "30152a8c3092512a46b7dd322ad178bfa3ca6dd6",
+      "mode": "100644",
+      "bytes": 677102
+    },
+    {
+      "path": "source/MAVOS_overview.png",
+      "sha": "a8179ae48efa546b5350d93b6f1a15076599ca1e",
+      "mode": "100644",
+      "bytes": 236792
+    },
+    {
+      "path": "source/basket_players.mp4",
+      "sha": "0c5b73abee84971f7961ded96aaf9c4177017f62",
+      "mode": "100644",
+      "bytes": 10385602
+    },
+    {
+      "path": "source/basket_players.png",
+      "sha": "083d50186c5f8db7ae0e4ba7a52ab5fb9f9ac2d4",
+      "mode": "100644",
+      "bytes": 3634866
+    },
+    {
+      "path": "source/dancing_girls.png",
+      "sha": "f30e25553bc93ec4ab6201ddd94d3c4859ba0fc5",
+      "mode": "100644",
+      "bytes": 1673114
+    },
+    {
+      "path": "tools/demo.py",
+      "sha": "64c30c0dd0afc9b335d286a0af7165738c24e3dd",
+      "mode": "100644",
+      "bytes": 12826
+    },
+    {
+      "path": "tools/eval.py",
+      "sha": "d3eef634c9ba60ad896be9cde9e20783a3679cae",
+      "mode": "100755",
+      "bytes": 3468
+    },
+    {
+      "path": "tools/train.py",
+      "sha": "177dd36a2d5341730672d59933f5bfe16cc9322f",
+      "mode": "100755",
+      "bytes": 2664
+    },
+    {
+      "path": "tools/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "tools/utils/checkpoint.py",
+      "sha": "c6ed6aa7cbc9f2d2059521a9d0823ef4c56f486a",
+      "mode": "100755",
+      "bytes": 6203
+    },
+    {
+      "path": "tools/utils/cp_ckpt.py",
+      "sha": "22cb96e2291676b4c913deb8e4e47a99d5b0ee16",
+      "mode": "100644",
+      "bytes": 1358
+    },
+    {
+      "path": "tools/utils/ema.py",
+      "sha": "ba1bc69511b65c04c7658d6693f9e403279f44a4",
+      "mode": "100755",
+      "bytes": 3561
+    },
+    {
+      "path": "tools/utils/eval.py",
+      "sha": "eff31ab65491c10c248061b2b102e26fb9ffacbc",
+      "mode": "100755",
+      "bytes": 443
+    },
+    {
+      "path": "tools/utils/image.py",
+      "sha": "062a810c2e3399c4cb624582c200badb5e7731de",
+      "mode": "100755",
+      "bytes": 6075
+    },
+    {
+      "path": "tools/utils/learning.py",
+      "sha": "8a2147c26d041b7c73491c219ec6f767c74a7511",
+      "mode": "100755",
+      "bytes": 3454
+    },
+    {
+      "path": "tools/utils/math.py",
+      "sha": "7f9ddc106892632f355d8dc0ce3cc46089c98e36",
+      "mode": "100755",
+      "bytes": 829
+    },
+    {
+      "path": "tools/utils/meters.py",
+      "sha": "00f48d871f8088cb59710105a462679d344d4b0f",
+      "mode": "100755",
+      "bytes": 860
+    },
+    {
+      "path": "tools/utils/metric.py",
+      "sha": "ad474f825fd33dac8bb5d3d34a61092c48470996",
+      "mode": "100755",
+      "bytes": 1102
+    },
+    {
+      "path": "train.sh",
+      "sha": "bf220a68fb8ee473f22214c2f0a51a0ad29e78b9",
+      "mode": "100644",
+      "bytes": 756
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

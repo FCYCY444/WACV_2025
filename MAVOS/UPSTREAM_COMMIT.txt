@@ -1,0 +1,6 @@
+Original source: https://github.com/Amshaker/MAVOS
+Resolved source: https://github.com/Amshaker/MAVOS
+Imported upstream SHA: e30876fbd248ebf91c7fff6b9606a70235f38944
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
