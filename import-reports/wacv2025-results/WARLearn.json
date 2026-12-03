@@ -1,0 +1,354 @@
+{
+  "folder": "WARLearn",
+  "repo": "ShubhamAgarwal12/WARLearn",
+  "resolved_repo": "ShubhamAgarwal12/WARLearn",
+  "status": "imported",
+  "upstream_commit": "b6debbe06e2242a81069d6f6a426fa2b88c8d1da",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "a4847dd8b0e3d3f5e97f8dd021f318e59adc5b64bea8c177079a77c16916d95f",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 55,
+  "code_file_count": 13,
+  "source_bytes": 2079975,
+  "example_file": "dataset.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "bf36abda2d802c6ff53f2b5a909f7e63016e1cc4",
+      "mode": "100644",
+      "bytes": 1855
+    },
+    {
+      "path": "LICENSE",
+      "sha": "deeea2d8ccdb1354f351a6ea02ed456849d51422",
+      "mode": "100644",
+      "bytes": 11525
+    },
+    {
+      "path": "README.md",
+      "sha": "9cb855a59ef4721e19296c7594e1995c4c28b9d0",
+      "mode": "100644",
+      "bytes": 6024
+    },
+    {
+      "path": "configs/test/YOLOV3_VOC.yaml",
+      "sha": "2ccef1985636082ce1e5f56d0d4b98cdf27b272d",
+      "mode": "100644",
+      "bytes": 2059
+    },
+    {
+      "path": "configs/train/YOLOV3_VOC.yaml",
+      "sha": "7857b56d403ad28a6e110cd2b4dd268b02521bd7",
+      "mode": "100644",
+      "bytes": 3245
+    },
+    {
+      "path": "data/README.md",
+      "sha": "15cf3ad684983a25f2741460646235c5b6e49cac",
+      "mode": "100644",
+      "bytes": 724
+    },
+    {
+      "path": "data/coco.names",
+      "sha": "941cb4e1392266f6a6c09b1fdc5f79503b2e5df6",
+      "mode": "100644",
+      "bytes": 621
+    },
+    {
+      "path": "data/coco2014.data",
+      "sha": "db121a6450f0e3f89a8fb80e1f5d5eadc19510fe",
+      "mode": "100644",
+      "bytes": 97
+    },
+    {
+      "path": "data/examples/dog.jpg",
+      "sha": "77b0381222eaed50867643f4166092c781e56d5b",
+      "mode": "100644",
+      "bytes": 163759
+    },
+    {
+      "path": "data/examples/person.jpg",
+      "sha": "61d377fff94d48c365b0cf18edcd4de38b229465",
+      "mode": "100644",
+      "bytes": 113880
+    },
+    {
+      "path": "data/voc.data",
+      "sha": "5ff6dcb6f96900a8b7ce0241e4d000355177cb27",
+      "mode": "100644",
+      "bytes": 105
+    },
+    {
+      "path": "data/voc.names",
+      "sha": "10e7349fc32969d1dee7e55d45c44fac20eb5c40",
+      "mode": "100644",
+      "bytes": 134
+    },
+    {
+      "path": "dataset.py",
+      "sha": "f3323afc4ed28e94b770df279b4f66b0646de726",
+      "mode": "100644",
+      "bytes": 40991
+    },
+    {
+      "path": "detect.py",
+      "sha": "b3fcffac59b4cbe33fb4c2eae08a44915a57a3da",
+      "mode": "100644",
+      "bytes": 12668
+    },
+    {
+      "path": "figure/dog.jpg",
+      "sha": "db5cb757e18740774029cc3dbb385018258693e0",
+      "mode": "100644",
+      "bytes": 183708
+    },
+    {
+      "path": "figure/person.jpg",
+      "sha": "e3579ad8c55557e3941513eea215b119cbcf0ab6",
+      "mode": "100644",
+      "bytes": 124958
+    },
+    {
+      "path": "model.py",
+      "sha": "af114653654adada27feadea64f2bd8a50cca256",
+      "mode": "100644",
+      "bytes": 43576
+    },
+    {
+      "path": "model_adverse.py",
+      "sha": "55c3690a800e82f79cb3d530fde9c6da654e2d1d",
+      "mode": "100644",
+      "bytes": 44171
+    },
+    {
+      "path": "model_configs/alexnet-coco.cfg",
+      "sha": "bb6d83d9130793b72cd3e5940ecdc76caff0fde2",
+      "mode": "100644",
+      "bytes": 3919
+    },
+    {
+      "path": "model_configs/alexnet-voc.cfg",
+      "sha": "141425c58a9a00b9b8f8aeaa3a182a2305b413d5",
+      "mode": "100644",
+      "bytes": 3918
+    },
+    {
+      "path": "model_configs/mobilenetv1-coco.cfg",
+      "sha": "985789075ac49443617e3d8fe4ffefd3be6bc087",
+      "mode": "100644",
+      "bytes": 4746
+    },
+    {
+      "path": "model_configs/mobilenetv1-voc.cfg",
+      "sha": "da02be314f049c078ab64d3fa641a8a0aeb91487",
+      "mode": "100644",
+      "bytes": 4744
+    },
+    {
+      "path": "model_configs/mobilenetv2-coco.cfg",
+      "sha": "483bc72287fe11e176b93b0a52c63de96d6d1cb5",
+      "mode": "100644",
+      "bytes": 7541
+    },
+    {
+      "path": "model_configs/mobilenetv2-voc.cfg",
+      "sha": "179a1f4b702dc0913de8887c4cd827c2d90487e5",
+      "mode": "100644",
+      "bytes": 7539
+    },
+    {
+      "path": "model_configs/mobilenetv3_large-coco.cfg",
+      "sha": "7c7a7341da83df41682c2391a5655bf6bdafe6c7",
+      "mode": "100644",
+      "bytes": 7289
+    },
+    {
+      "path": "model_configs/mobilenetv3_large-voc.cfg",
+      "sha": "91824550b0f1918e4bfb536ef6e89d1a73357c5f",
+      "mode": "100644",
+      "bytes": 7287
+    },
+    {
+      "path": "model_configs/mobilenetv3_small-coco.cfg",
+      "sha": "801e923f0e94ff134e8c0a7aed2e691a6fa5786c",
+      "mode": "100644",
+      "bytes": 5685
+    },
+    {
+      "path": "model_configs/mobilenetv3_small-voc.cfg",
+      "sha": "801e923f0e94ff134e8c0a7aed2e691a6fa5786c",
+      "mode": "100644",
+      "bytes": 5685
+    },
+    {
+      "path": "model_configs/vgg16-coco.cfg",
+      "sha": "e57f58c9491c27f6d642ddc04c93f5accd1b2ad1",
+      "mode": "100644",
+      "bytes": 4755
+    },
+    {
+      "path": "model_configs/vgg16-voc.cfg",
+      "sha": "d0bd5bf995759234929756c8641ceeb44b4d3dd7",
+      "mode": "100644",
+      "bytes": 4752
+    },
+    {
+      "path": "model_configs/yolov3-coco.cfg",
+      "sha": "9dc22a46978816598d38464bf32fbf7b59c35fd0",
+      "mode": "100644",
+      "bytes": 9474
+    },
+    {
+      "path": "model_configs/yolov3-voc.cfg",
+      "sha": "0eb84514a9565d98baee0c43a5234facf8254070",
+      "mode": "100644",
+      "bytes": 8385
+    },
+    {
+      "path": "model_configs/yolov3_spp-coco.cfg",
+      "sha": "512e0a51ed9eaa5777e5f62a913774e53ba353b2",
+      "mode": "100644",
+      "bytes": 9765
+    },
+    {
+      "path": "model_configs/yolov3_spp-voc.cfg",
+      "sha": "d51f837371c7092a2cc47581195b259f1589ac88",
+      "mode": "100644",
+      "bytes": 9762
+    },
+    {
+      "path": "model_configs/yolov3_tiny-coco.cfg",
+      "sha": "2bc29b6cd45c67c4d3078613a15d81d426f86cd6",
+      "mode": "100644",
+      "bytes": 2206
+    },
+    {
+      "path": "model_configs/yolov3_tiny-voc.cfg",
+      "sha": "979d523bccd35d48df5472332adde8fb1ed000e0",
+      "mode": "100644",
+      "bytes": 2317
+    },
+    {
+      "path": "model_configs/yolov3_tiny_prn-coco.cfg",
+      "sha": "d5218f39f3fc50dce1d53e10db1255e985f4d1cb",
+      "mode": "100644",
+      "bytes": 2067
+    },
+    {
+      "path": "model_configs/yolov3_tiny_prn-voc.cfg",
+      "sha": "e3dfe0db72ceb54ebe446277cf63c9bb2bedc858",
+      "mode": "100644",
+      "bytes": 2187
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "e96103db036cfdde3e6b5ed44c7eb65cd534d4b5",
+      "mode": "100644",
+      "bytes": 188
+    },
+    {
+      "path": "results/.gitkeep",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "results/foggy.png",
+      "sha": "567375b9700631866eb4498913e0fe9d161973f7",
+      "mode": "100644",
+      "bytes": 384667
+    },
+    {
+      "path": "results/lowlight.png",
+      "sha": "0620cd4acd7db9e76830de68c76cb5627a87c2bf",
+      "mode": "100644",
+      "bytes": 742525
+    },
+    {
+      "path": "results/pretrained_models/.gitkeep",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "results/test",
+      "sha": "9daeafb9864cf43055ae93beb0afd6c7d144bfa4",
+      "mode": "100644",
+      "bytes": 5
+    },
+    {
+      "path": "samples/.gitkeep",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "scripts/data_make_foggy.py",
+      "sha": "324c95136043073b5b8f334cbe4028a153c1b93c",
+      "mode": "100644",
+      "bytes": 2156
+    },
+    {
+      "path": "scripts/data_make_lowlight.py",
+      "sha": "abcb7517aebd889d030f9425d027160f21eec0b2",
+      "mode": "100644",
+      "bytes": 2009
+    },
+    {
+      "path": "scripts/test",
+      "sha": "4871fd52755be519c29ae719f385bd5f2863627c",
+      "mode": "100644",
+      "bytes": 9
+    },
+    {
+      "path": "scripts/voc_ExDark.py",
+      "sha": "f25e0aabff7418df93e1c63854e652ffb68d26a5",
+      "mode": "100644",
+      "bytes": 1700
+    },
+    {
+      "path": "scripts/voc_RTTS.py",
+      "sha": "671c887b12be3e7289130e0552023a29666a765b",
+      "mode": "100644",
+      "bytes": 2101
+    },
+    {
+      "path": "scripts/voc_annotation.py",
+      "sha": "f67e515fed156d2e21560cf7e282dff43a318e09",
+      "mode": "100644",
+      "bytes": 2997
+    },
+    {
+      "path": "test.py",
+      "sha": "5feb89b10308b011631c292e0792b0e3783e8d7e",
+      "mode": "100644",
+      "bytes": 12019
+    },
+    {
+      "path": "train.py",
+      "sha": "9cf87d11b602ad98d1637b50cf196431b067b526",
+      "mode": "100644",
+      "bytes": 18361
+    },
+    {
+      "path": "train_adverse.py",
+      "sha": "c70d4f782adfad1ee5c73e575caf492163a9db77",
+      "mode": "100644",
+      "bytes": 19140
+    },
+    {
+      "path": "utils.py",
+      "sha": "5ec4720df42182db50ccdfee1960f6bb9f3ce02d",
+      "mode": "100644",
+      "bytes": 23972
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

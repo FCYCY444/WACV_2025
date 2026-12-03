@@ -1,0 +1,4 @@
+classes=20
+train=./data/VOC0712/train_foggy_mixed.txt
+test=./data/ExDark/test.txt
+names=./data/voc.names
