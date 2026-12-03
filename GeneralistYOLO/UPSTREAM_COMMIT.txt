@@ -1,0 +1,6 @@
+Original source: https://github.com/WongKinYiu/GeneralistYOLO
+Resolved source: https://github.com/WongKinYiu/GeneralistYOLO
+Imported upstream SHA: c27abbe64f19d14ee5431dc27288ceabcba863aa
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
