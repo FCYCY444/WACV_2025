@@ -1,0 +1,6 @@
+Original source: https://github.com/rst1991/DUEB
+Resolved source: https://github.com/rst1991/DUEB
+Imported upstream SHA: b5cc173f7fc3833965c7f8c7b9128a0757c0b76d
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

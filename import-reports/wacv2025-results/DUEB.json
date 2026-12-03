@@ -1,0 +1,924 @@
+{
+  "folder": "DUEB",
+  "repo": "rst1991/DUEB",
+  "resolved_repo": "rst1991/DUEB",
+  "status": "imported",
+  "upstream_commit": "b5cc173f7fc3833965c7f8c7b9128a0757c0b76d",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "02dfee19017bfa61a42c6fe9760c2da7dce86434673eaa9cd02a1ba6d66e5299",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 150,
+  "code_file_count": 83,
+  "source_bytes": 4440414,
+  "example_file": "exp_city/config.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "DATA/pytorch-weight/replace_with_the_resnet50_v1c.txt",
+      "sha": "1e1da332e473416f472ab43257fede03975fb0b6",
+      "mode": "100644",
+      "bytes": 88
+    },
+    {
+      "path": "LICENSE",
+      "sha": "16e31dff89ea3a32ac5fa5b198b8721283e62318",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "README.md",
+      "sha": "71fef475152f62f836f488453b6c61546b53b86b",
+      "mode": "100644",
+      "bytes": 6126
+    },
+    {
+      "path": "exp_city/config.py",
+      "sha": "df40c452340d86b8d77f8ed3981a52c998a05354",
+      "mode": "100644",
+      "bytes": 3866
+    },
+    {
+      "path": "exp_city/custom_collate.py",
+      "sha": "72fd2be3964c7edd57779c0a179e17d45a384105",
+      "mode": "100644",
+      "bytes": 341
+    },
+    {
+      "path": "exp_city/dataloader.py",
+      "sha": "674d8a59616fc61a25d863057849cc32693477e2",
+      "mode": "100644",
+      "bytes": 8024
+    },
+    {
+      "path": "exp_city/eval.py",
+      "sha": "5f3ff634c1722c1a7be2321a6ce39b2fb21ec9b0",
+      "mode": "100644",
+      "bytes": 3647
+    },
+    {
+      "path": "exp_city/getvalue.py",
+      "sha": "091358ff7602a225f78aade1b80905e5177babe6",
+      "mode": "100644",
+      "bytes": 409
+    },
+    {
+      "path": "exp_city/mask_gen.py",
+      "sha": "c9d77e7c2da89412bc1a09b18f62e63d5dcc63c5",
+      "mode": "100644",
+      "bytes": 4589
+    },
+    {
+      "path": "exp_city/network.py",
+      "sha": "ed25636fa8081711629560a3fce6bd5c7b15fea5",
+      "mode": "100644",
+      "bytes": 9657
+    },
+    {
+      "path": "exp_city/train.py",
+      "sha": "66648b1a7fc867e9e7caadabc77ab801b9f3054c",
+      "mode": "100644",
+      "bytes": 15165
+    },
+    {
+      "path": "exp_city/trainal.py",
+      "sha": "138f479792ff3008809fd82669478bb80371d63d",
+      "mode": "100644",
+      "bytes": 14795
+    },
+    {
+      "path": "exp_city/traine.py",
+      "sha": "8644ee43eb70f6adb02bcf2663b4e47b63db5de7",
+      "mode": "100644",
+      "bytes": 15025
+    },
+    {
+      "path": "exp_voc/config.py",
+      "sha": "0290299fa79f85111effb2a45aafe880e24701bf",
+      "mode": "100644",
+      "bytes": 3620
+    },
+    {
+      "path": "exp_voc/custom_collate.py",
+      "sha": "6ffe880a1d519eb200977d7d38dda89acebf4f6c",
+      "mode": "100644",
+      "bytes": 323
+    },
+    {
+      "path": "exp_voc/dataloader.py",
+      "sha": "1b1096a3f4ff1bee1252df0bd4c6c68c25be4e2e",
+      "mode": "100644",
+      "bytes": 8450
+    },
+    {
+      "path": "exp_voc/eval.py",
+      "sha": "cfa669e5392a3790cb0943513be869c366be14bd",
+      "mode": "100644",
+      "bytes": 5445
+    },
+    {
+      "path": "exp_voc/getvalue.py",
+      "sha": "4d8abaa5b2168a8d18abaadb63c99b9ffdfdd4bb",
+      "mode": "100644",
+      "bytes": 411
+    },
+    {
+      "path": "exp_voc/mask_gen.py",
+      "sha": "c9d77e7c2da89412bc1a09b18f62e63d5dcc63c5",
+      "mode": "100644",
+      "bytes": 4589
+    },
+    {
+      "path": "exp_voc/network.py",
+      "sha": "749303f7a313f8f5b492f604e4cfd695ad792fbc",
+      "mode": "100644",
+      "bytes": 9624
+    },
+    {
+      "path": "exp_voc/requirements.txt",
+      "sha": "944b4b89ce7c6a577e99423b6010729ed4ece191",
+      "mode": "100644",
+      "bytes": 730
+    },
+    {
+      "path": "exp_voc/train.py",
+      "sha": "3e77c23d54ee8798b92c6e650aba32a69bb902f9",
+      "mode": "100644",
+      "bytes": 14811
+    },
+    {
+      "path": "exp_voc/trainal.py",
+      "sha": "8779f9aa5a8476c9228853177a141e6cc7b1ba8d",
+      "mode": "100644",
+      "bytes": 14441
+    },
+    {
+      "path": "exp_voc/traine.py",
+      "sha": "1a45d4764768846f55b833901a995bf7b9496703",
+      "mode": "100644",
+      "bytes": 14666
+    },
+    {
+      "path": "furnace/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "furnace/base_model/README.md",
+      "sha": "6c558003afae63515cd9be312e0255d8ce31d87b",
+      "mode": "100644",
+      "bytes": 702
+    },
+    {
+      "path": "furnace/base_model/__init__.py",
+      "sha": "837095ea75e2fa34baa401435cd502543cfdb25e",
+      "mode": "100644",
+      "bytes": 133
+    },
+    {
+      "path": "furnace/base_model/__pycache__/__init__.cpython-36.pyc",
+      "sha": "b293e4d085037ad965fd48e14ce904aeb5c3320d",
+      "mode": "100644",
+      "bytes": 333
+    },
+    {
+      "path": "furnace/base_model/__pycache__/__init__.cpython-38.pyc",
+      "sha": "cf2a9715b70ecb6e0129ebd2fea689e98ca9d2c9",
+      "mode": "100644",
+      "bytes": 367
+    },
+    {
+      "path": "furnace/base_model/__pycache__/resnet.cpython-36.pyc",
+      "sha": "de92d27f159e9cb9648adfd2b416b8d1b13753a4",
+      "mode": "100644",
+      "bytes": 5935
+    },
+    {
+      "path": "furnace/base_model/__pycache__/resnet.cpython-38.pyc",
+      "sha": "94f641144d31cab3e92e4665a2d8571b0eda522e",
+      "mode": "100644",
+      "bytes": 5862
+    },
+    {
+      "path": "furnace/base_model/__pycache__/xception.cpython-36.pyc",
+      "sha": "0b8ccc7e8c522b96d1e4d01b63b7c6478dc04fb9",
+      "mode": "100644",
+      "bytes": 3510
+    },
+    {
+      "path": "furnace/base_model/__pycache__/xception.cpython-38.pyc",
+      "sha": "943b7e854476c7736f6c758cbcfba4f9c94ac856",
+      "mode": "100644",
+      "bytes": 3651
+    },
+    {
+      "path": "furnace/base_model/hrnet.py",
+      "sha": "a927f90bbf94ffe4d1d44ac246083231144f3f30",
+      "mode": "100644",
+      "bytes": 23503
+    },
+    {
+      "path": "furnace/base_model/resnet.py",
+      "sha": "75bd5a3d8ac747be377d538b69dfe8c6877a67ad",
+      "mode": "100644",
+      "bytes": 8545
+    },
+    {
+      "path": "furnace/base_model/xception.py",
+      "sha": "0aca7145571a6ada667bea287e01dedf1fa302ef",
+      "mode": "100644",
+      "bytes": 4415
+    },
+    {
+      "path": "furnace/datasets/BaseDataset.py",
+      "sha": "412bf4566b2f377cbc269de8f538b75ced607292",
+      "mode": "100644",
+      "bytes": 5018
+    },
+    {
+      "path": "furnace/datasets/__init__.py",
+      "sha": "78f655a79a38240920dc8aadb691d762e809bd12",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "furnace/datasets/__pycache__/BaseDataset.cpython-36.pyc",
+      "sha": "a5f164c3ec210488ede0c0ab5fe1fee0be027401",
+      "mode": "100644",
+      "bytes": 4338
+    },
+    {
+      "path": "furnace/datasets/__pycache__/BaseDataset.cpython-38.pyc",
+      "sha": "d16f4fcd738a88ee0ea3ee59ed3ec2f2fe475602",
+      "mode": "100644",
+      "bytes": 4418
+    },
+    {
+      "path": "furnace/datasets/__pycache__/__init__.cpython-36.pyc",
+      "sha": "7aa377157418728d5a7d0a236129e5b9a9787f08",
+      "mode": "100644",
+      "bytes": 257
+    },
+    {
+      "path": "furnace/datasets/__pycache__/__init__.cpython-38.pyc",
+      "sha": "c2659e9c371a02afb6c1e83bc845c5764308d6f5",
+      "mode": "100644",
+      "bytes": 291
+    },
+    {
+      "path": "furnace/datasets/ade/__init__.py",
+      "sha": "222dee568e7a3a7cad0f3332205234a5e182352d",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "furnace/datasets/ade/__pycache__/__init__.cpython-36.pyc",
+      "sha": "6752613905b1e79d89ee6823bf251657e9d4efb0",
+      "mode": "100644",
+      "bytes": 171
+    },
+    {
+      "path": "furnace/datasets/ade/__pycache__/__init__.cpython-38.pyc",
+      "sha": "146e1b7e0a4ebe3a9a7f56b81a1f8eeacc414900",
+      "mode": "100644",
+      "bytes": 205
+    },
+    {
+      "path": "furnace/datasets/ade/__pycache__/ade.cpython-36.pyc",
+      "sha": "22cf453a8ec19b11f847def2a9ce3bb2edbdbb87",
+      "mode": "100644",
+      "bytes": 5076
+    },
+    {
+      "path": "furnace/datasets/ade/__pycache__/ade.cpython-38.pyc",
+      "sha": "a3be92fcedaf5ea0e4be2ab2a81eef8cfef5e0fb",
+      "mode": "100644",
+      "bytes": 5267
+    },
+    {
+      "path": "furnace/datasets/ade/ade.py",
+      "sha": "d00a203d54981e0c32f7b93aa2ee729ba5e9af90",
+      "mode": "100644",
+      "bytes": 5932
+    },
+    {
+      "path": "furnace/datasets/ade/color150.mat",
+      "sha": "c518b64fbbe899d4a8b2705f012eeba795339892",
+      "mode": "100644",
+      "bytes": 502
+    },
+    {
+      "path": "furnace/datasets/cityscapes/__init__.py",
+      "sha": "538cf4da0675873f0f154bb13fb3ef48525fb9ba",
+      "mode": "100644",
+      "bytes": 60
+    },
+    {
+      "path": "furnace/datasets/cityscapes/__pycache__/__init__.cpython-36.pyc",
+      "sha": "699e0f2e4c577e2d8117c8a1e4d27439a3b5f45b",
+      "mode": "100644",
+      "bytes": 192
+    },
+    {
+      "path": "furnace/datasets/cityscapes/__pycache__/__init__.cpython-38.pyc",
+      "sha": "c1c29e2bfb228114b56e635770d40d9e09ad2b93",
+      "mode": "100644",
+      "bytes": 226
+    },
+    {
+      "path": "furnace/datasets/cityscapes/__pycache__/cityscapes.cpython-36.pyc",
+      "sha": "33a5935859aac8837c32d61148747ce669edab65",
+      "mode": "100644",
+      "bytes": 2607
+    },
+    {
+      "path": "furnace/datasets/cityscapes/__pycache__/cityscapes.cpython-38.pyc",
+      "sha": "8e00f8efa92c90930cafd3f792de303e419c5dca",
+      "mode": "100644",
+      "bytes": 2705
+    },
+    {
+      "path": "furnace/datasets/cityscapes/cityscapes.py",
+      "sha": "fc81dc2ae7e2486365b72d4ee0e1f99ab48532ce",
+      "mode": "100644",
+      "bytes": 2871
+    },
+    {
+      "path": "furnace/datasets/voc/__init__.py",
+      "sha": "748e97df8215039d25971aba07b3bd037f6af328",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "furnace/datasets/voc/__pycache__/__init__.cpython-36.pyc",
+      "sha": "b357384e0fad80dd2fcd8aceccf25f5794fe00a9",
+      "mode": "100644",
+      "bytes": 171
+    },
+    {
+      "path": "furnace/datasets/voc/__pycache__/__init__.cpython-38.pyc",
+      "sha": "05aed3ee38dd266420f9308598b7ed3c2edd6d07",
+      "mode": "100644",
+      "bytes": 205
+    },
+    {
+      "path": "furnace/datasets/voc/__pycache__/voc.cpython-36.pyc",
+      "sha": "0962f80c99265f568f77bce1dea686d05378e1bc",
+      "mode": "100644",
+      "bytes": 1573
+    },
+    {
+      "path": "furnace/datasets/voc/__pycache__/voc.cpython-38.pyc",
+      "sha": "40a94cafa8523a83f2455b1b0c5e43c7ab3e0f7e",
+      "mode": "100644",
+      "bytes": 1667
+    },
+    {
+      "path": "furnace/datasets/voc/voc.py",
+      "sha": "57db712cb3e238dc10d4b41e10d666756deef337",
+      "mode": "100644",
+      "bytes": 1741
+    },
+    {
+      "path": "furnace/engine/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "furnace/engine/__pycache__/__init__.cpython-36.pyc",
+      "sha": "7f8ebda2c12051f40fe81d778f41da20aab4fb41",
+      "mode": "100644",
+      "bytes": 112
+    },
+    {
+      "path": "furnace/engine/__pycache__/__init__.cpython-38.pyc",
+      "sha": "9355d03ca7a699868fa618615afa415bd824d34c",
+      "mode": "100644",
+      "bytes": 146
+    },
+    {
+      "path": "furnace/engine/__pycache__/engine.cpython-36.pyc",
+      "sha": "e9fe9e0c934f14aadddfc1344aafabfdba067a86",
+      "mode": "100644",
+      "bytes": 5273
+    },
+    {
+      "path": "furnace/engine/__pycache__/engine.cpython-38.pyc",
+      "sha": "d0059882f01c28388fdb06d3b06ad583d930a28a",
+      "mode": "100644",
+      "bytes": 5397
+    },
+    {
+      "path": "furnace/engine/__pycache__/evaluator.cpython-38.pyc",
+      "sha": "c8eeda363847e6915b13afd6654687837aaae77a",
+      "mode": "100644",
+      "bytes": 13674
+    },
+    {
+      "path": "furnace/engine/__pycache__/logger.cpython-36.pyc",
+      "sha": "f826cd025aca16fa6c431557f6d7ea8cdfd1175f",
+      "mode": "100644",
+      "bytes": 3134
+    },
+    {
+      "path": "furnace/engine/__pycache__/logger.cpython-38.pyc",
+      "sha": "cd016642d138f9ad98baa206587dd02f0a81b10c",
+      "mode": "100644",
+      "bytes": 3205
+    },
+    {
+      "path": "furnace/engine/__pycache__/lr_policy.cpython-36.pyc",
+      "sha": "ce5b8944a4616ca9446d816b91cdcd5260491421",
+      "mode": "100644",
+      "bytes": 2613
+    },
+    {
+      "path": "furnace/engine/__pycache__/lr_policy.cpython-38.pyc",
+      "sha": "c648cad9d579bf9cf8270821b3940212070fb8b1",
+      "mode": "100644",
+      "bytes": 2625
+    },
+    {
+      "path": "furnace/engine/__pycache__/version.cpython-36.pyc",
+      "sha": "2a51059715e989c159a62b1e91393c1f0976e8ae",
+      "mode": "100644",
+      "bytes": 132
+    },
+    {
+      "path": "furnace/engine/__pycache__/version.cpython-38.pyc",
+      "sha": "08a98c1d9b687e1cf4a557fa91e994224ab9ee53",
+      "mode": "100644",
+      "bytes": 166
+    },
+    {
+      "path": "furnace/engine/engine.py",
+      "sha": "024f9631ca5991c7778821a2e49c2ce0c0de3820",
+      "mode": "100644",
+      "bytes": 6379
+    },
+    {
+      "path": "furnace/engine/evaluator.py",
+      "sha": "948cb976e9d7b70bfa157d7f5d6432a9946df930",
+      "mode": "100644",
+      "bytes": 24185
+    },
+    {
+      "path": "furnace/engine/logger.py",
+      "sha": "82e885d7431f4f95c84dfd50a2cf7020c42cbffd",
+      "mode": "100644",
+      "bytes": 3070
+    },
+    {
+      "path": "furnace/engine/lr_policy.py",
+      "sha": "9cd53b146bbeb825c059883a368a537215ea4408",
+      "mode": "100644",
+      "bytes": 1889
+    },
+    {
+      "path": "furnace/engine/version.py",
+      "sha": "2331615153124a01daf9f030e2c4d6bcb3a2a240",
+      "mode": "100644",
+      "bytes": 179
+    },
+    {
+      "path": "furnace/seg_opr/__init__.py",
+      "sha": "71f624bbf26e0e904063892d868b7147c5a90f39",
+      "mode": "100644",
+      "bytes": 24
+    },
+    {
+      "path": "furnace/seg_opr/__pycache__/__init__.cpython-36.pyc",
+      "sha": "6cf0c3b9d96419dc58afa80adbf47c3662a08738",
+      "mode": "100644",
+      "bytes": 138
+    },
+    {
+      "path": "furnace/seg_opr/__pycache__/__init__.cpython-38.pyc",
+      "sha": "259cdff7ce91def23538bf7626478ec6f04dc209",
+      "mode": "100644",
+      "bytes": 172
+    },
+    {
+      "path": "furnace/seg_opr/__pycache__/conv_2_5d.cpython-36.pyc",
+      "sha": "81ad23bc74e373314936d54f78cb84df00f13970",
+      "mode": "100644",
+      "bytes": 5771
+    },
+    {
+      "path": "furnace/seg_opr/__pycache__/conv_2_5d.cpython-38.pyc",
+      "sha": "f14d19937a16a43544dd0436213872c85cdf781a",
+      "mode": "100644",
+      "bytes": 5598
+    },
+    {
+      "path": "furnace/seg_opr/__pycache__/loss_opr.cpython-36.pyc",
+      "sha": "574093d29839c98cfb255275fedc096a91daed52",
+      "mode": "100644",
+      "bytes": 7518
+    },
+    {
+      "path": "furnace/seg_opr/__pycache__/loss_opr.cpython-38.pyc",
+      "sha": "ead289e44057d66f990019f03a4eea5ca753a500",
+      "mode": "100644",
+      "bytes": 7443
+    },
+    {
+      "path": "furnace/seg_opr/__pycache__/metric.cpython-38.pyc",
+      "sha": "895b362154cf080f61a0d83a0f8d1ab353e0cb89",
+      "mode": "100644",
+      "bytes": 1988
+    },
+    {
+      "path": "furnace/seg_opr/__pycache__/seg_oprs.cpython-36.pyc",
+      "sha": "e442cbd87933cad3a55c3f25710d5fcd12eba12c",
+      "mode": "100644",
+      "bytes": 6800
+    },
+    {
+      "path": "furnace/seg_opr/__pycache__/seg_oprs.cpython-38.pyc",
+      "sha": "8c1d3907b9fe3e1aa05fa8772950ed3a0777e1e7",
+      "mode": "100644",
+      "bytes": 6647
+    },
+    {
+      "path": "furnace/seg_opr/conv_2_5d.py",
+      "sha": "0c85453cc4d63ce994647c2711a37b6dbee28fd3",
+      "mode": "100644",
+      "bytes": 10073
+    },
+    {
+      "path": "furnace/seg_opr/geo_utils.py",
+      "sha": "2942e564841b1d8464c82e7a3903bca9bedfd1d0",
+      "mode": "100644",
+      "bytes": 1906
+    },
+    {
+      "path": "furnace/seg_opr/loss_opr.py",
+      "sha": "6ed3746c01f929e9732b5f643ad15f482ae3ebf0",
+      "mode": "100644",
+      "bytes": 8453
+    },
+    {
+      "path": "furnace/seg_opr/metric.py",
+      "sha": "b5aca816e90d5cff48f329b9bd22b45cb3d6f45e",
+      "mode": "100644",
+      "bytes": 2395
+    },
+    {
+      "path": "furnace/seg_opr/parallel/parallel_apply.py",
+      "sha": "b56ebc6b66a78356c75b98529b1fb73973e340af",
+      "mode": "100644",
+      "bytes": 3216
+    },
+    {
+      "path": "furnace/seg_opr/rmi_loss.py",
+      "sha": "4e32842f4da2de747a0c0b6a2c37ad0189a81a88",
+      "mode": "100644",
+      "bytes": 13201
+    },
+    {
+      "path": "furnace/seg_opr/seg_oprs.py",
+      "sha": "0cce9c1a195372b217494e0b184b83a6d704bbb3",
+      "mode": "100644",
+      "bytes": 7375
+    },
+    {
+      "path": "furnace/seg_opr/sgd.py",
+      "sha": "daea981cc16ab2d1a226b3b2040cb2979e65bf9a",
+      "mode": "100644",
+      "bytes": 1688
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/__init__.py",
+      "sha": "aae49f1404bbb6d7eaa5db1022232124c45b50eb",
+      "mode": "100644",
+      "bytes": 205
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/comm.py",
+      "sha": "ec4c2134ca69581fbc93430b11aadf59a0db08f3",
+      "mode": "100644",
+      "bytes": 4277
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/functions.py",
+      "sha": "5cb020909480cbc8864a096660b4d3235a65eca5",
+      "mode": "100644",
+      "bytes": 2569
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/parallel.py",
+      "sha": "dc95f70709b83b665589aa8d2d6dc2bcc2ddd14e",
+      "mode": "100644",
+      "bytes": 5964
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/parallel_apply.py",
+      "sha": "5e46eb6d46870db93de3c73692f1c254b117219c",
+      "mode": "100644",
+      "bytes": 3389
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/__init__.py",
+      "sha": "9b6261417aff5df08fb769b91f680397e7416c1e",
+      "mode": "100644",
+      "bytes": 585
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/cpu/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/cpu/build.ninja",
+      "sha": "3ee4eab076c39c37a4285661fb2a2536c1578d58",
+      "mode": "100644",
+      "bytes": 1009
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/cpu/operator.cpp",
+      "sha": "31a287047567ccf367a5192a8d91cc0cc8c3c66d",
+      "mode": "100644",
+      "bytes": 394
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/cpu/operator.h",
+      "sha": "4bf3b03bca64d9899a48d0dc1c92c8c4e884bddc",
+      "mode": "100644",
+      "bytes": 642
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/cpu/operator.o",
+      "sha": "bcd44abe98e3f6f1b25184f303fa918dc31809c6",
+      "mode": "100644",
+      "bytes": 1349576
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/cpu/setup.py",
+      "sha": "0c071ed9df41f466f5e5d41975bd46e5709e4a48",
+      "mode": "100644",
+      "bytes": 321
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/cpu/syncbn_cpu.cpp",
+      "sha": "c02cef1ed4f9f38e6770b6f306bd7146e0a2d011",
+      "mode": "100644",
+      "bytes": 1776
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/cpu/syncbn_cpu.o",
+      "sha": "caefe0cefcc304ffe9e950cdec4e205eaeea38ab",
+      "mode": "100644",
+      "bytes": 356096
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/build.ninja",
+      "sha": "3cdbfa6a07e5227c8716287b76c9edcb03dc7788",
+      "mode": "100644",
+      "bytes": 2100
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/common.h",
+      "sha": "c0101bb78b926478ad1e3410b159dadfac166186",
+      "mode": "100644",
+      "bytes": 6145
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/device_tensor.h",
+      "sha": "8a04b32ca58e84e7c133cb7e8e27c7761633747e",
+      "mode": "100644",
+      "bytes": 2558
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/lock",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/operator.cpp",
+      "sha": "af1270f4fd57a18926ef400badfe5bb65ae610ac",
+      "mode": "100644",
+      "bytes": 403
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/operator.h",
+      "sha": "59ac5644623e80897085ad7999a3ee3670fb0a4f",
+      "mode": "100644",
+      "bytes": 648
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/operator.o",
+      "sha": "04ff3706d984c8ec40e5180c2289a4c96d2b0ad2",
+      "mode": "100644",
+      "bytes": 1349672
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/setup.py",
+      "sha": "df1a90e50a2ff248f634b4449352d2aaca66523a",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/syncbn_kernel.cu",
+      "sha": "24ef91b1137ad11912ef9d722fa8be7c909e113a",
+      "mode": "100644",
+      "bytes": 10266
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/src/gpu/syncbn_kernel.cuda.o",
+      "sha": "391949a46f3d45dbd40da83cc432471172d7240f",
+      "mode": "100644",
+      "bytes": 418224
+    },
+    {
+      "path": "furnace/seg_opr/sync_bn/syncbn.py",
+      "sha": "478804cb4bb56373bc35c72578837c2ecb2bad9e",
+      "mode": "100644",
+      "bytes": 9173
+    },
+    {
+      "path": "furnace/tools/__init__.py",
+      "sha": "fb126745a1467eaf6e5a524c47aef98a9b605207",
+      "mode": "100644",
+      "bytes": 163
+    },
+    {
+      "path": "furnace/tools/benchmark/__init__.py",
+      "sha": "2abf808d363caac9c0ab13f9a0d78279d92dc07d",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "furnace/tools/benchmark/compute_flops.py",
+      "sha": "97392ff5f862c1ca5fc39d96343e9d4adc5c6c84",
+      "mode": "100644",
+      "bytes": 3269
+    },
+    {
+      "path": "furnace/tools/benchmark/compute_madd.py",
+      "sha": "17bc8231716fa368e8f4af1981655a1853147afa",
+      "mode": "100644",
+      "bytes": 4961
+    },
+    {
+      "path": "furnace/tools/benchmark/compute_memory.py",
+      "sha": "ad006389fbf16a47c9d3d3b67414206f0808f882",
+      "mode": "100644",
+      "bytes": 3093
+    },
+    {
+      "path": "furnace/tools/benchmark/compute_speed.py",
+      "sha": "e8b519bba06451c4382be6a77439c9f61bb08faf",
+      "mode": "100644",
+      "bytes": 893
+    },
+    {
+      "path": "furnace/tools/benchmark/model_hook.py",
+      "sha": "3f318fcd391ba98faba2246edaace95efdf58e8c",
+      "mode": "100644",
+      "bytes": 5062
+    },
+    {
+      "path": "furnace/tools/benchmark/reporter.py",
+      "sha": "8f478baa62bbd459e2ec54ecf701462452b3120d",
+      "mode": "100644",
+      "bytes": 3875
+    },
+    {
+      "path": "furnace/tools/benchmark/stat_tree.py",
+      "sha": "6c56a806cd180ce8c01c0f00bdd8374425778cf5",
+      "mode": "100644",
+      "bytes": 5682
+    },
+    {
+      "path": "furnace/tools/benchmark/statistics.py",
+      "sha": "2d0231eb5dca819dbacb916e23e77dd849d60adb",
+      "mode": "100644",
+      "bytes": 2888
+    },
+    {
+      "path": "furnace/tools/gluon2pytorch.py",
+      "sha": "59b9f697877ceba12850a914997b8bfd9bc0c70c",
+      "mode": "100644",
+      "bytes": 1612
+    },
+    {
+      "path": "furnace/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "furnace/utils/__pycache__/__init__.cpython-36.pyc",
+      "sha": "a2a93daeb4e1b8380c835721f165cee33f63eecc",
+      "mode": "100644",
+      "bytes": 111
+    },
+    {
+      "path": "furnace/utils/__pycache__/__init__.cpython-38.pyc",
+      "sha": "237484c55a5bc4f84cb0774f7257db2c90e32684",
+      "mode": "100644",
+      "bytes": 145
+    },
+    {
+      "path": "furnace/utils/__pycache__/img_utils.cpython-36.pyc",
+      "sha": "cfdc8e8239536dbc3fb3d83d8463bbb7cfe6f93c",
+      "mode": "100644",
+      "bytes": 4835
+    },
+    {
+      "path": "furnace/utils/__pycache__/img_utils.cpython-38.pyc",
+      "sha": "ab5e09f584f7752ad5a08816fd863ac25c3ad6f0",
+      "mode": "100644",
+      "bytes": 4941
+    },
+    {
+      "path": "furnace/utils/__pycache__/init_func.cpython-36.pyc",
+      "sha": "548b0085c4ea1789cbfbfdca0a3e47ad1a90dfcd",
+      "mode": "100644",
+      "bytes": 3787
+    },
+    {
+      "path": "furnace/utils/__pycache__/init_func.cpython-38.pyc",
+      "sha": "242b096dd21b121deb6024d631cf74c5b77cd519",
+      "mode": "100644",
+      "bytes": 3843
+    },
+    {
+      "path": "furnace/utils/__pycache__/pyt_utils.cpython-36.pyc",
+      "sha": "ca4aad7ea7e0a8c9cfb6507b873471c760311bb0",
+      "mode": "100644",
+      "bytes": 4324
+    },
+    {
+      "path": "furnace/utils/__pycache__/pyt_utils.cpython-38.pyc",
+      "sha": "75baa440f4ee3cd5915b60a80e478ecedfe9146d",
+      "mode": "100644",
+      "bytes": 4331
+    },
+    {
+      "path": "furnace/utils/__pycache__/visualize.cpython-38.pyc",
+      "sha": "c95a65b96144efd052637df37f441ff670e30d15",
+      "mode": "100644",
+      "bytes": 2346
+    },
+    {
+      "path": "furnace/utils/img_utils.py",
+      "sha": "ba920d6ffa42e61c520a2f894cf86e67df0ccb93",
+      "mode": "100644",
+      "bytes": 4928
+    },
+    {
+      "path": "furnace/utils/init_func.py",
+      "sha": "e66b491b886ad267b1381dc8295c585fd66ea88e",
+      "mode": "100644",
+      "bytes": 5768
+    },
+    {
+      "path": "furnace/utils/pyt_utils.py",
+      "sha": "bb50cc3bf3971b483c8e62265c9b097c005d9a30",
+      "mode": "100644",
+      "bytes": 7174
+    },
+    {
+      "path": "furnace/utils/visualize.py",
+      "sha": "38959e39560195120eed0d766c3c8b9590015028",
+      "mode": "100644",
+      "bytes": 2448
+    },
+    {
+      "path": "img/introfigwacv.jpg",
+      "sha": "d1c28cf92c482ee7306445c862b8a2c42925d8e0",
+      "mode": "100644",
+      "bytes": 327038
+    },
+    {
+      "path": "img/revised.png",
+      "sha": "61eaf41c0ca5b5253ab769c98748b698dd49d394",
+      "mode": "100644",
+      "bytes": 80269
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "0cc586d13c238132902ca566961633087b043ffa",
+      "mode": "100644",
+      "bytes": 661
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
