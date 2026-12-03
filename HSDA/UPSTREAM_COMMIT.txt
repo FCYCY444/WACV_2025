@@ -1,0 +1,6 @@
+Original source: https://github.com/Zarhult/HSDA
+Resolved source: https://github.com/Zarhult/HSDA
+Imported upstream SHA: 4231f8f506a91da6747eba26c8fe30cf2b5b0369
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
