@@ -1,0 +1,1519 @@
+{
+  "version": 1,
+  "target": "FCYCY444/WACV_2025",
+  "checked_on": "2026-12-03",
+  "records": [
+    {
+      "repo": "dbacea/ecf-yolov7-tiny",
+      "folder": "ecf-yolov7-tiny",
+      "paper_ids": [
+        "W25-0925"
+      ],
+      "titles": [
+        "ECF-YOLOv7-Tiny: Improving Feature Fusion and the Receptive Field for Lightweight Object Detectors"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "dbacea/ecf-yolov7-tiny",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-0925\n\nECF-YOLOv7-Tiny: Improving Feature Fusion and the Receptive Field for Lightweight Object Detectors\n\n- 轻量检测实现。查看训练配置、模型模块和 CSE、CSP-CAM 的结构。 [源码仓库](https://github.com/dbacea/ecf-yolov7-tiny)\n- 查看 [models](https://github.com/dbacea/ecf-yolov7-tiny/tree/main/models)、[cfg](https://github.com/dbacea/ecf-yolov7-tiny/tree/main/cfg)、[train.py](https://github.com/dbacea/ecf-yolov7-tiny/blob/main/train.py)。[GPL-3.0](https://github.com/dbacea/ecf-yolov7-tiny/blob/main/LICENSE.md)。"
+      }
+    },
+    {
+      "repo": "mburges-cvl/WACV_IAODF",
+      "folder": "WACV_IAODF",
+      "paper_ids": [
+        "W25-1099"
+      ],
+      "titles": [
+        "Interactive Object Detection for Tiny Objects in Large Remotely Sensed Images"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "mburges-cvl/WACV_IAODF",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1099\n\nInteractive Object Detection for Tiny Objects in Large Remotely Sensed Images\n\n- 交互标注工具与模型。查看 RT-DETR 模型目录和交互入口。 [源码仓库](https://github.com/mburges-cvl/WACV_IAODF)\n- 查看 [rtdetr](https://github.com/mburges-cvl/WACV_IAODF/tree/main/rtdetr)、[main.py](https://github.com/mburges-cvl/WACV_IAODF/blob/main/main.py)、[backbone](https://github.com/mburges-cvl/WACV_IAODF/tree/main/backbone)。[MIT](https://github.com/mburges-cvl/WACV_IAODF/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Artcs1/Error-Aware",
+      "folder": "Error-Aware",
+      "paper_ids": [
+        "W25-1233"
+      ],
+      "titles": [
+        "Noise-Aware Evaluation of Object Detectors"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "Artcs1/Error-Aware",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1233\n\nNoise-Aware Evaluation of Object Detectors\n\n- 检测评测工具。查看框扰动数据比较和评估脚本。 [源码仓库](https://github.com/Artcs1/Error-Aware)\n- 查看 [compare_dataset.py](https://github.com/Artcs1/Error-Aware/blob/main/compare_dataset.py)、[fifty_code.py](https://github.com/Artcs1/Error-Aware/blob/main/fifty_code.py)、[qualitative.py](https://github.com/Artcs1/Error-Aware/blob/main/qualitative.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "clxia12/RT-DETRv3",
+      "folder": "RT-DETRv3",
+      "paper_ids": [
+        "W25-1357"
+      ],
+      "titles": [
+        "RT-DETRv3: Real-Time End-to-End Object Detection with Hierarchical Dense Positive Supervision"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "clxia12/RT-DETRv3",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1357\n\nRT-DETRv3: Real-Time End-to-End Object Detection with Hierarchical Dense Positive Supervision\n\n- 实时检测实现。查看层级密集监督配置、训练与导出。 [源码仓库](https://github.com/clxia12/RT-DETRv3)\n- 查看 [configs](https://github.com/clxia12/RT-DETRv3/tree/main/configs)、[scripts](https://github.com/clxia12/RT-DETRv3/tree/main/scripts)、[tools](https://github.com/clxia12/RT-DETRv3/tree/main/tools)。[Apache-2.0](https://github.com/clxia12/RT-DETRv3/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "GFZ/weedsgalore",
+      "folder": "weedsgalore",
+      "paper_ids": [
+        "W25-1555"
+      ],
+      "titles": [
+        "WeedsGalore: A Multispectral and Multitemporal UAV-Based Dataset for Crop and Weed Segmentation in Agricultural Maize Fields"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "GFZ/weedsgalore",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1555\n\nWeedsGalore: A Multispectral and Multitemporal UAV-Based Dataset for Crop and Weed Segmentation in Agricultural Maize Fields\n\n- 农业数据和基线工具。查看数据划分、语义与实例分割配置以及下载说明。 [源码仓库](https://github.com/GFZ/weedsgalore)\n- 查看 [src](https://github.com/GFZ/weedsgalore/tree/main/src)。[Apache-2.0](https://github.com/GFZ/weedsgalore/blob/main/LICENSE)。",
+        "叶面斑块": "W25-1555\n\nWeedsGalore: A Multispectral and Multitemporal UAV-Based Dataset for Crop and Weed Segmentation in Agricultural Maize Fields\n\n- 农业数据和基线工具。查看数据划分、语义与实例分割配置以及下载说明。 [源码仓库](https://github.com/GFZ/weedsgalore)\n- 查看 [src](https://github.com/GFZ/weedsgalore/tree/main/src)。[Apache-2.0](https://github.com/GFZ/weedsgalore/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "vios-s/gmt-leaf-ins-seg",
+      "folder": "gmt-leaf-ins-seg",
+      "paper_ids": [
+        "W25-1048"
+      ],
+      "titles": [
+        "GMT: Guided Mask Transformer for Leaf Instance Segmentation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "vios-s/gmt-leaf-ins-seg",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1048\n\nGMT: Guided Mask Transformer for Leaf Instance Segmentation\n\n- 叶片实例分割实现。查看位置先验、引导掩膜查询和细叶数据配置。 [源码仓库](https://github.com/vios-s/gmt-leaf-ins-seg)\n- 查看 [mask2former](https://github.com/vios-s/gmt-leaf-ins-seg/tree/main/mask2former)、[guide_train_net.py](https://github.com/vios-s/gmt-leaf-ins-seg/blob/main/guide_train_net.py)、[configs/guide_exp](https://github.com/vios-s/gmt-leaf-ins-seg/tree/main/configs/guide_exp)。[MIT](https://github.com/vios-s/gmt-leaf-ins-seg/blob/main/LICENSE)。",
+        "叶面斑块": "W25-1048\n\nGMT: Guided Mask Transformer for Leaf Instance Segmentation\n\n- 叶片实例分割实现。查看位置先验、引导掩膜查询和细叶数据配置。 [源码仓库](https://github.com/vios-s/gmt-leaf-ins-seg)\n- 查看 [mask2former](https://github.com/vios-s/gmt-leaf-ins-seg/tree/main/mask2former)、[guide_train_net.py](https://github.com/vios-s/gmt-leaf-ins-seg/blob/main/guide_train_net.py)、[configs/guide_exp](https://github.com/vios-s/gmt-leaf-ins-seg/tree/main/configs/guide_exp)。[MIT](https://github.com/vios-s/gmt-leaf-ins-seg/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "LittleGrey-hjp/HDPNet",
+      "folder": "HDPNet",
+      "paper_ids": [
+        "W25-1059"
+      ],
+      "titles": [
+        "HDPNet: Hourglass Vision Transformer with Dual-Path Feature Pyramid for Camouflaged Object Detection"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "LittleGrey-hjp/HDPNet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1059\n\nHDPNet: Hourglass Vision Transformer with Dual-Path Feature Pyramid for Camouflaged Object Detection\n\n- 伪装分割实现。查看沙漏编码与双路径特征金字塔。 [源码仓库](https://github.com/LittleGrey-hjp/HDPNet)\n- 查看 [HDPNet_model.py](https://github.com/LittleGrey-hjp/HDPNet/blob/main/HDPNet_model.py)、[test.py](https://github.com/LittleGrey-hjp/HDPNet/blob/main/test.py)、[train.py](https://github.com/LittleGrey-hjp/HDPNet/blob/main/train.py)。许可证待核查。",
+        "叶面斑块": "W25-1059\n\nHDPNet: Hourglass Vision Transformer with Dual-Path Feature Pyramid for Camouflaged Object Detection\n\n- 伪装分割实现。查看沙漏编码与双路径特征金字塔。 [源码仓库](https://github.com/LittleGrey-hjp/HDPNet)\n- 查看 [HDPNet_model.py](https://github.com/LittleGrey-hjp/HDPNet/blob/main/HDPNet_model.py)、[test.py](https://github.com/LittleGrey-hjp/HDPNet/blob/main/test.py)、[train.py](https://github.com/LittleGrey-hjp/HDPNet/blob/main/train.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "ssi-research/DGH",
+      "folder": "DGH",
+      "paper_ids": [
+        "W25-0840"
+      ],
+      "titles": [
+        "Data Generation for Hardware-Friendly Post-Training Quantization"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "ssi-research/DGH",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-0840\n\nData Generation for Hardware-Friendly Post-Training Quantization\n\n- 量化校准实现。查看 DGH 合成与校准评估入口。 [源码仓库](https://github.com/ssi-research/DGH)\n- 查看 [dgh](https://github.com/ssi-research/DGH/tree/main/dgh)、[main.py](https://github.com/ssi-research/DGH/blob/main/main.py)、[model_evaluation](https://github.com/ssi-research/DGH/tree/main/model_evaluation)。[Apache-2.0](https://github.com/ssi-research/DGH/blob/main/LICENSE)。",
+        "叶面斑块": "W25-0840\n\nData Generation for Hardware-Friendly Post-Training Quantization\n\n- 量化校准实现。查看 DGH 合成与校准评估入口。 [源码仓库](https://github.com/ssi-research/DGH)\n- 查看 [dgh](https://github.com/ssi-research/DGH/tree/main/dgh)、[main.py](https://github.com/ssi-research/DGH/blob/main/main.py)、[model_evaluation](https://github.com/ssi-research/DGH/tree/main/model_evaluation)。[Apache-2.0](https://github.com/ssi-research/DGH/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "gsarridis/InDistill",
+      "folder": "InDistill",
+      "paper_ids": [
+        "W25-1092"
+      ],
+      "titles": [
+        "InDistill: Information Flow-Preserving Knowledge Distillation for Model Compression"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "gsarridis/InDistill",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1092\n\nInDistill: Information Flow-Preserving Knowledge Distillation for Model Compression\n\n- 剪枝与蒸馏实现。查看结构剪裁及逐层蒸馏准备代码。 [源码仓库](https://github.com/gsarridis/InDistill)\n- 查看 [prune.py](https://github.com/gsarridis/InDistill/blob/master/prune.py)、[prune.sh](https://github.com/gsarridis/InDistill/blob/master/prune.sh)、[train_aux.sh](https://github.com/gsarridis/InDistill/blob/master/train_aux.sh)。[Apache-2.0](https://github.com/gsarridis/InDistill/blob/master/LICENSE)。",
+        "叶面斑块": "W25-1092\n\nInDistill: Information Flow-Preserving Knowledge Distillation for Model Compression\n\n- 剪枝与蒸馏实现。查看结构剪裁及逐层蒸馏准备代码。 [源码仓库](https://github.com/gsarridis/InDistill)\n- 查看 [prune.py](https://github.com/gsarridis/InDistill/blob/master/prune.py)、[prune.sh](https://github.com/gsarridis/InDistill/blob/master/prune.sh)、[train_aux.sh](https://github.com/gsarridis/InDistill/blob/master/train_aux.sh)。[Apache-2.0](https://github.com/gsarridis/InDistill/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "altair199797/lowformer",
+      "folder": "lowformer",
+      "paper_ids": [
+        "W25-1153"
+      ],
+      "titles": [
+        "LowFormer: Hardware Efficient Design for Convolutional Transformer Backbones"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "altair199797/lowformer",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1153\n\nLowFormer: Hardware Efficient Design for Convolutional Transformer Backbones\n\n- 轻量模型实现。查看模型核心与实测入口。 [源码仓库](https://github.com/altair199797/lowformer)\n- 查看 [lowformer_model.py](https://github.com/altair199797/lowformer/blob/main/lowformer_model.py)、[fast_eval.py](https://github.com/altair199797/lowformer/blob/main/fast_eval.py)、[lowformer](https://github.com/altair199797/lowformer/tree/main/lowformer)。[Apache-2.0](https://github.com/altair199797/lowformer/blob/main/LICENSE)。",
+        "叶面斑块": "W25-1153\n\nLowFormer: Hardware Efficient Design for Convolutional Transformer Backbones\n\n- 轻量模型实现。查看模型核心与实测入口。 [源码仓库](https://github.com/altair199797/lowformer)\n- 查看 [lowformer_model.py](https://github.com/altair199797/lowformer/blob/main/lowformer_model.py)、[fast_eval.py](https://github.com/altair199797/lowformer/blob/main/fast_eval.py)、[lowformer](https://github.com/altair199797/lowformer/tree/main/lowformer)。[Apache-2.0](https://github.com/altair199797/lowformer/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "nickjeliopoulos/PruneOneMoreToken",
+      "folder": "PruneOneMoreToken",
+      "paper_ids": [
+        "W25-1300"
+      ],
+      "titles": [
+        "Pruning One More Token is Enough: Leveraging Latency-Workload Non-Linearities for Vision Transformers on the Edge"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "nickjeliopoulos/PruneOneMoreToken",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1300\n\nPruning One More Token is Enough: Leveraging Latency-Workload Non-Linearities for Vision Transformers on the Edge\n\n- 边缘剪枝和计时工具。查看耗时基准、负载扫描与离线预处理。 [源码仓库](https://github.com/nickjeliopoulos/PruneOneMoreToken)\n- 查看 [benchmark.py](https://github.com/nickjeliopoulos/PruneOneMoreToken/blob/main/benchmark.py)、[offline_computation.py](https://github.com/nickjeliopoulos/PruneOneMoreToken/blob/main/offline_computation.py)、[scripts](https://github.com/nickjeliopoulos/PruneOneMoreToken/tree/main/scripts)。许可证待核查。",
+        "叶面斑块": "W25-1300\n\nPruning One More Token is Enough: Leveraging Latency-Workload Non-Linearities for Vision Transformers on the Edge\n\n- 边缘剪枝和计时工具。查看耗时基准、负载扫描与离线预处理。 [源码仓库](https://github.com/nickjeliopoulos/PruneOneMoreToken)\n- 查看 [benchmark.py](https://github.com/nickjeliopoulos/PruneOneMoreToken/blob/main/benchmark.py)、[offline_computation.py](https://github.com/nickjeliopoulos/PruneOneMoreToken/blob/main/offline_computation.py)、[scripts](https://github.com/nickjeliopoulos/PruneOneMoreToken/tree/main/scripts)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "mmunir127/RapidNet-Official",
+      "folder": "RapidNet-Official",
+      "paper_ids": [
+        "W25-1311"
+      ],
+      "titles": [
+        "RapidNet: Multi-Level Dilated Convolution Based Mobile Backbone"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "mmunir127/RapidNet-Official",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1311\n\nRapidNet: Multi-Level Dilated Convolution Based Mobile Backbone\n\n- 移动骨干实现。查看检测和语义目录及空洞卷积模型。 [源码仓库](https://github.com/mmunir127/RapidNet-Official)\n- 查看 [main.py](https://github.com/mmunir127/RapidNet-Official/blob/main/main.py)、[detection](https://github.com/mmunir127/RapidNet-Official/tree/main/detection)、[models](https://github.com/mmunir127/RapidNet-Official/tree/main/models)。[Apache-2.0](https://github.com/mmunir127/RapidNet-Official/blob/main/LICENSE)。",
+        "叶面斑块": "W25-1311\n\nRapidNet: Multi-Level Dilated Convolution Based Mobile Backbone\n\n- 移动骨干实现。查看检测和语义目录及空洞卷积模型。 [源码仓库](https://github.com/mmunir127/RapidNet-Official)\n- 查看 [main.py](https://github.com/mmunir127/RapidNet-Official/blob/main/main.py)、[detection](https://github.com/mmunir127/RapidNet-Official/tree/main/detection)、[models](https://github.com/mmunir127/RapidNet-Official/tree/main/models)。[Apache-2.0](https://github.com/mmunir127/RapidNet-Official/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "ShenZheng2000/Instance-Warp",
+      "folder": "Instance-Warp",
+      "paper_ids": [
+        "W25-1097"
+      ],
+      "titles": [
+        "Instance-Warp: Saliency Guided Image Warping for Unsupervised Domain Adaptation"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "ShenZheng2000/Instance-Warp",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1097\n\nInstance-Warp: Saliency Guided Image Warping for Unsupervised Domain Adaptation\n\n- 跨域检测实现与子模块。仓库使用 Git 子模块。检测示例入口在 Night-Object-Detection，需同时取得子模块内容。 [源码仓库](https://github.com/ShenZheng2000/Instance-Warp)\n- 查看 [Night-Object-Detection](https://github.com/ShenZheng2000/Instance-Warp/tree/main/Night-Object-Detection)、[MIC](https://github.com/ShenZheng2000/Instance-Warp/tree/main/MIC)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "imatif17/ACIA",
+      "folder": "ACIA",
+      "paper_ids": [
+        "W25-0718"
+      ],
+      "titles": [
+        "Attention-Based Class-Conditioned Alignment for Multi-Source Domain Adaptation of Object Detectors"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "imatif17/ACIA",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-0718\n\nAttention-Based Class-Conditioned Alignment for Multi-Source Domain Adaptation of Object Detectors\n\n- 检测域适配实现。查看类别条件对齐训练和多源域设置。 [源码仓库](https://github.com/imatif17/ACIA)\n- 查看 [train_net.py](https://github.com/imatif17/ACIA/blob/main/train_net.py)、[configs](https://github.com/imatif17/ACIA/tree/main/configs)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "mkang315/PK-YOLO",
+      "folder": "PK-YOLO",
+      "paper_ids": [
+        "W25-1281"
+      ],
+      "titles": [
+        "PK-YOLO: Pretrained Knowledge Guided YOLO for Brain Tumor Detection in Multiplanar MRI Slices"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "mkang315/PK-YOLO",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1281\n\nPK-YOLO: Pretrained Knowledge Guided YOLO for Brain Tumor Detection in Multiplanar MRI Slices\n\n- 领域预训练检测实现。查看 PK 分支和训练、推理入口。 [源码仓库](https://github.com/mkang315/PK-YOLO)\n- 查看 [train_dual.py](https://github.com/mkang315/PK-YOLO/blob/main/train_dual.py)、[benchmarks.py](https://github.com/mkang315/PK-YOLO/blob/main/benchmarks.py)、[detect_dual.py](https://github.com/mkang315/PK-YOLO/blob/main/detect_dual.py)。[GPL-3.0](https://github.com/mkang315/PK-YOLO/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "alextxu/ckd",
+      "folder": "ckd",
+      "paper_ids": [
+        "W25-0787"
+      ],
+      "titles": [
+        "Comparative Knowledge Distillation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "alextxu/ckd",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-0787\n\nComparative Knowledge Distillation\n\n- 蒸馏实现。查看成对监督与学生训练入口。 [源码仓库](https://github.com/alextxu/ckd)\n- 查看 [finetune_student.py](https://github.com/alextxu/ckd/blob/master/finetune_student.py)、[train_student.py](https://github.com/alextxu/ckd/blob/master/train_student.py)、[train_teacher.py](https://github.com/alextxu/ckd/blob/master/train_teacher.py)。许可证待核查。",
+        "叶面斑块": "W25-0787\n\nComparative Knowledge Distillation\n\n- 蒸馏实现。查看成对监督与学生训练入口。 [源码仓库](https://github.com/alextxu/ckd)\n- 查看 [finetune_student.py](https://github.com/alextxu/ckd/blob/master/finetune_student.py)、[train_student.py](https://github.com/alextxu/ckd/blob/master/train_student.py)、[train_teacher.py](https://github.com/alextxu/ckd/blob/master/train_teacher.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "junchen14/LoMaR",
+      "folder": "LoMaR",
+      "paper_ids": [
+        "W25-1144"
+      ],
+      "titles": [
+        "Local Masked Reconstruction for Efficient Self-Supervised Learning on High-Resolution Images"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "junchen14/LoMaR",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1144\n\nLocal Masked Reconstruction for Efficient Self-Supervised Learning on High-Resolution Images\n\n- 无标预训练实现。查看局部掩码重建训练器与局部位置算子。 [源码仓库](https://github.com/junchen14/LoMaR)\n- 查看 [engine_finetune.py](https://github.com/junchen14/LoMaR/blob/main/engine_finetune.py)、[engine_pretrain.py](https://github.com/junchen14/LoMaR/blob/main/engine_pretrain.py)、[main_finetune_lomar.py](https://github.com/junchen14/LoMaR/blob/main/main_finetune_lomar.py)。[CC BY-NC](https://github.com/junchen14/LoMaR/blob/main/LICENSE)。",
+        "叶面斑块": "W25-1144\n\nLocal Masked Reconstruction for Efficient Self-Supervised Learning on High-Resolution Images\n\n- 无标预训练实现。查看局部掩码重建训练器与局部位置算子。 [源码仓库](https://github.com/junchen14/LoMaR)\n- 查看 [engine_finetune.py](https://github.com/junchen14/LoMaR/blob/main/engine_finetune.py)、[engine_pretrain.py](https://github.com/junchen14/LoMaR/blob/main/engine_pretrain.py)、[main_finetune_lomar.py](https://github.com/junchen14/LoMaR/blob/main/main_finetune_lomar.py)。[CC BY-NC](https://github.com/junchen14/LoMaR/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "AdrianIordache/MLFD",
+      "folder": "MLFD",
+      "paper_ids": [
+        "W25-1202"
+      ],
+      "titles": [
+        "Multi-Level Feature Distillation of Joint Teachers Trained on Distinct Image Datasets"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "AdrianIordache/MLFD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1202\n\nMulti-Level Feature Distillation of Joint Teachers Trained on Distinct Image Datasets\n\n- 蒸馏实现。查看多层教师融合与学生训练。 [源码仓库](https://github.com/AdrianIordache/MLFD)\n- 查看 [models.py](https://github.com/AdrianIordache/MLFD/blob/main/models.py)、[train_baseline.py](https://github.com/AdrianIordache/MLFD/blob/main/train_baseline.py)、[train_distillation.py](https://github.com/AdrianIordache/MLFD/blob/main/train_distillation.py)。[Apache-2.0](https://github.com/AdrianIordache/MLFD/blob/main/LICENSE)。",
+        "叶面斑块": "W25-1202\n\nMulti-Level Feature Distillation of Joint Teachers Trained on Distinct Image Datasets\n\n- 蒸馏实现。查看多层教师融合与学生训练。 [源码仓库](https://github.com/AdrianIordache/MLFD)\n- 查看 [models.py](https://github.com/AdrianIordache/MLFD/blob/main/models.py)、[train_baseline.py](https://github.com/AdrianIordache/MLFD/blob/main/train_baseline.py)、[train_distillation.py](https://github.com/AdrianIordache/MLFD/blob/main/train_distillation.py)。[Apache-2.0](https://github.com/AdrianIordache/MLFD/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "gadhane/UniCAM",
+      "folder": "UniCAM",
+      "paper_ids": [
+        "W25-1241"
+      ],
+      "titles": [
+        "On Explaining Knowledge Distillation: Measuring and Visualising the Knowledge Transfer Process"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "gadhane/UniCAM",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1241\n\nOn Explaining Knowledge Distillation: Measuring and Visualising the Knowledge Transfer Process\n\n- 蒸馏解释工具。查看蒸馏训练、相关性度量及特征显示。 [源码仓库](https://github.com/gadhane/UniCAM)\n- 查看 [main_train.py](https://github.com/gadhane/UniCAM/blob/main/main_train.py)、[pdCor_model.py](https://github.com/gadhane/UniCAM/blob/main/pdCor_model.py)、[common.py](https://github.com/gadhane/UniCAM/blob/main/common.py)。[MIT](https://github.com/gadhane/UniCAM/blob/main/LICENSE)。",
+        "叶面斑块": "W25-1241\n\nOn Explaining Knowledge Distillation: Measuring and Visualising the Knowledge Transfer Process\n\n- 蒸馏解释工具。查看蒸馏训练、相关性度量及特征显示。 [源码仓库](https://github.com/gadhane/UniCAM)\n- 查看 [main_train.py](https://github.com/gadhane/UniCAM/blob/main/main_train.py)、[pdCor_model.py](https://github.com/gadhane/UniCAM/blob/main/pdCor_model.py)、[common.py](https://github.com/gadhane/UniCAM/blob/main/common.py)。[MIT](https://github.com/gadhane/UniCAM/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "YoungHyun197/ptq4vm",
+      "folder": "ptq4vm",
+      "paper_ids": [
+        "W25-1302"
+      ],
+      "titles": [
+        "PTQ4VM: Post-Training Quantization for Visual Mamba"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "YoungHyun197/ptq4vm",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1302\n\nPTQ4VM: Post-Training Quantization for Visual Mamba\n\n- 视觉 Mamba 量化实现。查看激活尺度生成与量化评测。 [源码仓库](https://github.com/YoungHyun197/ptq4vm)\n- 查看 [generate_act_scale.py](https://github.com/YoungHyun197/ptq4vm/blob/main/generate_act_scale.py)、[quant.py](https://github.com/YoungHyun197/ptq4vm/blob/main/quant.py)、[tools](https://github.com/YoungHyun197/ptq4vm/tree/main/tools)。[Apache-2.0](https://github.com/YoungHyun197/ptq4vm/blob/main/LICENSE.txt)。",
+        "叶面斑块": "W25-1302\n\nPTQ4VM: Post-Training Quantization for Visual Mamba\n\n- 视觉 Mamba 量化实现。查看激活尺度生成与量化评测。 [源码仓库](https://github.com/YoungHyun197/ptq4vm)\n- 查看 [generate_act_scale.py](https://github.com/YoungHyun197/ptq4vm/blob/main/generate_act_scale.py)、[quant.py](https://github.com/YoungHyun197/ptq4vm/blob/main/quant.py)、[tools](https://github.com/YoungHyun197/ptq4vm/tree/main/tools)。[Apache-2.0](https://github.com/YoungHyun197/ptq4vm/blob/main/LICENSE.txt)。"
+      }
+    },
+    {
+      "repo": "Kookree/SpiralMLP",
+      "folder": "SpiralMLP",
+      "paper_ids": [
+        "W25-1426"
+      ],
+      "titles": [
+        "SpiralMLP: A Lightweight Vision MLP Architecture"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Kookree/SpiralMLP",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1426\n\nSpiralMLP: A Lightweight Vision MLP Architecture\n\n- 模型及 CUDA 算子。查看检测和分类骨干，以及螺旋采样算子实现。 [源码仓库](https://github.com/Kookree/SpiralMLP)\n- 查看 [spiral_fc_kernel.cu](https://github.com/Kookree/SpiralMLP/blob/main/spiral_fc_kernel.cu)、[classification](https://github.com/Kookree/SpiralMLP/tree/main/classification)、[detection](https://github.com/Kookree/SpiralMLP/tree/main/detection)。许可证待核查。",
+        "叶面斑块": "W25-1426\n\nSpiralMLP: A Lightweight Vision MLP Architecture\n\n- 模型及 CUDA 算子。查看检测和分类骨干，以及螺旋采样算子实现。 [源码仓库](https://github.com/Kookree/SpiralMLP)\n- 查看 [spiral_fc_kernel.cu](https://github.com/Kookree/SpiralMLP/blob/main/spiral_fc_kernel.cu)、[classification](https://github.com/Kookree/SpiralMLP/tree/main/classification)、[detection](https://github.com/Kookree/SpiralMLP/tree/main/detection)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "dianagrigore/WeCoLoRA",
+      "folder": "WeCoLoRA",
+      "paper_ids": [
+        "W25-1556"
+      ],
+      "titles": [
+        "Weight Copy and Low-Rank Adaptation for Few-Shot Distillation of Vision Transformers"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "dianagrigore/WeCoLoRA",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1556\n\nWeight Copy and Low-Rank Adaptation for Few-Shot Distillation of Vision Transformers\n\n- 低秩蒸馏实现。查看实际训练命令和 MAE 模块。 [源码仓库](https://github.com/dianagrigore/WeCoLoRA)\n- 查看 [commands](https://github.com/dianagrigore/WeCoLoRA/tree/main/commands)、[mae](https://github.com/dianagrigore/WeCoLoRA/tree/main/mae)、[notebooks](https://github.com/dianagrigore/WeCoLoRA/tree/main/notebooks)。[仓库许可文件](https://github.com/dianagrigore/WeCoLoRA/blob/main/License.txt)。",
+        "叶面斑块": "W25-1556\n\nWeight Copy and Low-Rank Adaptation for Few-Shot Distillation of Vision Transformers\n\n- 低秩蒸馏实现。查看实际训练命令和 MAE 模块。 [源码仓库](https://github.com/dianagrigore/WeCoLoRA)\n- 查看 [commands](https://github.com/dianagrigore/WeCoLoRA/tree/main/commands)、[mae](https://github.com/dianagrigore/WeCoLoRA/tree/main/mae)、[notebooks](https://github.com/dianagrigore/WeCoLoRA/tree/main/notebooks)。[仓库许可文件](https://github.com/dianagrigore/WeCoLoRA/blob/main/License.txt)。"
+      }
+    },
+    {
+      "repo": "tobna/WhatTransformerToFavor",
+      "folder": "WhatTransformerToFavor",
+      "paper_ids": [
+        "W25-1559"
+      ],
+      "titles": [
+        "Which Transformer to Favor: A Comparative Analysis of Efficiency in Vision Transformers"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "tobna/WhatTransformerToFavor",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1559\n\nWhich Transformer to Favor: A Comparative Analysis of Efficiency in Vision Transformers\n\n- 速度与内存评测工具。查看指标配置、模型和训练骨干。 [源码仓库](https://github.com/tobna/WhatTransformerToFavor)\n- 查看 [models.py](https://github.com/tobna/WhatTransformerToFavor/blob/main/models.py)、[train.py](https://github.com/tobna/WhatTransformerToFavor/blob/main/train.py)、[config.py](https://github.com/tobna/WhatTransformerToFavor/blob/main/config.py)。[MIT](https://github.com/tobna/WhatTransformerToFavor/blob/main/LICENSE)。",
+        "叶面斑块": "W25-1559\n\nWhich Transformer to Favor: A Comparative Analysis of Efficiency in Vision Transformers\n\n- 速度与内存评测工具。查看指标配置、模型和训练骨干。 [源码仓库](https://github.com/tobna/WhatTransformerToFavor)\n- 查看 [models.py](https://github.com/tobna/WhatTransformerToFavor/blob/main/models.py)、[train.py](https://github.com/tobna/WhatTransformerToFavor/blob/main/train.py)、[config.py](https://github.com/tobna/WhatTransformerToFavor/blob/main/config.py)。[MIT](https://github.com/tobna/WhatTransformerToFavor/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "ShubhamAgarwal12/WARLearn",
+      "folder": "WARLearn",
+      "paper_ids": [
+        "W25-1553"
+      ],
+      "titles": [
+        "WARLearn: Weather-Adaptive Representation Learning"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "ShubhamAgarwal12/WARLearn",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1553\n\nWARLearn: Weather-Adaptive Representation Learning\n\n- 天气鲁棒检测实现。查看低光、天气模型与配置。 [源码仓库](https://github.com/ShubhamAgarwal12/WARLearn)\n- 查看 [model.py](https://github.com/ShubhamAgarwal12/WARLearn/blob/main/model.py)、[model_adverse.py](https://github.com/ShubhamAgarwal12/WARLearn/blob/main/model_adverse.py)、[test.py](https://github.com/ShubhamAgarwal12/WARLearn/blob/main/test.py)。[Apache-2.0](https://github.com/ShubhamAgarwal12/WARLearn/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Zarhult/HSDA",
+      "folder": "HSDA",
+      "paper_ids": [
+        "W25-1070"
+      ],
+      "titles": [
+        "HSDA: High-Frequency Shuffle Data Augmentation for Bird's-Eye-View Map Segmentation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Zarhult/HSDA",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1070\n\nHSDA: High-Frequency Shuffle Data Augmentation for Bird's-Eye-View Map Segmentation\n\n- 频域增广实现。查看频域增广与 BEV 对照配置。 [源码仓库](https://github.com/Zarhult/HSDA)\n- 查看 [dist_train_gpu.sh](https://github.com/Zarhult/HSDA/blob/main/dist_train_gpu.sh)、[setup.py](https://github.com/Zarhult/HSDA/blob/main/setup.py)、[test.py](https://github.com/Zarhult/HSDA/blob/main/test.py)。[Apache-2.0](https://github.com/Zarhult/HSDA/blob/main/LICENSE)。",
+        "叶面斑块": "W25-1070\n\nHSDA: High-Frequency Shuffle Data Augmentation for Bird's-Eye-View Map Segmentation\n\n- 频域增广实现。查看频域增广与 BEV 对照配置。 [源码仓库](https://github.com/Zarhult/HSDA)\n- 查看 [dist_train_gpu.sh](https://github.com/Zarhult/HSDA/blob/main/dist_train_gpu.sh)、[setup.py](https://github.com/Zarhult/HSDA/blob/main/setup.py)、[test.py](https://github.com/Zarhult/HSDA/blob/main/test.py)。[Apache-2.0](https://github.com/Zarhult/HSDA/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "ben0919/ORFormer",
+      "folder": "ORFormer",
+      "paper_ids": [
+        "W25-1255"
+      ],
+      "titles": [
+        "ORFormer: Occlusion-Robust Transformer for Accurate Facial Landmark Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "ben0919/ORFormer",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1255\n\nORFormer: Occlusion-Robust Transformer for Accurate Facial Landmark Detection\n\n- 遮挡鲁棒定位实现。查看模型与主训练脚本。 [源码仓库](https://github.com/ben0919/ORFormer)\n- 查看 [Model](https://github.com/ben0919/ORFormer/tree/main/Model)、[train_ORFormer.py](https://github.com/ben0919/ORFormer/blob/main/train_ORFormer.py)、[test_heatmap_generator.py](https://github.com/ben0919/ORFormer/blob/main/test_heatmap_generator.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "lxysl/PLReMix",
+      "folder": "PLReMix",
+      "paper_ids": [
+        "W25-1283"
+      ],
+      "titles": [
+        "PLReMix: Combating Noisy Labels with Pseudo-Label Relaxed Contrastive Representation Learning"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "lxysl/PLReMix",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1283\n\nPLReMix: Combating Noisy Labels with Pseudo-Label Relaxed Contrastive Representation Learning\n\n- 噪声标签学习实现。查看松弛对比损失与训练入口。 [源码仓库](https://github.com/lxysl/PLReMix)\n- 查看 [losses](https://github.com/lxysl/PLReMix/tree/master/losses)、[train.py](https://github.com/lxysl/PLReMix/blob/master/train.py)、[train_clothing1m.py](https://github.com/lxysl/PLReMix/blob/master/train_clothing1m.py)。[MIT](https://github.com/lxysl/PLReMix/blob/master/LICENSE)。",
+        "叶面斑块": "W25-1283\n\nPLReMix: Combating Noisy Labels with Pseudo-Label Relaxed Contrastive Representation Learning\n\n- 噪声标签学习实现。查看松弛对比损失与训练入口。 [源码仓库](https://github.com/lxysl/PLReMix)\n- 查看 [losses](https://github.com/lxysl/PLReMix/tree/master/losses)、[train.py](https://github.com/lxysl/PLReMix/blob/master/train.py)、[train_clothing1m.py](https://github.com/lxysl/PLReMix/blob/master/train_clothing1m.py)。[MIT](https://github.com/lxysl/PLReMix/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "timbervision/timbervision",
+      "folder": "timbervision",
+      "paper_ids": [
+        "W25-1470"
+      ],
+      "titles": [
+        "TimberVision: A Multi-Task Dataset and Framework for Log-Component Segmentation and Tracking in Autonomous Forestry Operations"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "timbervision/timbervision",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1470\n\nTimberVision: A Multi-Task Dataset and Framework for Log-Component Segmentation and Tracking in Autonomous Forestry Operations\n\n- 数据和分割跟踪实现。查看现场数据、分割示例与跟踪融合评估。许可证含非商业条件。 [源码仓库](https://github.com/timbervision/timbervision)\n- 查看 [demo.py](https://github.com/timbervision/timbervision/blob/main/demo.py)、[config](https://github.com/timbervision/timbervision/tree/main/config)、[eval_fusion.py](https://github.com/timbervision/timbervision/blob/main/eval_fusion.py)。[CC BY-NC](https://github.com/timbervision/timbervision/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "zshanggu/CDMM",
+      "folder": "CDMM",
+      "paper_ids": [
+        "W25-0818"
+      ],
+      "titles": [
+        "Cross-Domain Multi-Modal Few-Shot Object Detection via Rich Text"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "zshanggu/CDMM",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-0818\n\nCross-Domain Multi-Modal Few-Shot Object Detection via Rich Text\n\n- 跨域少样本检测实现。查看类别支持特征、文本聚合及跨域配置。 [源码仓库](https://github.com/zshanggu/CDMM)\n- 查看 [engine.py](https://github.com/zshanggu/CDMM/blob/main/engine.py)、[main.py](https://github.com/zshanggu/CDMM/blob/main/main.py)、[models](https://github.com/zshanggu/CDMM/tree/main/models)。[MIT](https://github.com/zshanggu/CDMM/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "WongKinYiu/GeneralistYOLO",
+      "folder": "GeneralistYOLO",
+      "paper_ids": [
+        "W25-1031"
+      ],
+      "titles": [
+        "Generalist YOLO: Towards Real-Time End-to-End Multi-Task Visual Language Models"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "WongKinYiu/GeneralistYOLO",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1031\n\nGeneralist YOLO: Towards Real-Time End-to-End Multi-Task Visual Language Models\n\n- 多任务识别实现。查看训练头、模型结构和优化设置。 [源码仓库](https://github.com/WongKinYiu/GeneralistYOLO)\n- 查看 [train.ipynb](https://github.com/WongKinYiu/GeneralistYOLO/blob/main/train.ipynb)、[train.py](https://github.com/WongKinYiu/GeneralistYOLO/blob/main/train.py)、[train_dual.py](https://github.com/WongKinYiu/GeneralistYOLO/blob/main/train_dual.py)。[GPL-3.0](https://github.com/WongKinYiu/GeneralistYOLO/blob/main/LICENSE.md)。",
+        "叶面斑块": "W25-1031\n\nGeneralist YOLO: Towards Real-Time End-to-End Multi-Task Visual Language Models\n\n- 多任务识别实现。查看训练头、模型结构和优化设置。 [源码仓库](https://github.com/WongKinYiu/GeneralistYOLO)\n- 查看 [train.ipynb](https://github.com/WongKinYiu/GeneralistYOLO/blob/main/train.ipynb)、[train.py](https://github.com/WongKinYiu/GeneralistYOLO/blob/main/train.py)、[train_dual.py](https://github.com/WongKinYiu/GeneralistYOLO/blob/main/train_dual.py)。[GPL-3.0](https://github.com/WongKinYiu/GeneralistYOLO/blob/main/LICENSE.md)。"
+      }
+    },
+    {
+      "repo": "sreetamasarkar/MaskVD",
+      "folder": "MaskVD",
+      "paper_ids": [
+        "W25-1163"
+      ],
+      "titles": [
+        "MaskVD: Region Masking for Efficient Video Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "sreetamasarkar/MaskVD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1163\n\nMaskVD: Region Masking for Efficient Video Object Detection\n\n- 高效视频检测实现。查看掩蔽模型、速度测试与配置。 [源码仓库](https://github.com/sreetamasarkar/MaskVD)\n- 查看 [configs](https://github.com/sreetamasarkar/MaskVD/tree/main/configs)、[models](https://github.com/sreetamasarkar/MaskVD/tree/main/models)、[scripts](https://github.com/sreetamasarkar/MaskVD/tree/main/scripts)。[MIT](https://github.com/sreetamasarkar/MaskVD/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "patrick-john-ramos/nada",
+      "folder": "nada",
+      "paper_ids": [
+        "W25-1232"
+      ],
+      "titles": [
+        "No Annotations for Object Detection in Art through Stable Diffusion"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "patrick-john-ramos/nada",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1232\n\nNo Annotations for Object Detection in Art through Stable Diffusion\n\n- 弱监督检测实现。三个子目录分别承载语义候选、扩散提示到框及检测器。 [源码仓库](https://github.com/patrick-john-ramos/nada)\n- 查看 [prompt-to-prompt](https://github.com/patrick-john-ramos/nada/tree/main/prompt-to-prompt)、[LLaVA](https://github.com/patrick-john-ramos/nada/tree/main/LLaVA)、[detectron2](https://github.com/patrick-john-ramos/nada/tree/main/detectron2)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "hoenigpeter/randomized_texturing",
+      "folder": "randomized_texturing",
+      "paper_ids": [
+        "W25-1396"
+      ],
+      "titles": [
+        "Shape-Biased Texture Agnostic Representations for Improved Textureless and Metallic Object Detection and 6D Pose Estimation"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "hoenigpeter/randomized_texturing",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1396\n\nShape-Biased Texture Agnostic Representations for Improved Textureless and Metallic Object Detection and 6D Pose Estimation\n\n- 纹理增强工具。查看 3D 纹理扰动训练数据生成脚本。 [源码仓库](https://github.com/hoenigpeter/randomized_texturing)\n- 查看 [blenderproc_scripts](https://github.com/hoenigpeter/randomized_texturing/tree/main/blenderproc_scripts)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "jano1906/TokenRecycling",
+      "folder": "TokenRecycling",
+      "paper_ids": [
+        "W25-1475"
+      ],
+      "titles": [
+        "TORE: Token Recycling in Vision Transformers for Efficient Active Visual Exploration"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "jano1906/TokenRecycling",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1475\n\nTORE: Token Recycling in Vision Transformers for Efficient Active Visual Exploration\n\n- ViT 令牌复用实现。查看 TORE 目录中的模型和训练入口。 [源码仓库](https://github.com/jano1906/TokenRecycling)\n- 查看 [TORE](https://github.com/jano1906/TokenRecycling/tree/main/TORE)。[仓库许可文件](https://github.com/jano1906/TokenRecycling/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Chumsy0725/DGWM",
+      "folder": "DGWM",
+      "paper_ids": [
+        "W25-0906"
+      ],
+      "titles": [
+        "Domain-Guided Weight Modulation for Semi-Supervised Domain Generalization"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "Chumsy0725/DGWM",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-0906\n\nDomain-Guided Weight Modulation for Semi-Supervised Domain Generalization\n\n- 半监督域泛化实现。查看域权重调制及伪标签训练。 [源码仓库](https://github.com/Chumsy0725/DGWM)\n- 查看 [parse_test_res.py](https://github.com/Chumsy0725/DGWM/blob/main/parse_test_res.py)、[train.py](https://github.com/Chumsy0725/DGWM/blob/main/train.py)、[update_oh_path.py](https://github.com/Chumsy0725/DGWM/blob/main/update_oh_path.py)。[MIT](https://github.com/Chumsy0725/DGWM/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Mehrdad-Noori/FDS",
+      "folder": "FDS",
+      "paper_ids": [
+        "W25-0987"
+      ],
+      "titles": [
+        "FDS: Feedback-Guided Domain Synthesis with Multi-Source Conditional Diffusion Models for Domain Generalization"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "Mehrdad-Noori/FDS",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-0987\n\nFDS: Feedback-Guided Domain Synthesis with Multi-Source Conditional Diffusion Models for Domain Generalization\n\n- 域合成训练实现。查看域混合及分类对照。 [源码仓库](https://github.com/Mehrdad-Noori/FDS)\n- 查看 [train_cls.py](https://github.com/Mehrdad-Noori/FDS/blob/main/train_cls.py)、[train_dm.py](https://github.com/Mehrdad-Noori/FDS/blob/main/train_dm.py)、[eval_cls.py](https://github.com/Mehrdad-Noori/FDS/blob/main/eval_cls.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "ChetanMadan/LQ-Adapter",
+      "folder": "LQ-Adapter",
+      "paper_ids": [
+        "W25-1154"
+      ],
+      "titles": [
+        "LQ-Adapter: ViT-Adapter with Learnable Queries for Gallbladder Cancer Detection from Ultrasound Images"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "ChetanMadan/LQ-Adapter",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-1154\n\nLQ-Adapter: ViT-Adapter with Learnable Queries for Gallbladder Cancer Detection from Ultrasound Images\n\n- 检测和分割定位实现。查看查询适配器对应检测和掩膜分支。 [源码仓库](https://github.com/ChetanMadan/LQ-Adapter)\n- 查看 [bbox_to_polygon.py](https://github.com/ChetanMadan/LQ-Adapter/blob/main/bbox_to_polygon.py)、[dcm_to_png.py](https://github.com/ChetanMadan/LQ-Adapter/blob/main/dcm_to_png.py)、[split_k_folds.py](https://github.com/ChetanMadan/LQ-Adapter/blob/main/split_k_folds.py)。[Apache-2.0](https://github.com/ChetanMadan/LQ-Adapter/blob/main/LICENSE.md)。"
+      }
+    },
+    {
+      "repo": "yoshitomo-matsubara/ladon-multi-task-sc2",
+      "folder": "ladon-multi-task-sc2",
+      "paper_ids": [
+        "W25-0654"
+      ],
+      "titles": [
+        "A Multi-Task Supervised Compression Model for Split Computing"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "yoshitomo-matsubara/ladon-multi-task-sc2",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "W25-0654\n\nA Multi-Task Supervised Compression Model for Split Computing\n\n- 分段推理训练实现。查看共享压缩层和多任务配置。 [源码仓库](https://github.com/yoshitomo-matsubara/ladon-multi-task-sc2)\n- 查看 [configs](https://github.com/yoshitomo-matsubara/ladon-multi-task-sc2/tree/main/configs)、[scripts](https://github.com/yoshitomo-matsubara/ladon-multi-task-sc2/tree/main/scripts)。[MIT](https://github.com/yoshitomo-matsubara/ladon-multi-task-sc2/blob/main/LICENSE)。",
+        "叶面斑块": "W25-0654\n\nA Multi-Task Supervised Compression Model for Split Computing\n\n- 分段推理训练实现。查看共享压缩层和多任务配置。 [源码仓库](https://github.com/yoshitomo-matsubara/ladon-multi-task-sc2)\n- 查看 [configs](https://github.com/yoshitomo-matsubara/ladon-multi-task-sc2/tree/main/configs)、[scripts](https://github.com/yoshitomo-matsubara/ladon-multi-task-sc2/tree/main/scripts)。[MIT](https://github.com/yoshitomo-matsubara/ladon-multi-task-sc2/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "techmn/cosnet",
+      "folder": "cosnet",
+      "paper_ids": [
+        "W25-0806"
+      ],
+      "titles": [
+        "COSNet: A Novel Semantic Segmentation Network using Enhanced Boundaries in Cluttered Scenes"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "techmn/cosnet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0806\n\nCOSNet: A Novel Semantic Segmentation Network using Enhanced Boundaries in Cluttered Scenes\n\n- 语义分割实现。查看 COSNet 与边界增强模块。 [源码仓库](https://github.com/techmn/cosnet)\n- 查看 [cosnet.py](https://github.com/techmn/cosnet/blob/main/cosnet.py)、[cosnet_modules.py](https://github.com/techmn/cosnet/blob/main/cosnet_modules.py)、[test.py](https://github.com/techmn/cosnet/blob/main/test.py)。[Apache-2.0](https://github.com/techmn/cosnet/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "julian-klitzing/u-mixformer",
+      "folder": "u-mixformer",
+      "paper_ids": [
+        "W25-1503"
+      ],
+      "titles": [
+        "U-MixFormer: UNet-Like Transformer with Mix-Attention for Efficient Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "julian-klitzing/u-mixformer",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1503\n\nU-MixFormer: UNet-Like Transformer with Mix-Attention for Efficient Semantic Segmentation\n\n- 高效语义分割实现。查看混合注意力模型、配置及示例。 [源码仓库](https://github.com/julian-klitzing/u-mixformer)\n- 查看 [mini_test.py](https://github.com/julian-klitzing/u-mixformer/blob/main/mini_test.py)、[setup.py](https://github.com/julian-klitzing/u-mixformer/blob/main/setup.py)、[sk_run.sh](https://github.com/julian-klitzing/u-mixformer/blob/main/sk_run.sh)。[Apache-2.0](https://github.com/julian-klitzing/u-mixformer/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "rst1991/DUEB",
+      "folder": "DUEB",
+      "paper_ids": [
+        "W25-1507"
+      ],
+      "titles": [
+        "Uncertainty and Energy Based Loss Guided Semi-Supervised Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "rst1991/DUEB",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1507\n\nUncertainty and Energy Based Loss Guided Semi-Supervised Semantic Segmentation\n\n- 半监督语义分割实现。查看 Cityscapes、VOC 和共享损失实现。 [源码仓库](https://github.com/rst1991/DUEB)\n- 查看 [exp_city](https://github.com/rst1991/DUEB/tree/main/exp_city)、[exp_voc](https://github.com/rst1991/DUEB/tree/main/exp_voc)、[furnace](https://github.com/rst1991/DUEB/tree/main/furnace)。[MIT](https://github.com/rst1991/DUEB/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "dammsi/AnomalyDINO",
+      "folder": "AnomalyDINO",
+      "paper_ids": [
+        "W25-0708"
+      ],
+      "titles": [
+        "AnomalyDINO: Boosting Patch-Based Few-Shot Anomaly Detection with DINOv2"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "dammsi/AnomalyDINO",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0708\n\nAnomalyDINO: Boosting Patch-Based Few-Shot Anomaly Detection with DINOv2\n\n- 异常定位实现。查看正常参考库构建和局部近邻异常图。 [源码仓库](https://github.com/dammsi/AnomalyDINO)\n- 查看 [run_anomalydino.py](https://github.com/dammsi/AnomalyDINO/blob/main/run_anomalydino.py)、[run_anomalydino_batched.py](https://github.com/dammsi/AnomalyDINO/blob/main/run_anomalydino_batched.py)、[demo_AnomalyDINO.ipynb](https://github.com/dammsi/AnomalyDINO/blob/main/demo_AnomalyDINO.ipynb)。[Apache-2.0](https://github.com/dammsi/AnomalyDINO/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "alimoorreza/segbuilder-v1",
+      "folder": "segbuilder-v1",
+      "paper_ids": [
+        "W25-1373"
+      ],
+      "titles": [
+        "SegBuilder: A Semi-Automatic Annotation Tool for Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "alimoorreza/segbuilder-v1",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1373\n\nSegBuilder: A Semi-Automatic Annotation Tool for Segmentation\n\n- 人工标注工具。查看本地 Dash 应用和数据导入入口。 [源码仓库](https://github.com/alimoorreza/segbuilder-v1)\n- 查看 [app](https://github.com/alimoorreza/segbuilder-v1/tree/main/app)、[compose.yaml](https://github.com/alimoorreza/segbuilder-v1/blob/main/compose.yaml)、[create_user_aws.py](https://github.com/alimoorreza/segbuilder-v1/blob/main/create_user_aws.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "pomoron/craac-anno",
+      "folder": "craac-anno",
+      "paper_ids": [
+        "W25-0810"
+      ],
+      "titles": [
+        "CRAAC: Consistency Regularised Active Learning with Automatic Corrections for Real-Life Road Image Annotations"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "pomoron/craac-anno",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0810\n\nCRAAC: Consistency Regularised Active Learning with Automatic Corrections for Real-Life Road Image Annotations\n\n- 标注复核与实例分割实现。查看一致性打分与人工修订流程。作者附件中的匿名地址现跳转到此仓库。 [源码仓库](https://github.com/pomoron/craac-anno)\n- 查看 [src](https://github.com/pomoron/craac-anno/tree/main/src)、[main.py](https://github.com/pomoron/craac-anno/blob/main/main.py)、[config](https://github.com/pomoron/craac-anno/tree/main/config)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "imedslab/SAUNA",
+      "folder": "SAUNA",
+      "paper_ids": [
+        "W25-1080"
+      ],
+      "titles": [
+        "Image-Level Regression for Uncertainty-Aware Retinal Image Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "imedslab/SAUNA",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1080\n\nImage-Level Regression for Uncertainty-Aware Retinal Image Segmentation\n\n- 软标注分割实现。查看掩膜不确定性生成与实验设置。 [源码仓库](https://github.com/imedslab/SAUNA)\n- 查看 [mlpipeline](https://github.com/imedslab/SAUNA/tree/main/mlpipeline)、[workdir/config](https://github.com/imedslab/SAUNA/tree/main/workdir/config)、[setup.py](https://github.com/imedslab/SAUNA/blob/main/setup.py)。[MIT](https://github.com/imedslab/SAUNA/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Mwxinnn/UniAS",
+      "folder": "UniAS",
+      "paper_ids": [
+        "W25-1477"
+      ],
+      "titles": [
+        "Towards Accurate Unified Anomaly Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Mwxinnn/UniAS",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1477\n\nTowards Accurate Unified Anomaly Segmentation\n\n- 异常分割实现。查看多尺度异常分割及评测配置。 [源码仓库](https://github.com/Mwxinnn/UniAS)\n- 查看 [train_val.py](https://github.com/Mwxinnn/UniAS/blob/main/train_val.py)、[__init__.py](https://github.com/Mwxinnn/UniAS/blob/main/__init__.py)、[configs](https://github.com/Mwxinnn/UniAS/tree/main/configs)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "avigupta2798/CIRCOD",
+      "folder": "CIRCOD",
+      "paper_ids": [
+        "W25-0767"
+      ],
+      "titles": [
+        "CIRCOD: Co-Saliency Inspired Referring Camouflaged Object Discovery"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "avigupta2798/CIRCOD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0767\n\nCIRCOD: Co-Saliency Inspired Referring Camouflaged Object Discovery\n\n- 参考图分割实现。查看参考图输入与共显著掩膜。 [源码仓库](https://github.com/avigupta2798/CIRCOD)\n- 查看 [test_main.py](https://github.com/avigupta2798/CIRCOD/blob/main/test_main.py)、[test_sen.py](https://github.com/avigupta2798/CIRCOD/blob/main/test_sen.py)、[train_main.py](https://github.com/avigupta2798/CIRCOD/blob/main/train_main.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "GregoirePetit/EchoDFKD",
+      "folder": "EchoDFKD",
+      "paper_ids": [
+        "W25-0926"
+      ],
+      "titles": [
+        "EchoDFKD: Data-Free Knowledge Distillation for Cardiac Ultrasound Segmentation using Synthetic Data"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "GregoirePetit/EchoDFKD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0926\n\nEchoDFKD: Data-Free Knowledge Distillation for Cardiac Ultrasound Segmentation using Synthetic Data\n\n- 分割蒸馏实现。查看教师伪掩膜、推理示例与核心代码。 [源码仓库](https://github.com/GregoirePetit/EchoDFKD)\n- 查看 [core](https://github.com/GregoirePetit/EchoDFKD/tree/main/core)、[echonet_a4c_example.py](https://github.com/GregoirePetit/EchoDFKD/blob/main/echonet_a4c_example.py)、[settings.py](https://github.com/GregoirePetit/EchoDFKD/blob/main/settings.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "eceo-epfl/ScaleProtoSeg",
+      "folder": "ScaleProtoSeg",
+      "paper_ids": [
+        "W25-1206"
+      ],
+      "titles": [
+        "Multi-Scale Grouped Prototypes for Interpretable Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "eceo-epfl/ScaleProtoSeg",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1206\n\nMulti-Scale Grouped Prototypes for Interpretable Semantic Segmentation\n\n- 语义分割实现。查看分组原型的训练、裁剪脚本和语义解码器。 [源码仓库](https://github.com/eceo-epfl/ScaleProtoSeg)\n- 查看 [prune.py](https://github.com/eceo-epfl/ScaleProtoSeg/blob/main/prune.py)、[setup.py](https://github.com/eceo-epfl/ScaleProtoSeg/blob/main/setup.py)、[train_and_test.py](https://github.com/eceo-epfl/ScaleProtoSeg/blob/main/train_and_test.py)。[MIT](https://github.com/eceo-epfl/ScaleProtoSeg/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "sinahmr/NACLIP",
+      "folder": "NACLIP",
+      "paper_ids": [
+        "W25-1267"
+      ],
+      "titles": [
+        "Pay Attention to Your Neighbours: Training-Free Open-Vocabulary Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "sinahmr/NACLIP",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1267\n\nPay Attention to Your Neighbours: Training-Free Open-Vocabulary Semantic Segmentation\n\n- 邻域语义分割实现。查看训练外评估、模型与数据加载。 [源码仓库](https://github.com/sinahmr/NACLIP)\n- 查看 [eval.py](https://github.com/sinahmr/NACLIP/blob/main/eval.py)、[configs](https://github.com/sinahmr/NACLIP/tree/main/configs)、[test_all.sh](https://github.com/sinahmr/NACLIP/blob/main/test_all.sh)。[MIT](https://github.com/sinahmr/NACLIP/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "NVlabs/SemPLeS",
+      "folder": "SemPLeS",
+      "paper_ids": [
+        "W25-1385"
+      ],
+      "titles": [
+        "Semantic Prompt Learning for Weakly-Supervised Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "NVlabs/SemPLeS",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1385\n\nSemantic Prompt Learning for Weakly-Supervised Semantic Segmentation\n\n- 弱监督语义分割实现。查看语义提示伪掩膜生成和在线重训练组件。 [源码仓库](https://github.com/NVlabs/SemPLeS)\n- 查看 [OnlineRetraining](https://github.com/NVlabs/SemPLeS/tree/main/OnlineRetraining)、[models.py](https://github.com/NVlabs/SemPLeS/blob/main/models.py)、[models123.py](https://github.com/NVlabs/SemPLeS/blob/main/models123.py)。[仓库许可文件](https://github.com/NVlabs/SemPLeS/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "HanningChen/VLTP",
+      "folder": "VLTP",
+      "paper_ids": [
+        "W25-1547"
+      ],
+      "titles": [
+        "VLTP: Vision-Language Guided Token Pruning for Task-Oriented Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "HanningChen/VLTP",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1547\n\nVLTP: Vision-Language Guided Token Pruning for Task-Oriented Segmentation\n\n- 部分分割实现与评测脚本。已看到模型和评测文件。作者 README 仍标注发布说明待补。 [源码仓库](https://github.com/HanningChen/VLTP)\n- 查看 [model](https://github.com/HanningChen/VLTP/tree/main/model)、[eval.sh](https://github.com/HanningChen/VLTP/blob/main/eval.sh)、[app.py](https://github.com/HanningChen/VLTP/blob/main/app.py)。[仓库许可文件](https://github.com/HanningChen/VLTP/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "MingyuShengSMY/AMNCutter",
+      "folder": "AMNCutter",
+      "paper_ids": [
+        "W25-0700"
+      ],
+      "titles": [
+        "AMNCutter: Affinity-Attention-Guided Multi-View Normalized Cutter for Unsupervised Surgical Instrument Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "MingyuShengSMY/AMNCutter",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0700\n\nAMNCutter: Affinity-Attention-Guided Multi-View Normalized Cutter for Unsupervised Surgical Instrument Segmentation\n\n- 无监督分割实现。查看亲和图、归一化切分及数据预处理。 [源码仓库](https://github.com/MingyuShengSMY/AMNCutter)\n- 查看 [dataloader.py](https://github.com/MingyuShengSMY/AMNCutter/blob/main/dataloader.py)、[experiment.py](https://github.com/MingyuShengSMY/AMNCutter/blob/main/experiment.py)、[main.py](https://github.com/MingyuShengSMY/AMNCutter/blob/main/main.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "DSAIL-SKKU/CAMEL",
+      "folder": "CAMEL",
+      "paper_ids": [
+        "W25-0750"
+      ],
+      "titles": [
+        "CAMEL: Confidence-Aware Multi-Task Ensemble Learning with Spatial Information for Retina OCT Image Classification and Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "DSAIL-SKKU/CAMEL",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0750\n\nCAMEL: Confidence-Aware Multi-Task Ensemble Learning with Spatial Information for Retina OCT Image Classification and Segmentation\n\n- 置信度分割实现。查看区域置信度训练和多任务推理。 [源码仓库](https://github.com/DSAIL-SKKU/CAMEL)\n- 查看 [test.ipynb](https://github.com/DSAIL-SKKU/CAMEL/blob/main/test.ipynb)、[train.py](https://github.com/DSAIL-SKKU/CAMEL/blob/main/train.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "hitachi-rd-cv/dfam",
+      "folder": "dfam",
+      "paper_ids": [
+        "W25-0990"
+      ],
+      "titles": [
+        "Feature Design for Bridging SAM and CLIP toward Referring Image Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "hitachi-rd-cv/dfam",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0990\n\nFeature Design for Bridging SAM and CLIP toward Referring Image Segmentation\n\n- 指代分割实现。查看 SAM 解码器的目标特征输入和指代设置。 [源码仓库](https://github.com/hitachi-rd-cv/dfam)\n- 查看 [train_net.py](https://github.com/hitachi-rd-cv/dfam/blob/main/train_net.py)、[configs](https://github.com/hitachi-rd-cv/dfam/tree/main/configs)、[datasets/images](https://github.com/hitachi-rd-cv/dfam/tree/main/datasets/images)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "aimed-gist/MFTrans",
+      "folder": "MFTrans",
+      "paper_ids": [
+        "W25-1178"
+      ],
+      "titles": [
+        "MFTrans: A Multi-Resolution Fusion Transformer for Robust Tumor Segmentation in Whole Slide Images"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "aimed-gist/MFTrans",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1178\n\nMFTrans: A Multi-Resolution Fusion Transformer for Robust Tumor Segmentation in Whole Slide Images\n\n- 高分辨率分割实现。查看多尺度融合、模型与训练入口。 [源码仓库](https://github.com/aimed-gist/MFTrans)\n- 查看 [model.py](https://github.com/aimed-gist/MFTrans/blob/main/model.py)、[test.py](https://github.com/aimed-gist/MFTrans/blob/main/test.py)、[train.py](https://github.com/aimed-gist/MFTrans/blob/main/train.py)。[Apache-2.0](https://github.com/aimed-gist/MFTrans/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "MAXNORM8650/Annotsim",
+      "folder": "Annotsim",
+      "paper_ids": [
+        "W25-1378"
+      ],
+      "titles": [
+        "Self-Supervised Anomaly Segmentation via Diffusion Models with Dynamic Transformer UNet"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "MAXNORM8650/Annotsim",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1378\n\nSelf-Supervised Anomaly Segmentation via Diffusion Models with Dynamic Transformer UNet\n\n- 无监督异常分割实现。查看扩散、网络目标与预测脚本。 [源码仓库](https://github.com/MAXNORM8650/Annotsim)\n- 查看 [GaussianDiffusion.py](https://github.com/MAXNORM8650/Annotsim/blob/main/GaussianDiffusion.py)、[detection.py](https://github.com/MAXNORM8650/Annotsim/blob/main/detection.py)、[setup.py](https://github.com/MAXNORM8650/Annotsim/blob/main/setup.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "PCASOlab/VDST-net",
+      "folder": "VDST-net",
+      "paper_ids": [
+        "W25-0889"
+      ],
+      "titles": [
+        "Disentangling Spatio-Temporal Knowledge for Weakly Supervised Object Detection and Segmentation in Surgical Video"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "PCASOlab/VDST-net",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0889\n\nDisentangling Spatio-Temporal Knowledge for Weakly Supervised Object Detection and Segmentation in Surgical Video\n\n- 视频弱监督定位实现。查看教师学生模型和数据转换。 [源码仓库](https://github.com/PCASOlab/VDST-net)\n- 查看 [data_cholec_reader_convert.py](https://github.com/PCASOlab/VDST-net/blob/main/data_cholec_reader_convert.py)、[data_cholec_seg8k_convert.py](https://github.com/PCASOlab/VDST-net/blob/main/data_cholec_seg8k_convert.py)、[display.py](https://github.com/PCASOlab/VDST-net/blob/main/display.py)。[仓库许可文件](https://github.com/PCASOlab/VDST-net/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "juheonewha/FMD",
+      "folder": "FMD",
+      "paper_ids": [
+        "W25-1010"
+      ],
+      "titles": [
+        "FMD: Comprehensive Data Compression in Medical Domain via Fused Matching Distillation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "juheonewha/FMD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1010\n\nFMD: Comprehensive Data Compression in Medical Domain via Fused Matching Distillation\n\n- 数据蒸馏实现。查看样本缓冲区和数据压缩脚本。 [源码仓库](https://github.com/juheonewha/FMD)\n- 查看 [buffer.py](https://github.com/juheonewha/FMD/blob/main/buffer.py)、[distill.py](https://github.com/juheonewha/FMD/blob/main/distill.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "CEWu/PatchRanking",
+      "folder": "PatchRanking",
+      "paper_ids": [
+        "W25-1265"
+      ],
+      "titles": [
+        "Patch Ranking: Token Pruning as Ranking Prediction for Efficient CLIP"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "CEWu/PatchRanking",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1265\n\nPatch Ranking: Token Pruning as Ranking Prediction for Efficient CLIP\n\n- 剪枝排序实现。查看保留预测器和配置。 [源码仓库](https://github.com/CEWu/PatchRanking)\n- 查看 [parse_test_res.py](https://github.com/CEWu/PatchRanking/blob/main/parse_test_res.py)、[train.py](https://github.com/CEWu/PatchRanking/blob/main/train.py)、[train_predictor.py](https://github.com/CEWu/PatchRanking/blob/main/train_predictor.py)。[MIT](https://github.com/CEWu/PatchRanking/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "ratschlab/ICMSeg",
+      "folder": "ICMSeg",
+      "paper_ids": [
+        "W25-1032"
+      ],
+      "titles": [
+        "Generalizable Single-Source Cross-Modality Medical Image Segmentation via Invariant Causal Mechanisms"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "ratschlab/ICMSeg",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1032\n\nGeneralizable Single-Source Cross-Modality Medical Image Segmentation via Invariant Causal Mechanisms\n\n- 跨模态分割实现。查看域不变训练器、数据加载与分割模型。 [源码仓库](https://github.com/ratschlab/ICMSeg)\n- 查看 [trainer.py](https://github.com/ratschlab/ICMSeg/blob/main/trainer.py)、[data_loader.py](https://github.com/ratschlab/ICMSeg/blob/main/data_loader.py)、[main.py](https://github.com/ratschlab/ICMSeg/blob/main/main.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "Amshaker/MAVOS",
+      "folder": "MAVOS",
+      "paper_ids": [
+        "W25-0933"
+      ],
+      "titles": [
+        "Efficient Video Object Segmentation via Modulated Cross-Attention Memory"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Amshaker/MAVOS",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0933\n\nEfficient Video Object Segmentation via Modulated Cross-Attention Memory\n\n- 视频分割实现。查看 MCA 记忆模块和训练配置。 [源码仓库](https://github.com/Amshaker/MAVOS)\n- 查看 [train.sh](https://github.com/Amshaker/MAVOS/blob/main/train.sh)、[evaluate.sh](https://github.com/Amshaker/MAVOS/blob/main/evaluate.sh)、[configs](https://github.com/Amshaker/MAVOS/tree/main/configs)。[BSD-3-Clause](https://github.com/Amshaker/MAVOS/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "opensourcetorch/Physiology-aware-PolySnake",
+      "folder": "Physiology-aware-PolySnake",
+      "paper_ids": [
+        "W25-1275"
+      ],
+      "titles": [
+        "Physiology-Aware PolySnake for Coronary Vessel Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "opensourcetorch/Physiology-aware-PolySnake",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-1275\n\nPhysiology-Aware PolySnake for Coronary Vessel Segmentation\n\n- 轮廓分割实现。查看轮廓迭代模型及训练设置。 [源码仓库](https://github.com/opensourcetorch/Physiology-aware-PolySnake)\n- 查看 [run.py](https://github.com/opensourcetorch/Physiology-aware-PolySnake/blob/main/run.py)、[train_net.py](https://github.com/opensourcetorch/Physiology-aware-PolySnake/blob/main/train_net.py)、[utils.py](https://github.com/opensourcetorch/Physiology-aware-PolySnake/blob/main/utils.py)。许可证待核查。"
+      }
+    },
+    {
+      "repo": "kabbas570/CAMS-Net",
+      "folder": "CAMS-Net",
+      "paper_ids": [
+        "W25-0752"
+      ],
+      "titles": [
+        "CAMS: Convolution and Attention-Free Mamba-Based Cardiac Image Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "kabbas570/CAMS-Net",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "W25-0752\n\nCAMS: Convolution and Attention-Free Mamba-Based Cardiac Image Segmentation\n\n- 语义分割实现。查看空间与通道聚合、损失和数据入口。 [源码仓库](https://github.com/kabbas570/CAMS-Net)\n- 查看 [inference.py](https://github.com/kabbas570/CAMS-Net/blob/main/inference.py)、[train.py](https://github.com/kabbas570/CAMS-Net/blob/main/train.py)、[Data_Loader](https://github.com/kabbas570/CAMS-Net/tree/main/Data_Loader)。许可证待核查。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+name: Import WACV_2025 source snapshots
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/import-wacv2025.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wacv2025-source-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.repository == 'FCYCY444/WACV_2025'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out archive repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - name: Audit, import and verify actual upstream files
+        shell: bash
+        env:
+          GIT_TERMINAL_PROMPT: "0"
+          GIT_LFS_SKIP_SMUDGE: "1"
+          PYTHONUNBUFFERED: "1"
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config core.hooksPath /dev/null
+          git config core.autocrlf false
+          python scripts/audit_wacv2025.py
+          python scripts/import_wacv2025.py
+          # Run again to independently verify every committed snapshot.
+          python scripts/import_wacv2025.py
