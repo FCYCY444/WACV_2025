@@ -1,0 +1,396 @@
+{
+  "folder": "WhatTransformerToFavor",
+  "repo": "tobna/WhatTransformerToFavor",
+  "resolved_repo": "tobna/WhatTransformerToFavor",
+  "status": "imported",
+  "upstream_commit": "b8b89d3da9d169f69084a14c155ce479c47a394a",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "45a94da539d42ff594c996c449fd8c05aef7185df5ab3b0a35822a3ae95f742e",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 62,
+  "code_file_count": 53,
+  "source_bytes": 1514610,
+  "example_file": "config.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "6c2dbfc3deb0dd1f50a4a8e79ddbbe7a57a5b8e7",
+      "mode": "100644",
+      "bytes": 3093
+    },
+    {
+      "path": "LICENSE",
+      "sha": "40c55f78650e93b16c3aed504a1c2330f2fa93d5",
+      "mode": "100644",
+      "bytes": 1080
+    },
+    {
+      "path": "README.md",
+      "sha": "b0feeb394ac535974c51252caf1c9d2da3fbaf8d",
+      "mode": "100644",
+      "bytes": 22672
+    },
+    {
+      "path": "architectures/README.md",
+      "sha": "73dc1f12ee55ace39863f041561f77592b24cf6f",
+      "mode": "100644",
+      "bytes": 510
+    },
+    {
+      "path": "architectures/a_vit.py",
+      "sha": "b6224dcb6b53d558d791d8c992bcf836e44dc07f",
+      "mode": "100644",
+      "bytes": 25086
+    },
+    {
+      "path": "architectures/afno.py",
+      "sha": "e57ee1de98d0b339780db3bc9d816beff67eeb13",
+      "mode": "100644",
+      "bytes": 5139
+    },
+    {
+      "path": "architectures/cait.py",
+      "sha": "d52a4bfcfda443fb87509328158cb8b8de5053fb",
+      "mode": "100644",
+      "bytes": 3318
+    },
+    {
+      "path": "architectures/coat.py",
+      "sha": "37f6f479e86d08f26cc9bdb28ad5fb148e699edf",
+      "mode": "100644",
+      "bytes": 28064
+    },
+    {
+      "path": "architectures/cvt.py",
+      "sha": "d76cf68e12ef3c0277030d0c27d7575b471d49ed",
+      "mode": "100644",
+      "bytes": 14571
+    },
+    {
+      "path": "architectures/deit.py",
+      "sha": "63f34dbe2d97d7c471cef19f118b0961bbd97574",
+      "mode": "100644",
+      "bytes": 24427
+    },
+    {
+      "path": "architectures/dynamic_vit.py",
+      "sha": "985a6edfa892a69ea064f053c7c6a7f65ae36a87",
+      "mode": "100644",
+      "bytes": 28125
+    },
+    {
+      "path": "architectures/efficient_former.py",
+      "sha": "8432084ed4974fc0d4ce8205a97655ce0fa32b7f",
+      "mode": "100644",
+      "bytes": 30504
+    },
+    {
+      "path": "architectures/efficient_mod.py",
+      "sha": "4f9617510c07a217af3f89dd1acd48dbdfcac703",
+      "mode": "100644",
+      "bytes": 18444
+    },
+    {
+      "path": "architectures/efficient_vit.py",
+      "sha": "dba64a45c35656eec17c94f2cd53e4bffd5dba14",
+      "mode": "100644",
+      "bytes": 28701
+    },
+    {
+      "path": "architectures/evit.py",
+      "sha": "7f73d62e34f81f3ff5feabe1367a698af8fabc68",
+      "mode": "100644",
+      "bytes": 33129
+    },
+    {
+      "path": "architectures/fastvit.py",
+      "sha": "02ecb35bb0c0a71d685706725fe4a04c6eb61acf",
+      "mode": "100644",
+      "bytes": 44800
+    },
+    {
+      "path": "architectures/fnet.py",
+      "sha": "a2be2a4e51199e017511e00c7d20de638d2da347",
+      "mode": "100644",
+      "bytes": 5775
+    },
+    {
+      "path": "architectures/focalnet.py",
+      "sha": "718d3632d9c7c89edb02ca95ea45ed5c767cacc5",
+      "mode": "100644",
+      "bytes": 23266
+    },
+    {
+      "path": "architectures/gfnet.py",
+      "sha": "f21f0c0fe81e51ffc36484ee7a96e520f71bd62b",
+      "mode": "100644",
+      "bytes": 15073
+    },
+    {
+      "path": "architectures/halonet.py",
+      "sha": "1e592ed95f9da3f4c1573f650a515e9a8a27035a",
+      "mode": "100644",
+      "bytes": 5164
+    },
+    {
+      "path": "architectures/hivit.py",
+      "sha": "4cff063f8e93f00266611168d0193342ae610006",
+      "mode": "100644",
+      "bytes": 16566
+    },
+    {
+      "path": "architectures/hydra_attention.py",
+      "sha": "bee059d380a243b991d8c4c7700eda0fe837ccae",
+      "mode": "100644",
+      "bytes": 2696
+    },
+    {
+      "path": "architectures/informer.py",
+      "sha": "f13ea333a71a513bce99a12973d74628bd2f9c08",
+      "mode": "100644",
+      "bytes": 8486
+    },
+    {
+      "path": "architectures/linear_transformer.py",
+      "sha": "d4358e7abfa58bfee1ecab924d1cadb60dfc0c42",
+      "mode": "100644",
+      "bytes": 5300
+    },
+    {
+      "path": "architectures/linformer.py",
+      "sha": "d83b4a34eb8d4e0ce2717e11d0bd4dab23630dd5",
+      "mode": "100644",
+      "bytes": 9210
+    },
+    {
+      "path": "architectures/mlp_mixer.py",
+      "sha": "20fede9ef2db7c452498369b64e8517235084fe7",
+      "mode": "100644",
+      "bytes": 3993
+    },
+    {
+      "path": "architectures/next_vit.py",
+      "sha": "a62cc6cbdbae02b7a781e8b80a728673d47de8d9",
+      "mode": "100644",
+      "bytes": 14743
+    },
+    {
+      "path": "architectures/nystrom.py",
+      "sha": "e0b9d67127e4278e2404a5eeba3149396fcc6ef0",
+      "mode": "100644",
+      "bytes": 8630
+    },
+    {
+      "path": "architectures/performer.py",
+      "sha": "5b1e37b82908ba891d4fc07784721bfbc017222e",
+      "mode": "100644",
+      "bytes": 17265
+    },
+    {
+      "path": "architectures/poly_sa.py",
+      "sha": "aaeed58259c2114a8c2c7981a6c183a34afb951a",
+      "mode": "100644",
+      "bytes": 6742
+    },
+    {
+      "path": "architectures/reformer.py",
+      "sha": "21b96b8112867558507cc1141118614aded36941",
+      "mode": "100644",
+      "bytes": 4207
+    },
+    {
+      "path": "architectures/resnet.py",
+      "sha": "fbb767f776876d923ba80748979d779b636bab42",
+      "mode": "100644",
+      "bytes": 2948
+    },
+    {
+      "path": "architectures/rest.py",
+      "sha": "3218b9a398bb0adb1073da486b833e2d58174f38",
+      "mode": "100644",
+      "bytes": 12857
+    },
+    {
+      "path": "architectures/routing_vit.py",
+      "sha": "6bc89ac04c01ad3af644d2b26618e3646afb27fa",
+      "mode": "100644",
+      "bytes": 14204
+    },
+    {
+      "path": "architectures/sinkhorn.py",
+      "sha": "ed5d8b6ac50045958cab6ba425fd6634f4c30d0d",
+      "mode": "100644",
+      "bytes": 8530
+    },
+    {
+      "path": "architectures/slab.py",
+      "sha": "5d6ebcf6c8f0fb13d624511ce0f7062011e61a4c",
+      "mode": "100644",
+      "bytes": 7824
+    },
+    {
+      "path": "architectures/stvit.py",
+      "sha": "5c20dbddf38342362e3291958070e9906bd953ea",
+      "mode": "100644",
+      "bytes": 38693
+    },
+    {
+      "path": "architectures/swiftformer.py",
+      "sha": "c8b49dd3b06978e813c7f445ab4aac68ffbeb349",
+      "mode": "100644",
+      "bytes": 14431
+    },
+    {
+      "path": "architectures/swin.py",
+      "sha": "d640ff693455fe24c3117fb6563661fadb491e1e",
+      "mode": "100644",
+      "bytes": 32803
+    },
+    {
+      "path": "architectures/swin_v2.py",
+      "sha": "4dec6ec7b71ecab8d3a7c7ee7d960fce273a9bab",
+      "mode": "100644",
+      "bytes": 28624
+    },
+    {
+      "path": "architectures/switch_transformer.py",
+      "sha": "c656f230c4bf41edc09c094be6377d78d102f401",
+      "mode": "100644",
+      "bytes": 9724
+    },
+    {
+      "path": "architectures/synthesizer.py",
+      "sha": "70c0013490f6db7d7e6b3d5be41bef938b39b34f",
+      "mode": "100644",
+      "bytes": 13280
+    },
+    {
+      "path": "architectures/token_learner.py",
+      "sha": "cbfd3e935d3e70ff0b404e78ebe6e48be16e0c68",
+      "mode": "100644",
+      "bytes": 8297
+    },
+    {
+      "path": "architectures/tome.py",
+      "sha": "0b8ce35823c7cbbb116de83a2344f9df311dd2db",
+      "mode": "100644",
+      "bytes": 16393
+    },
+    {
+      "path": "architectures/vit.py",
+      "sha": "5fe82de821694fbce18c355815d94c650948c1c6",
+      "mode": "100644",
+      "bytes": 5296
+    },
+    {
+      "path": "architectures/wave_vit.py",
+      "sha": "4c56d5a75c44810935039802ac76e4be5e8173af",
+      "mode": "100644",
+      "bytes": 27588
+    },
+    {
+      "path": "architectures/xcit.py",
+      "sha": "71f3c4bedfe4f8578f8361609a4106f9d5c6af01",
+      "mode": "100644",
+      "bytes": 27217
+    },
+    {
+      "path": "config.py",
+      "sha": "a87cf9c65d6d48cf10165d426b54bcd876f8c4c7",
+      "mode": "100644",
+      "bytes": 2088
+    },
+    {
+      "path": "data.py",
+      "sha": "ea95bf965ec480bb6958df63ce827d9b4358a7e1",
+      "mode": "100644",
+      "bytes": 7390
+    },
+    {
+      "path": "evaluate.py",
+      "sha": "7b001bf0f841d4ba7248b20ce510d440a25264c2",
+      "mode": "100644",
+      "bytes": 4319
+    },
+    {
+      "path": "figures/throughput_vs_acc_size_imsize.png",
+      "sha": "bb2787da1e5a087e0e175d1bce6f4d8ee57ded9b",
+      "mode": "100644",
+      "bytes": 648738
+    },
+    {
+      "path": "licenses/APACHE_2.0.txt",
+      "sha": "b1395e94b016dd1b95b4c7e3ed493e1d0b342917",
+      "mode": "100644",
+      "bytes": 11354
+    },
+    {
+      "path": "licenses/CC-BY-NC_4.0.txt",
+      "sha": "dfa6588c75d8f90789e1a80c4e69c28845ab88c2",
+      "mode": "100644",
+      "bytes": 19337
+    },
+    {
+      "path": "licenses/MIT.txt",
+      "sha": "9cf106272ac3b56b0c4c80218e8fc10a664ca5f4",
+      "mode": "100644",
+      "bytes": 1036
+    },
+    {
+      "path": "main.py",
+      "sha": "f0919686c32ace0f37fb0e8b07769a243efb744b",
+      "mode": "100644",
+      "bytes": 18299
+    },
+    {
+      "path": "metrics.py",
+      "sha": "bce31a74f7075f56b86bd3a9ca2fc949a0b92001",
+      "mode": "100644",
+      "bytes": 23212
+    },
+    {
+      "path": "models.py",
+      "sha": "334bfd74a6a2a880db1c370e9970da87784ca110",
+      "mode": "100644",
+      "bytes": 4556
+    },
+    {
+      "path": "recover.py",
+      "sha": "20745f1ee00ce306052c7598c97aaf108fac6649",
+      "mode": "100644",
+      "bytes": 3917
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "588e1c7cd7cb1bae60978ab6c663eb877980887a",
+      "mode": "100644",
+      "bytes": 171
+    },
+    {
+      "path": "resizing_interface.py",
+      "sha": "5bbf9ab3850d3a504ccb15ad82d82e1b0d79bbe5",
+      "mode": "100644",
+      "bytes": 2965
+    },
+    {
+      "path": "train.py",
+      "sha": "af98187be68edd23069cab7f6d537269d88563f1",
+      "mode": "100644",
+      "bytes": 23643
+    },
+    {
+      "path": "utils.py",
+      "sha": "16c396d00e81bcdd7ccff4b5ccde997ff7eba55f",
+      "mode": "100644",
+      "bytes": 16097
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
