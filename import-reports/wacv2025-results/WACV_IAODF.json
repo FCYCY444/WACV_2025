@@ -1,0 +1,229 @@
+{
+  "folder": "WACV_IAODF",
+  "repo": "mburges-cvl/WACV_IAODF",
+  "resolved_repo": "mburges-cvl/WACV_IAODF",
+  "status": "imported",
+  "upstream_commit": "b9290f05e774c18b8608e30cc85d418d29e3564c",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "743aacdef7d96b2fa1ffb965f5286805c7c73ecd79e3cb4795843c4902cd290f",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 19,
+  "code_file_count": 15,
+  "source_bytes": 177580,
+  "example_file": "main.py",
+  "omitted": [
+    {
+      "path": "attention_maps/attn_0_0.png",
+      "sha": "372d2d77dcd5ed1edea6af00ef51c88117bfd33b",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "attention_maps/attn_1_0.png",
+      "sha": "d5f40ccd340a6c2d69c0acee6b5c2e6460ecd5d7",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "attention_maps/attn_2_0.png",
+      "sha": "0eeac6cad2043fde28b2794f88bdcb96ea64c6a8",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "attention_maps/attn_combined.png",
+      "sha": "976ad44886ee2726d4d065b36e13e3851fe377f3",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "images/1944_10_12_Ludwigshafen_57.csv",
+      "sha": "7abfb162e2a0d73842f053e67dbdcfe6ee9ce07b",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "images/1944_10_12_Ludwigshafen_57.png",
+      "sha": "c6233eedae77d5be1dad6b4e8e659430544c3994",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "images/1944_11_01_Ludwigshafen2017_61.csv",
+      "sha": "a2f22c266ce6f7f12034d6b863024c1db54a3f3c",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "images/1944_11_01_Ludwigshafen2017_61.png",
+      "sha": "2b2ad36f90d04a5ce25ee497ec26dbd316286235",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "images/1945_01_14_Ludwigshafen_58.csv",
+      "sha": "3d161787750a64b86f647e0125d134a41f9d15e3",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "images/1945_01_14_Ludwigshafen_58.png",
+      "sha": "cc882f2310e6268f64561d651da98e3e1c586d7f",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "images/1945_01_14_Ludwigshafen_58_full.png",
+      "sha": "066245f4cce333dc562f3be52807d597a081c45d",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "images/1945_01_14_Ludwigshafen_58_full_craters.csv",
+      "sha": "005b6502583546dd4cecd2d79f1041ee38fc1287",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "images/1945_03_22_Ludwigshafen_59.csv",
+      "sha": "9a8db5bf14dcddf6af3423f669db1ba0cf7aa60b",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "images/1945_03_22_Ludwigshafen_59.png",
+      "sha": "1b94f0496fc4cb88daa03f9616c51a1b1b38c472",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    },
+    {
+      "path": "weights/checkpoint_chai.pth",
+      "sha": "f53fc115f2f7eaf20f24ec86cfd897b03724d60f",
+      "mode": "100644",
+      "reason": "git_lfs_pointer"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha": "5bbf02f3c1253336636e1ac90cb850bbe70d7fd0",
+      "mode": "100644",
+      "bytes": 126
+    },
+    {
+      "path": ".gitignore",
+      "sha": "1816c15eb4ee1c50f11207d2f20e3043facbdc27",
+      "mode": "100644",
+      "bytes": 3184
+    },
+    {
+      "path": "LICENSE",
+      "sha": "74d12faa818a420d4f2381fa3fa9bb05d201de15",
+      "mode": "100644",
+      "bytes": 1070
+    },
+    {
+      "path": "README.md",
+      "sha": "ccf5b5655cef3de2c2a706e9746fdf9160099cea",
+      "mode": "100644",
+      "bytes": 2585
+    },
+    {
+      "path": "backbone/__init__.py",
+      "sha": "ea44c6b430e4d814607d4a0f986463a357d781d0",
+      "mode": "100644",
+      "bytes": 73
+    },
+    {
+      "path": "backbone/common.py",
+      "sha": "72e38d7d8e9f1460ad09eea8d02e16c133a6e054",
+      "mode": "100644",
+      "bytes": 3028
+    },
+    {
+      "path": "backbone/presnet.py",
+      "sha": "9be20d3139de676ae51bfc5cd6805f7c38be82c5",
+      "mode": "100644",
+      "bytes": 7337
+    },
+    {
+      "path": "backbone/test_resnet.py",
+      "sha": "a0169a15a15b5a3c84b90bc9cdbfb6056ef74938",
+      "mode": "100644",
+      "bytes": 2652
+    },
+    {
+      "path": "backbone/utils.py",
+      "sha": "ee250b1c9389cc11d0f553b28f23567e2c3b6860",
+      "mode": "100644",
+      "bytes": 1869
+    },
+    {
+      "path": "main.py",
+      "sha": "5f050bcb379934037dc0602e4e2ed1f48cd2dd73",
+      "mode": "100644",
+      "bytes": 37587
+    },
+    {
+      "path": "rtdetr/__init__.py",
+      "sha": "e6c56d9a47b56332e968dad230c1feeff5a6d7c7",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "rtdetr/box_ops.py",
+      "sha": "a5c9ac1f2463d98d51e233c9cb9cad604a62a7d9",
+      "mode": "100644",
+      "bytes": 2892
+    },
+    {
+      "path": "rtdetr/denoising.py",
+      "sha": "c53762b8fc47cc0a2a8114966dbcb043e82d8957",
+      "mode": "100644",
+      "bytes": 7051
+    },
+    {
+      "path": "rtdetr/hybrid_encoder.py",
+      "sha": "375c77d5425b60a34ad25af5148a071b90a46c13",
+      "mode": "100644",
+      "bytes": 34121
+    },
+    {
+      "path": "rtdetr/predict.py",
+      "sha": "2958146575191e80f67db298ecd8ac5c5df1c664",
+      "mode": "100644",
+      "bytes": 17075
+    },
+    {
+      "path": "rtdetr/rtdetr.py",
+      "sha": "a238b376d1547b54bd73531a08b0a2704b232ebd",
+      "mode": "100644",
+      "bytes": 23622
+    },
+    {
+      "path": "rtdetr/rtdetr_decoder.py",
+      "sha": "375873a42a38b4d6c29ae9f633424d92e88736ff",
+      "mode": "100644",
+      "bytes": 26638
+    },
+    {
+      "path": "rtdetr/rtdetr_postprocessor.py",
+      "sha": "5feb79f2a0dae703d73253564a76fecfa5e7ecda",
+      "mode": "100644",
+      "bytes": 3642
+    },
+    {
+      "path": "rtdetr/utils.py",
+      "sha": "0e3fbecb83786ec30bf8a9a19b66d5af7b30d6ce",
+      "mode": "100644",
+      "bytes": 3005
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

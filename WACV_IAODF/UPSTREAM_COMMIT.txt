@@ -1,0 +1,6 @@
+Original source: https://github.com/mburges-cvl/WACV_IAODF
+Resolved source: https://github.com/mburges-cvl/WACV_IAODF
+Imported upstream SHA: b9290f05e774c18b8608e30cc85d418d29e3564c
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
