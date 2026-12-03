@@ -1,0 +1,6 @@
+Original source: https://github.com/HanningChen/VLTP
+Resolved source: https://github.com/HanningChen/VLTP
+Imported upstream SHA: 07fe490028ee644a771b872f42cef2ab5c67932f
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
