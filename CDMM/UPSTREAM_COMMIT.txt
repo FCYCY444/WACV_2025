@@ -1,0 +1,6 @@
+Original source: https://github.com/zshanggu/CDMM
+Resolved source: https://github.com/zshanggu/CDMM
+Imported upstream SHA: f4647d3c2adc886ba3b5803f81eb97546d3704ee
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
