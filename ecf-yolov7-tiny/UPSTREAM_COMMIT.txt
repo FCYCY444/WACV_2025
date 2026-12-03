@@ -1,0 +1,6 @@
+Original source: https://github.com/dbacea/ecf-yolov7-tiny
+Resolved source: https://github.com/dbacea/ecf-yolov7-tiny
+Imported upstream SHA: 3c336a8a8d94e85783ec16b8e6b38da922ab626c
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
