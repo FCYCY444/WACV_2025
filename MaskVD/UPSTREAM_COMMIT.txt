@@ -1,0 +1,6 @@
+Original source: https://github.com/sreetamasarkar/MaskVD
+Resolved source: https://github.com/sreetamasarkar/MaskVD
+Imported upstream SHA: 75583e9cd6941b39b6803632ad70f4ff65902444
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

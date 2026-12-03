@@ -1,0 +1,606 @@
+{
+  "folder": "MaskVD",
+  "repo": "sreetamasarkar/MaskVD",
+  "resolved_repo": "sreetamasarkar/MaskVD",
+  "status": "imported",
+  "upstream_commit": "75583e9cd6941b39b6803632ad70f4ff65902444",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "166eb8fd7571b98e25131f7d84b8c9e4e5ca59878fa226a1c9d884ac98f5db55",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 97,
+  "code_file_count": 41,
+  "source_bytes": 22896008,
+  "example_file": "backbones/backbone_vit.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "1bdaef7e77f7b1667c1885b05d959d1db91a50bf",
+      "mode": "100644",
+      "bytes": 1071
+    },
+    {
+      "path": "README.md",
+      "sha": "e4ec0cbbe651abe60c285c23df7980120cd242b4",
+      "mode": "100644",
+      "bytes": 2008
+    },
+    {
+      "path": "backbones/backbone_vit.py",
+      "sha": "a1c98f053f6f3419d498adb73f91af12d6b32bd1",
+      "mode": "100644",
+      "bytes": 23415
+    },
+    {
+      "path": "backbones/backbone_windowed.py",
+      "sha": "88f0d5bb404c5d2880ac91897d2e1ebb03df797a",
+      "mode": "100644",
+      "bytes": 18123
+    },
+    {
+      "path": "backbones/backbones.py",
+      "sha": "a96bba7de5be4e129893a1882a254b92921715e1",
+      "mode": "100644",
+      "bytes": 2236
+    },
+    {
+      "path": "backbones/base.py",
+      "sha": "78207868e1bc422d3dfb507c2380744cb92fdf5e",
+      "mode": "100644",
+      "bytes": 5430
+    },
+    {
+      "path": "backbones/blocks.py",
+      "sha": "d5f49af2c866c96815bb649fa8512b1b680688b3",
+      "mode": "100644",
+      "bytes": 20464
+    },
+    {
+      "path": "backbones/counting.py",
+      "sha": "f67b1a9a4f2db09b0b1df7a4be7d0eeca3fd9489",
+      "mode": "100644",
+      "bytes": 5705
+    },
+    {
+      "path": "backbones/modules.py",
+      "sha": "6fe0a1cc7d1652f04607347a7a3df6652377cfea",
+      "mode": "100644",
+      "bytes": 8993
+    },
+    {
+      "path": "backbones/policies.py",
+      "sha": "a48d37d0faa8f8ee3fb2adc7fc7b84b2bb607832",
+      "mode": "100644",
+      "bytes": 3103
+    },
+    {
+      "path": "backbones/utils.py",
+      "sha": "6094a0f16718c0991030bc0f76332c117e41be21",
+      "mode": "100644",
+      "bytes": 8250
+    },
+    {
+      "path": "configs/convert/vitdet_b.txt",
+      "sha": "59a44e1696e4890fdc81cf77e8e9603e38c3842c",
+      "mode": "100644",
+      "bytes": 1715
+    },
+    {
+      "path": "configs/detectron/vitdet_b_coco.py",
+      "sha": "bf62535c6ded379cb91d263fe4ee9651198c6203",
+      "mode": "100644",
+      "bytes": 1742
+    },
+    {
+      "path": "configs/detectron/vitdet_b_vid.py",
+      "sha": "cd4080f59f588a2b2dcce7d952dff7adb0ec18a9",
+      "mode": "100644",
+      "bytes": 2526
+    },
+    {
+      "path": "configs/evaluate/vitdet_kitti/_base_maskvd.yml",
+      "sha": "9957a71241ddd2b06f7ef2182a07ac81a4e10bda",
+      "mode": "100644",
+      "bytes": 749
+    },
+    {
+      "path": "configs/evaluate/vitdet_kitti/_size_672_maskvd.yml",
+      "sha": "3b54dfad6d26007f2fa200987508c02ac0a80a16",
+      "mode": "100644",
+      "bytes": 70
+    },
+    {
+      "path": "configs/evaluate/vitdet_kitti/base_672_maskvd.yml",
+      "sha": "4bc6c685838b68ed2e7e328adbe4b77bee16cd62",
+      "mode": "100644",
+      "bytes": 52
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_ablate_av.yml",
+      "sha": "679c178134e6de63099199525fc19167b522ca2e",
+      "mode": "100644",
+      "bytes": 111
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_base.yml",
+      "sha": "eacdb7288be3aa8da2b2ed112cc5266716917911",
+      "mode": "100644",
+      "bytes": 166
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_base_maskvd.yml",
+      "sha": "a01cae0ab2c6dbfb3a5af9f3b3da79bb8f2aa30d",
+      "mode": "100644",
+      "bytes": 692
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_half.yml",
+      "sha": "face141d778185276257b1791ef604346bf1fb15",
+      "mode": "100644",
+      "bytes": 125
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_size_1024.yml",
+      "sha": "32c380c58638128d58f963711007d259704ba4b9",
+      "mode": "100644",
+      "bytes": 65
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_size_1024_maskvd.yml",
+      "sha": "187ce15f33f6d3a0fbe790a164ca52d9bccc96bd",
+      "mode": "100644",
+      "bytes": 72
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_size_672.yml",
+      "sha": "7b4efef39bd2575ad1d49f5986223779e839bdb5",
+      "mode": "100644",
+      "bytes": 63
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_size_672_maskvd.yml",
+      "sha": "3b54dfad6d26007f2fa200987508c02ac0a80a16",
+      "mode": "100644",
+      "bytes": 70
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_spatial.yml",
+      "sha": "8fd48e4e19849cee7d820e80272e4ff823ba100b",
+      "mode": "100644",
+      "bytes": 109
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_stgt.yml",
+      "sha": "820eaf284628dd6459aab0df16e74b2a2cc2a1fa",
+      "mode": "100644",
+      "bytes": 103
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_temporal.yml",
+      "sha": "77bd8aaae4636e124971e6dff0fe3fda013c546a",
+      "mode": "100644",
+      "bytes": 104
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/_tokenwise.yml",
+      "sha": "21cce80e4d1d8919ae504be371299cc928fa19a6",
+      "mode": "100644",
+      "bytes": 68
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/ablate_av_1024.yml",
+      "sha": "600127dbe9502ea80c682ff5ad4806fc745debc9",
+      "mode": "100644",
+      "bytes": 100
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/ablate_av_672.yml",
+      "sha": "4557cee3abaeb08a797ad07be7da316845255582",
+      "mode": "100644",
+      "bytes": 97
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/base_1024.yml",
+      "sha": "80613d87d4524b83668e3fed4dc3c614dc75f200",
+      "mode": "100644",
+      "bytes": 46
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/base_1024_maskvd.yml",
+      "sha": "9e05c6370bf49adda4cc12ad86b54d3552f76435",
+      "mode": "100644",
+      "bytes": 53
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/base_672.yml",
+      "sha": "e2eb7e0b084183c65a71367de3f9da77d2f6be2d",
+      "mode": "100644",
+      "bytes": 45
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/base_672_maskvd.yml",
+      "sha": "4bc6c685838b68ed2e7e328adbe4b77bee16cd62",
+      "mode": "100644",
+      "bytes": 52
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/base_half_1024.yml",
+      "sha": "d1fc55ed977a47703ca328aa27fb9e047e38b61f",
+      "mode": "100644",
+      "bytes": 62
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/compare_ln_1024.yml",
+      "sha": "174b9e5f002a59f6be4988520177ad6757c314a2",
+      "mode": "100644",
+      "bytes": 176
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/spatial_1024.yml",
+      "sha": "7027b2869d1ed1ac8f2b9a18d1958e06ca4a2991",
+      "mode": "100644",
+      "bytes": 65
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/spatial_672.yml",
+      "sha": "402fc1c376f52c303079583c3c026bfd3ab50a7e",
+      "mode": "100644",
+      "bytes": 64
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/spatial_half_1024.yml",
+      "sha": "7a41f8238f28a9fc347ebc00edf70154fdc8e1c2",
+      "mode": "100644",
+      "bytes": 81
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/spatial_half_672.yml",
+      "sha": "7694fe53e922cc2f037e4351aa63e5f10221c309",
+      "mode": "100644",
+      "bytes": 80
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/spatiotemporal_1024.yml",
+      "sha": "46a5e4906162975a493a4a04d98069c822e32fa1",
+      "mode": "100644",
+      "bytes": 134
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/spatiotemporal_672.yml",
+      "sha": "6fa43cf1e327b90ffdfa54da9dfa05012aed6bb4",
+      "mode": "100644",
+      "bytes": 131
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/spatiotemporal_full_1024.yml",
+      "sha": "91af28d903952faf56f39fbd9734e10fe0b7b5b0",
+      "mode": "100644",
+      "bytes": 90
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/spatiotemporal_full_672.yml",
+      "sha": "fd006b4aeb7d149991c232e404af6edbff21b793",
+      "mode": "100644",
+      "bytes": 89
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/stgt_1024.yml",
+      "sha": "0cf2c9434d20240a5c064d44901de64aca41716d",
+      "mode": "100644",
+      "bytes": 95
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/stgt_672.yml",
+      "sha": "319d3da02cdf15e652935efd74184b5fdb625bfa",
+      "mode": "100644",
+      "bytes": 92
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/temporal_1024.yml",
+      "sha": "fde415386c5dd3d7e55ef06a702cacb135cd10ca",
+      "mode": "100644",
+      "bytes": 115
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/temporal_672.yml",
+      "sha": "2490076ed577a8e9cbf6f0c8e8607f8acffb868d",
+      "mode": "100644",
+      "bytes": 112
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/temporal_full_1024.yml",
+      "sha": "468c144d8e4a9e77548729e57386dd2036cfaf81",
+      "mode": "100644",
+      "bytes": 71
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/temporal_full_672.yml",
+      "sha": "949c7026ee88ca50ab41fa3b2cca76ca271eb9b7",
+      "mode": "100644",
+      "bytes": 70
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/threshold_1024.yml",
+      "sha": "029a8ad33e936977cca36e2d0d316f3f0e46cfea",
+      "mode": "100644",
+      "bytes": 102
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/tokenwise_1024.yml",
+      "sha": "ad904596476a14263ba6c8e187627fc129d7d73d",
+      "mode": "100644",
+      "bytes": 100
+    },
+    {
+      "path": "configs/evaluate/vitdet_vid/tokenwise_672.yml",
+      "sha": "f050040f09dd104b4964c433f65824bde5290404",
+      "mode": "100644",
+      "bytes": 97
+    },
+    {
+      "path": "configs/models/vitdet_b_coco.yml",
+      "sha": "c3bdb0fa200c04efaa1b3cf8332a1c53fcc89904",
+      "mode": "100644",
+      "bytes": 595
+    },
+    {
+      "path": "configs/models/vitdet_b_vid.yml",
+      "sha": "13f83b00d45020b3ba0086cf5338f6ded4df3819",
+      "mode": "100644",
+      "bytes": 113
+    },
+    {
+      "path": "configs/train/vitdet_kitti/_base.yml",
+      "sha": "02a5cdf3d8bacc6e14f4839567afd841c85a0ea4",
+      "mode": "100644",
+      "bytes": 845
+    },
+    {
+      "path": "configs/train/vitdet_kitti/_size_672.yml",
+      "sha": "7b4efef39bd2575ad1d49f5986223779e839bdb5",
+      "mode": "100644",
+      "bytes": 63
+    },
+    {
+      "path": "configs/train/vitdet_kitti/base_672.yml",
+      "sha": "e2eb7e0b084183c65a71367de3f9da77d2f6be2d",
+      "mode": "100644",
+      "bytes": 45
+    },
+    {
+      "path": "configs/train/vitdet_vid/_base.yml",
+      "sha": "77dc78fd059b72f5943a154f8732c83c19099905",
+      "mode": "100644",
+      "bytes": 651
+    },
+    {
+      "path": "configs/train/vitdet_vid/_size_672.yml",
+      "sha": "7b4efef39bd2575ad1d49f5986223779e839bdb5",
+      "mode": "100644",
+      "bytes": 63
+    },
+    {
+      "path": "configs/train/vitdet_vid/base_672.yml",
+      "sha": "e2eb7e0b084183c65a71367de3f9da77d2f6be2d",
+      "mode": "100644",
+      "bytes": 45
+    },
+    {
+      "path": "datasets/heatmap_kitti.npy",
+      "sha": "25ca57be1250fbf29eb91a22d52c5a7b33006fda",
+      "mode": "100644",
+      "bytes": 3932288
+    },
+    {
+      "path": "datasets/heatmap_vid.npy",
+      "sha": "695cadc0cefce592586a317af5be423dd07d236d",
+      "mode": "100644",
+      "bytes": 7372928
+    },
+    {
+      "path": "datasets/kitti_tracking.py",
+      "sha": "e0cc9d58928e9ba98c08f52ac6f42c6df7b27f04",
+      "mode": "100644",
+      "bytes": 8579
+    },
+    {
+      "path": "datasets/transforms.py",
+      "sha": "a60d796ac8c910be732dfb29c702313518b78334",
+      "mode": "100644",
+      "bytes": 9348
+    },
+    {
+      "path": "datasets/vid.py",
+      "sha": "b675615e574e4cfff3153cda6e0f014a422a912e",
+      "mode": "100644",
+      "bytes": 11757
+    },
+    {
+      "path": "environment.yml",
+      "sha": "3d49f36fda8b1f355d45f1c8b008f5ed34fba2bb",
+      "mode": "100644",
+      "bytes": 800
+    },
+    {
+      "path": "heatmap_kitti.npy",
+      "sha": "25ca57be1250fbf29eb91a22d52c5a7b33006fda",
+      "mode": "100644",
+      "bytes": 3932288
+    },
+    {
+      "path": "heatmap_vid.npy",
+      "sha": "695cadc0cefce592586a317af5be423dd07d236d",
+      "mode": "100644",
+      "bytes": 7372928
+    },
+    {
+      "path": "models/vitdet.py",
+      "sha": "7085c642647b08b8fd0dc5eb9534ba3df096442f",
+      "mode": "100644",
+      "bytes": 9932
+    },
+    {
+      "path": "scripts/convert/vitdet.py",
+      "sha": "2f8f590a98eab4fc65652c2dc0b5d270485e3820",
+      "mode": "100755",
+      "bytes": 1678
+    },
+    {
+      "path": "scripts/evaluate/vitdet_kitti.py",
+      "sha": "06ea0114e28bd68bfa643dcdac3c3b02e8fb8eb1",
+      "mode": "100644",
+      "bytes": 2569
+    },
+    {
+      "path": "scripts/evaluate/vitdet_kitti_mask.py",
+      "sha": "95cf28a5f3a23f57bf3a292171145c760f18e483",
+      "mode": "100644",
+      "bytes": 10095
+    },
+    {
+      "path": "scripts/evaluate/vitdet_vid.py",
+      "sha": "0db267caf8621ac7d9a188baee57f83b8b6d5988",
+      "mode": "100755",
+      "bytes": 3421
+    },
+    {
+      "path": "scripts/evaluate/vitdet_vid.sh",
+      "sha": "b6fbbbd7a9f837de66b5cb754c4a0c6de8dacc7f",
+      "mode": "100755",
+      "bytes": 612
+    },
+    {
+      "path": "scripts/evaluate/vitdet_vid_mask.py",
+      "sha": "928d98de5b0bf27fbf6151a674237087fd8f6bea",
+      "mode": "100644",
+      "bytes": 10981
+    },
+    {
+      "path": "scripts/misc/measure_vitdet_padding.py",
+      "sha": "fdfc2c4a4cadc60709b9374877ba80711c7c6ee5",
+      "mode": "100755",
+      "bytes": 873
+    },
+    {
+      "path": "scripts/train/vitdet_kitti.py",
+      "sha": "17b4fb7656ec2f0ebe213b8c68d6ab16bd7419d4",
+      "mode": "100644",
+      "bytes": 10885
+    },
+    {
+      "path": "scripts/train/vitdet_vid.py",
+      "sha": "8c3db0a03604ae508f8ad51fac3ad2cbecc979f3",
+      "mode": "100644",
+      "bytes": 10824
+    },
+    {
+      "path": "util/__init__.py",
+      "sha": "168f9979a4623806934b0ff1102ac166704e7dec",
+      "mode": "100644",
+      "bytes": 71
+    },
+    {
+      "path": "util/box_ops.py",
+      "sha": "9c088e5bacc88ff7217fc971f5db889f5bb45b39",
+      "mode": "100644",
+      "bytes": 2561
+    },
+    {
+      "path": "util/convert_kittitrack_to_coco.py",
+      "sha": "80684bd8a032d6c69d0e0ec5d3db54419a7359ed",
+      "mode": "100644",
+      "bytes": 7718
+    },
+    {
+      "path": "util/crop.py",
+      "sha": "fcb26125cca771791b0c5eea2f1c1fabcca0348b",
+      "mode": "100644",
+      "bytes": 1361
+    },
+    {
+      "path": "util/datasets.py",
+      "sha": "0dde1f4e6f1e863b33346a15b38ff4c1c76b6c17",
+      "mode": "100644",
+      "bytes": 1902
+    },
+    {
+      "path": "util/lars.py",
+      "sha": "509c5f65b7f68423343121d5676d05ce32d5a6c0",
+      "mode": "100644",
+      "bytes": 1851
+    },
+    {
+      "path": "util/lr_decay.py",
+      "sha": "7fa11f1c581190f1a93c24c7dedde60804ab980b",
+      "mode": "100644",
+      "bytes": 2461
+    },
+    {
+      "path": "util/lr_sched.py",
+      "sha": "98bb41ad4fe3a9a5952d34a1cad1ce4afe392d9d",
+      "mode": "100644",
+      "bytes": 1232
+    },
+    {
+      "path": "util/misc.py",
+      "sha": "61dadebb711eba6637626535fad7a8d2ca435880",
+      "mode": "100644",
+      "bytes": 12053
+    },
+    {
+      "path": "util/misc_det.py",
+      "sha": "dfa9fb5b8f9e44c98e42aa9bb7275f6fa151472d",
+      "mode": "100644",
+      "bytes": 15356
+    },
+    {
+      "path": "util/plot_utils.py",
+      "sha": "0f24bed0d3fe4624aeb231ddd02633f2e58e4bff",
+      "mode": "100644",
+      "bytes": 4514
+    },
+    {
+      "path": "util/pos_embed.py",
+      "sha": "54ab3a65c3d6c3ef63ed396b70bb041454a1051d",
+      "mode": "100644",
+      "bytes": 4040
+    },
+    {
+      "path": "util/scheduler.py",
+      "sha": "aaea25784b5f6651d319184bb1813c8872acee32",
+      "mode": "100644",
+      "bytes": 12614
+    },
+    {
+      "path": "utils/config.py",
+      "sha": "f1661b6760fd8202f196849680265b930f169c18",
+      "mode": "100644",
+      "bytes": 2092
+    },
+    {
+      "path": "utils/evaluate.py",
+      "sha": "c1ded58e490999f4601df9f5c999f8c0fe963e1c",
+      "mode": "100644",
+      "bytes": 4131
+    },
+    {
+      "path": "utils/image.py",
+      "sha": "2afb1b9ff82be7669691faa12cf6984c145e2365",
+      "mode": "100644",
+      "bytes": 3239
+    },
+    {
+      "path": "utils/misc.py",
+      "sha": "504a0b933333acaa7bb8b772ef4ee7a414551627",
+      "mode": "100644",
+      "bytes": 3987
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
