@@ -1,0 +1,6 @@
+Original source: https://github.com/Chumsy0725/DGWM
+Resolved source: https://github.com/Chumsy0725/DGWM
+Imported upstream SHA: 559a90a607ea416c96fb57c2b172dba6a2872a71
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

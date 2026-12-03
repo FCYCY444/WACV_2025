@@ -1,0 +1,168 @@
+{
+  "folder": "DGWM",
+  "repo": "Chumsy0725/DGWM",
+  "resolved_repo": "Chumsy0725/DGWM",
+  "status": "imported",
+  "upstream_commit": "559a90a607ea416c96fb57c2b172dba6a2872a71",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "7c0f1a9f4fdc689eb0f19dfd7f5a95520cb6dcc9d3e56faabf8a487575527d20",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 24,
+  "code_file_count": 9,
+  "source_bytes": 73013,
+  "example_file": "parse_test_res.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "26d793c7c6e480ce1b22ee3b755373d0ab60c411",
+      "mode": "100644",
+      "bytes": 1069
+    },
+    {
+      "path": "README.md",
+      "sha": "1b8f1052291d61cd945d9641d3c73aa2d5adb59b",
+      "mode": "100644",
+      "bytes": 2377
+    },
+    {
+      "path": "configs/datasets/ssdg_officehome.yaml",
+      "sha": "cb99445172f99e24b366ecf9184791f28eab8b22",
+      "mode": "100644",
+      "bytes": 207
+    },
+    {
+      "path": "configs/datasets/ssdg_pacs.yaml",
+      "sha": "f283ee42a1c0dc222a95c2439ce6d19ef4b7e4f3",
+      "mode": "100644",
+      "bytes": 200
+    },
+    {
+      "path": "configs/trainers/DGWM/ssdg_officehome.yaml",
+      "sha": "63fe7999d1519f4ecf9bbb3aefeac49440166ef4",
+      "mode": "100644",
+      "bytes": 537
+    },
+    {
+      "path": "configs/trainers/DGWM/ssdg_pacs.yaml",
+      "sha": "c8e761a6f0e258c413bc1212110e47f95900cc97",
+      "mode": "100644",
+      "bytes": 537
+    },
+    {
+      "path": "datasets/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "datasets/__pycache__/__init__.cpython-38.pyc",
+      "sha": "090f48b5bf5c0cebab9f12540cd4aa0b20509992",
+      "mode": "100644",
+      "bytes": 160
+    },
+    {
+      "path": "datasets/__pycache__/ssdg_digits.cpython-38.pyc",
+      "sha": "fda270dd1a6003bfea9542f69f3a7e57e432cbc1",
+      "mode": "100644",
+      "bytes": 4000
+    },
+    {
+      "path": "datasets/__pycache__/ssdg_officehome.cpython-38.pyc",
+      "sha": "6fcb0a6c67a4ae053c3b230d318ec0b3da9422e8",
+      "mode": "100644",
+      "bytes": 3723
+    },
+    {
+      "path": "datasets/__pycache__/ssdg_pacs.cpython-38.pyc",
+      "sha": "c13c81a532af56a1931ffaffb78782546423d21e",
+      "mode": "100644",
+      "bytes": 5539
+    },
+    {
+      "path": "datasets/__pycache__/ssdg_vlcs.cpython-38.pyc",
+      "sha": "d84c87ece72c7b26403010109d078213c3949776",
+      "mode": "100644",
+      "bytes": 3394
+    },
+    {
+      "path": "datasets/ssdg_officehome.py",
+      "sha": "61fc39faa9ca161a31d373210c3f3a97cddbb640",
+      "mode": "100644",
+      "bytes": 4669
+    },
+    {
+      "path": "datasets/ssdg_pacs.py",
+      "sha": "fe3c56d914d5a4ccb4da4ffb4eb812631bdf39f0",
+      "mode": "100644",
+      "bytes": 7241
+    },
+    {
+      "path": "parse_test_res.py",
+      "sha": "e0c9d27006861a5364657b6c87a1704bf53be510",
+      "mode": "100644",
+      "bytes": 5149
+    },
+    {
+      "path": "scripts/DGWM/run_ssdg.sh",
+      "sha": "26fbccc181b89a969035618938f3dc4aef979230",
+      "mode": "100644",
+      "bytes": 1381
+    },
+    {
+      "path": "train.py",
+      "sha": "ddb349796e00138d710bca7d4f20fc5e768b64c6",
+      "mode": "100644",
+      "bytes": 4804
+    },
+    {
+      "path": "trainers/DGWM.py",
+      "sha": "fe15f0d8c841ac7ff7fda7b88db795000ee84312",
+      "mode": "100644",
+      "bytes": 10656
+    },
+    {
+      "path": "trainers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "trainers/__pycache__/DGWM.cpython-38.pyc",
+      "sha": "6bea920ace509ab837874a7920f1ec2a89eca716",
+      "mode": "100644",
+      "bytes": 7656
+    },
+    {
+      "path": "trainers/__pycache__/__init__.cpython-38.pyc",
+      "sha": "9df9f8c334dd5d991b2c6ee170b7df07fe30fbce",
+      "mode": "100644",
+      "bytes": 160
+    },
+    {
+      "path": "trainers/__pycache__/stylematch.cpython-38.pyc",
+      "sha": "f6bd5d14aedaa4f7c06e392cb7013e1e70b54bdb",
+      "mode": "100644",
+      "bytes": 162
+    },
+    {
+      "path": "trainers/__pycache__/stylematchWACV.cpython-38.pyc",
+      "sha": "c129111c5417b40f16fe6fc6ebfdac8afb409b7c",
+      "mode": "100644",
+      "bytes": 8299
+    },
+    {
+      "path": "update_oh_path.py",
+      "sha": "e19e565f779bbf6ae13f1cb8eac8b68b046eb873",
+      "mode": "100644",
+      "bytes": 1093
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
