@@ -1,0 +1,6 @@
+Original source: https://github.com/vios-s/gmt-leaf-ins-seg
+Resolved source: https://github.com/vios-s/gmt-leaf-ins-seg
+Imported upstream SHA: eee292444f9f78bf631f3a03eef842b52990ac6d
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
