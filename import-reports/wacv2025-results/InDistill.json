@@ -1,0 +1,235 @@
+{
+  "folder": "InDistill",
+  "repo": "gsarridis/InDistill",
+  "resolved_repo": "gsarridis/InDistill",
+  "status": "imported",
+  "upstream_commit": "70f47f063756f52e0bb33c3803350c597d258188",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "71cb3b22d8828679cd46648db89910f165544476eb51d37f97873369556be1b2",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 34,
+  "code_file_count": 16,
+  "source_bytes": 4885784,
+  "example_file": "kd_from_aux_to_student.py",
+  "omitted": [
+    {
+      "path": "results/models/teacher_baseline_cifar10.pt",
+      "sha": "9969db25507c7014bd436069f57e01f4661005db",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    }
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "a847fac4de85487ca0095a79be947898c3e9a3ba",
+      "mode": "100644",
+      "bytes": 1931
+    },
+    {
+      "path": "kd_from_aux_to_student.py",
+      "sha": "865bdc6ebcf01c032a56f04c623c9251596d632b",
+      "mode": "100644",
+      "bytes": 6099
+    },
+    {
+      "path": "kd_from_teacher_to_aux.py",
+      "sha": "5f79cfb569a3d0536407c549eefa540a26c5335a",
+      "mode": "100644",
+      "bytes": 3841
+    },
+    {
+      "path": "methods/pkt.py",
+      "sha": "d9a26d4b32880cba89d079739ff927ae6067ad8c",
+      "mode": "100644",
+      "bytes": 2085
+    },
+    {
+      "path": "models/cnn32.py",
+      "sha": "dfba2e8e69c04f011a08269ac6a6853818fbcf7d",
+      "mode": "100644",
+      "bytes": 3971
+    },
+    {
+      "path": "models/cnn32_small.py",
+      "sha": "d56955e3cd2ee1e2a39f39c5c44c3273d755624d",
+      "mode": "100644",
+      "bytes": 3975
+    },
+    {
+      "path": "models/resnet.py",
+      "sha": "50472a2865a09747a7f2b1303a92bf3cd9f53e89",
+      "mode": "100644",
+      "bytes": 11680
+    },
+    {
+      "path": "prune.py",
+      "sha": "848f13005f96b84a962c06301387164add101681",
+      "mode": "100644",
+      "bytes": 1587
+    },
+    {
+      "path": "prune.sh",
+      "sha": "060fb0bdb79ea610deac7103c8d81118113cda22",
+      "mode": "100644",
+      "bytes": 93
+    },
+    {
+      "path": "pytorch36_environment.yml",
+      "sha": "d8bbd12bd3d5ef2b1d1f8a272d6907f1509c937b",
+      "mode": "100644",
+      "bytes": 4113
+    },
+    {
+      "path": "results.py",
+      "sha": "d297a3e0dcc862f1953403a7b0a73463f32a94e3",
+      "mode": "100644",
+      "bytes": 1168
+    },
+    {
+      "path": "results/models/auxiliary_baseline_cifar10.pt",
+      "sha": "ed6a63b31ed293b1fbf258a938b6c87b95ff2868",
+      "mode": "100644",
+      "bytes": 239962
+    },
+    {
+      "path": "results/models/auxiliary_cifar10.pt",
+      "sha": "40a054017249163571aae18b4f1af91ff8155279",
+      "mode": "100644",
+      "bytes": 236371
+    },
+    {
+      "path": "results/models/pruned_auxiliary_cifar10.pt",
+      "sha": "738a1b60e498515176199add535e24649b38b3cc",
+      "mode": "100644",
+      "bytes": 191770
+    },
+    {
+      "path": "results/models/student_baseline_cifar10.pt",
+      "sha": "07c15eb567415b432dc01ecc2af829953a338c02",
+      "mode": "100644",
+      "bytes": 67802
+    },
+    {
+      "path": "results/models/student_cifar10_indistill_pkt_cls.pt",
+      "sha": "f14b4e12dd21f170302b49fd7137b2d34fe43cff",
+      "mode": "100644",
+      "bytes": 67802
+    },
+    {
+      "path": "results/scores/auxiliary_baseline_cifar10_retrieval.pickle",
+      "sha": "502c64d4c4d6ca96aa874cd07c0159446db2eb94",
+      "mode": "100644",
+      "bytes": 400698
+    },
+    {
+      "path": "results/scores/auxiliary_baseline_cifar10_retrieval_e.pickle",
+      "sha": "890e6b970cc9f0c43dbc4b0b78f4bb1b7056eeb1",
+      "mode": "100644",
+      "bytes": 400698
+    },
+    {
+      "path": "results/scores/auxiliary_cifar10_retrieval.pickle",
+      "sha": "a6c26112b1c4cc99141b7aee18d0049993b9b1bd",
+      "mode": "100644",
+      "bytes": 400700
+    },
+    {
+      "path": "results/scores/auxiliary_cifar10_retrieval_e.pickle",
+      "sha": "3f0dcdb466256da7b930935f0a0e1c1a7418027f",
+      "mode": "100644",
+      "bytes": 400700
+    },
+    {
+      "path": "results/scores/student_baseline_cifar10_retrieval.pickle",
+      "sha": "12967b28a32958f9062f65538f2fd0a4d4ac651d",
+      "mode": "100644",
+      "bytes": 400698
+    },
+    {
+      "path": "results/scores/student_baseline_cifar10_retrieval_e.pickle",
+      "sha": "9f71d488587bec381586bd6e8f9e59787f329516",
+      "mode": "100644",
+      "bytes": 400698
+    },
+    {
+      "path": "results/scores/student_cifar10_indistill_pkt_cls_retrieval.pickle",
+      "sha": "dae90af3873c56af9734ac9c98edd43b6feff1be",
+      "mode": "100644",
+      "bytes": 400698
+    },
+    {
+      "path": "results/scores/student_cifar10_indistill_pkt_cls_retrieval_e.pickle",
+      "sha": "7dc12e72fc70d80190520fc8aa9f2b0f544706de",
+      "mode": "100644",
+      "bytes": 400698
+    },
+    {
+      "path": "results/scores/teacher_baseline_cifar10_retrieval.pickle",
+      "sha": "0b1bcd68de7b3563e72c68400e7869e1d42b4ed4",
+      "mode": "100644",
+      "bytes": 400698
+    },
+    {
+      "path": "results/scores/teacher_baseline_cifar10_retrieval_e.pickle",
+      "sha": "d3f3f62e80efc4c9a41c2f7fa5af26cf004d3bc7",
+      "mode": "100644",
+      "bytes": 400698
+    },
+    {
+      "path": "train_aux.sh",
+      "sha": "d55927eabe984819b55cb9b571b2947f8ad6061a",
+      "mode": "100644",
+      "bytes": 133
+    },
+    {
+      "path": "train_baselines.py",
+      "sha": "f9fe16c59c8222059c2efe2de5ed33d1a9449ce0",
+      "mode": "100644",
+      "bytes": 5054
+    },
+    {
+      "path": "train_baselines.sh",
+      "sha": "269493618df4141c8ebe5907fed49c747014aaae",
+      "mode": "100644",
+      "bytes": 192
+    },
+    {
+      "path": "train_student_from_aux.sh",
+      "sha": "9aa66dea9627ebee815fdf38a9cc0d1b4f95fb0a",
+      "mode": "100644",
+      "bytes": 241
+    },
+    {
+      "path": "utils/loaders.py",
+      "sha": "f65200d92888f00743ae12d8c3c9dfc16656edc9",
+      "mode": "100644",
+      "bytes": 2441
+    },
+    {
+      "path": "utils/retrieval_evaluation.py",
+      "sha": "67283e5d605263da672173686cace72e58fab806",
+      "mode": "100644",
+      "bytes": 8991
+    },
+    {
+      "path": "utils/utils.py",
+      "sha": "e8989061efefe03dcf44c31668cb32e8559e310c",
+      "mode": "100644",
+      "bytes": 6141
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

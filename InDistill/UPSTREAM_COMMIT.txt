@@ -1,0 +1,6 @@
+Original source: https://github.com/gsarridis/InDistill
+Resolved source: https://github.com/gsarridis/InDistill
+Imported upstream SHA: 70f47f063756f52e0bb33c3803350c597d258188
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
