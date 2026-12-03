@@ -1,0 +1,690 @@
+{
+  "folder": "UniCAM",
+  "repo": "gadhane/UniCAM",
+  "resolved_repo": "gadhane/UniCAM",
+  "status": "imported",
+  "upstream_commit": "9968d5728e3eb7040104396b52b1037be06a4b77",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "bef75a431d3477865969ddecbccad93035463ca17e0b1ad10635200f434c1870",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 111,
+  "code_file_count": 105,
+  "source_bytes": 3442138,
+  "example_file": "common.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha": "dfe0770424b2a19faf507a501ebfc23be8f54e7b",
+      "mode": "100644",
+      "bytes": 66
+    },
+    {
+      "path": ".gitignore",
+      "sha": "b69189c804612164ab41e23355a8348badfc3459",
+      "mode": "100644",
+      "bytes": 3381
+    },
+    {
+      "path": "ImageNet_Class_Embedding.pt",
+      "sha": "2b86dd6e6dea9e0bad183fe7e34bb04dc1f84f25",
+      "mode": "100644",
+      "bytes": 3072761
+    },
+    {
+      "path": "KD_Lib/KD/__init__.py",
+      "sha": "67ff50cac162b96dfbe19d8cde631c5ef844f1ed",
+      "mode": "100644",
+      "bytes": 330
+    },
+    {
+      "path": "KD_Lib/KD/common/__init__.py",
+      "sha": "dba980a42e28c25912b5e391c66fc8fb9859fe31",
+      "mode": "100644",
+      "bytes": 34
+    },
+    {
+      "path": "KD_Lib/KD/common/base_class.py",
+      "sha": "910706ce33a2080ad6165e238206cccb448ba962",
+      "mode": "100644",
+      "bytes": 12333
+    },
+    {
+      "path": "KD_Lib/KD/text/BERT2LSTM/IMDB_Dataset.csv",
+      "sha": "a4b4a3f0707db91694176eaca4b5069448317be4",
+      "mode": "100644",
+      "bytes": 8886
+    },
+    {
+      "path": "KD_Lib/KD/text/BERT2LSTM/__init__.py",
+      "sha": "b3e3db85ce6777c44676ed9a253b57311494863c",
+      "mode": "100644",
+      "bytes": 67
+    },
+    {
+      "path": "KD_Lib/KD/text/BERT2LSTM/bert2lstm.py",
+      "sha": "f14455d7f99a1c3376e462210fe95515daea6855",
+      "mode": "100644",
+      "bytes": 14419
+    },
+    {
+      "path": "KD_Lib/KD/text/BERT2LSTM/utils.py",
+      "sha": "591271abb428d8636c6d1a52a9b65d7ad78046c3",
+      "mode": "100644",
+      "bytes": 5438
+    },
+    {
+      "path": "KD_Lib/KD/text/__init__.py",
+      "sha": "e91b782cd4ee56e14ec5fa10c041403b9ac60cdd",
+      "mode": "100644",
+      "bytes": 49
+    },
+    {
+      "path": "KD_Lib/KD/text/utils/__init__.py",
+      "sha": "8513d0c8de8c4ab6fcaaebed304dd1ea9f3993f7",
+      "mode": "100644",
+      "bytes": 38
+    },
+    {
+      "path": "KD_Lib/KD/text/utils/bert.py",
+      "sha": "3f364bf2260f66be962e6ca7ed0caa610f3b9b3b",
+      "mode": "100644",
+      "bytes": 2080
+    },
+    {
+      "path": "KD_Lib/KD/vision/BANN/BANN.py",
+      "sha": "2570b02a41de95e6db035a291c47015451aebd48",
+      "mode": "100644",
+      "bytes": 5426
+    },
+    {
+      "path": "KD_Lib/KD/vision/BANN/__init__.py",
+      "sha": "2a2746bcae91b78bedc5916f04082ea53d0f6b22",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "KD_Lib/KD/vision/CSKD/__init__.py",
+      "sha": "aa861b159c666a4b16161a0782615579d891c5fa",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "KD_Lib/KD/vision/CSKD/cskd.py",
+      "sha": "8c2433fa27c08978aae6bd0f0a79a40cc18af438",
+      "mode": "100644",
+      "bytes": 7011
+    },
+    {
+      "path": "KD_Lib/KD/vision/CSKD/sampler.py",
+      "sha": "047df0f71b38e10e9190db7b9b5f95ea87c19b58",
+      "mode": "100644",
+      "bytes": 8963
+    },
+    {
+      "path": "KD_Lib/KD/vision/DML/__init__.py",
+      "sha": "5b4cf4c8f4e7391bb6f6f9f20746f132df30dd4e",
+      "mode": "100644",
+      "bytes": 21
+    },
+    {
+      "path": "KD_Lib/KD/vision/DML/dml.py",
+      "sha": "3832003c6cda539318d08e844e93409e5cc40afd",
+      "mode": "100644",
+      "bytes": 7105
+    },
+    {
+      "path": "KD_Lib/KD/vision/KA/LSR.py",
+      "sha": "2451a1815f90f8443b50af8d563c77b3c4cc116f",
+      "mode": "100644",
+      "bytes": 3482
+    },
+    {
+      "path": "KD_Lib/KD/vision/KA/PS.py",
+      "sha": "141556ba64511fd173bdef319dcc370639a7234e",
+      "mode": "100644",
+      "bytes": 3116
+    },
+    {
+      "path": "KD_Lib/KD/vision/KA/__init__.py",
+      "sha": "9daabb0756c1ecd806283c343616679bf5747057",
+      "mode": "100644",
+      "bytes": 58
+    },
+    {
+      "path": "KD_Lib/KD/vision/RCO/__init__.py",
+      "sha": "1d21efac94f232e4ac3ea84b45106e96a03a472b",
+      "mode": "100644",
+      "bytes": 21
+    },
+    {
+      "path": "KD_Lib/KD/vision/RCO/rco.py",
+      "sha": "e9d749966608b2698d9f9810dab6649c3346fc6a",
+      "mode": "100644",
+      "bytes": 8449
+    },
+    {
+      "path": "KD_Lib/KD/vision/RKD/__init__.py",
+      "sha": "e8177d19a10e4bcb07d05c2d01a1452a4e19e304",
+      "mode": "100644",
+      "bytes": 64
+    },
+    {
+      "path": "KD_Lib/KD/vision/RKD/loss_metric.py",
+      "sha": "761d0357355fcd4c667f5399e140224db56b806d",
+      "mode": "100644",
+      "bytes": 3173
+    },
+    {
+      "path": "KD_Lib/KD/vision/TAKD/__init__.py",
+      "sha": "d1750d554cea238dca6b185694dfd37c04e54b58",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "KD_Lib/KD/vision/TAKD/takd.py",
+      "sha": "3b8e80c3386180355960d8286c809048f740a700",
+      "mode": "100644",
+      "bytes": 7403
+    },
+    {
+      "path": "KD_Lib/KD/vision/__init__.py",
+      "sha": "c83d0d7e088f69869329f9d2b060fa660a690d10",
+      "mode": "100644",
+      "bytes": 392
+    },
+    {
+      "path": "KD_Lib/KD/vision/attention/__init__.py",
+      "sha": "2b3d203c6048b67f34d362451239122ce7308d62",
+      "mode": "100644",
+      "bytes": 65
+    },
+    {
+      "path": "KD_Lib/KD/vision/attention/attention.py",
+      "sha": "b4ac9e8ac4b5d1bd8d2a01046496c239fb91e918",
+      "mode": "100644",
+      "bytes": 2569
+    },
+    {
+      "path": "KD_Lib/KD/vision/attention/loss_metric.py",
+      "sha": "44a3bf40e966ee5306dcd4a8b728cdb63e89bd06",
+      "mode": "100644",
+      "bytes": 1087
+    },
+    {
+      "path": "KD_Lib/KD/vision/mean_teacher/__init__.py",
+      "sha": "a55cb6f58287daa2be88e7f79aee15c65e279c29",
+      "mode": "100644",
+      "bytes": 38
+    },
+    {
+      "path": "KD_Lib/KD/vision/mean_teacher/mean_teacher.py",
+      "sha": "7c3dfee78831f0e9827ed0208ebc6cfcdbdea906",
+      "mode": "100644",
+      "bytes": 3805
+    },
+    {
+      "path": "KD_Lib/KD/vision/noisy/__init__.py",
+      "sha": "a5a21a3d2c798fc304dd46a80b297bf7e125c66f",
+      "mode": "100644",
+      "bytes": 114
+    },
+    {
+      "path": "KD_Lib/KD/vision/noisy/messy_collab.py",
+      "sha": "f9919a9347b834e4ee376e009eb4b1ccffaf3eb6",
+      "mode": "100644",
+      "bytes": 9572
+    },
+    {
+      "path": "KD_Lib/KD/vision/noisy/noisy_teacher.py",
+      "sha": "9463baa308235b6b323929a74addbd8035fd226b",
+      "mode": "100644",
+      "bytes": 3071
+    },
+    {
+      "path": "KD_Lib/KD/vision/noisy/soft_random.py",
+      "sha": "ea4d8233d767c7322d829e2ea1177db9afa1bef3",
+      "mode": "100644",
+      "bytes": 5561
+    },
+    {
+      "path": "KD_Lib/KD/vision/noisy/utils.py",
+      "sha": "45b2f0660160bbcd8d4f20db12f0a87294459e6b",
+      "mode": "100644",
+      "bytes": 275
+    },
+    {
+      "path": "KD_Lib/KD/vision/teacher_free/__init__.py",
+      "sha": "794ca2ff77a0f120d911a4a7250b41e8a32cfae0",
+      "mode": "100644",
+      "bytes": 84
+    },
+    {
+      "path": "KD_Lib/KD/vision/teacher_free/self_training.py",
+      "sha": "85da2c9436c984937362201cd0da20cb6fefa1d3",
+      "mode": "100644",
+      "bytes": 7982
+    },
+    {
+      "path": "KD_Lib/KD/vision/teacher_free/virtual_teacher.py",
+      "sha": "cc53ee53782119ffc188f94988b83c99592ee8fe",
+      "mode": "100644",
+      "bytes": 6562
+    },
+    {
+      "path": "KD_Lib/KD/vision/vanilla/__init__.py",
+      "sha": "114cc76a65625fc5a49b343fdb6106f48c3da1d4",
+      "mode": "100644",
+      "bytes": 34
+    },
+    {
+      "path": "KD_Lib/KD/vision/vanilla/vanilla_kd.py",
+      "sha": "397ab36f3093f8f6f383b2b37a48a9005cd5439b",
+      "mode": "100644",
+      "bytes": 2596
+    },
+    {
+      "path": "KD_Lib/Pruning/__init__.py",
+      "sha": "a80bdd8c9ba964f6b18a486fa4dd1ceae7620cfa",
+      "mode": "100644",
+      "bytes": 102
+    },
+    {
+      "path": "KD_Lib/Pruning/common/__init__.py",
+      "sha": "1d56492835b930e98a0728735b11fa8f6a53ee20",
+      "mode": "100644",
+      "bytes": 54
+    },
+    {
+      "path": "KD_Lib/Pruning/common/iterative_base_class.py",
+      "sha": "67065bf4a427beed2411dc823c96f30dc9dba2b5",
+      "mode": "100644",
+      "bytes": 8085
+    },
+    {
+      "path": "KD_Lib/Pruning/lottery_tickets/__init__.py",
+      "sha": "b1540894494143376cc45c567145a1f7f0a3ed00",
+      "mode": "100644",
+      "bytes": 50
+    },
+    {
+      "path": "KD_Lib/Pruning/lottery_tickets/lottery_tickets.py",
+      "sha": "fdb8a53873a6b94d56483e785c21f6c753851fb7",
+      "mode": "100644",
+      "bytes": 1882
+    },
+    {
+      "path": "KD_Lib/Pruning/weight_threshold/__init__.py",
+      "sha": "b87e59d8c7046aefb109449a96633ef2acbbaf10",
+      "mode": "100644",
+      "bytes": 60
+    },
+    {
+      "path": "KD_Lib/Pruning/weight_threshold/weight_threshold_pruning.py",
+      "sha": "ac5af4a417344d2721e6718a9d628b3b3da2c50e",
+      "mode": "100644",
+      "bytes": 1442
+    },
+    {
+      "path": "KD_Lib/Quantization/__init__.py",
+      "sha": "9c5f43fa1948795075b69138c89488df74ace0f1",
+      "mode": "100644",
+      "bytes": 107
+    },
+    {
+      "path": "KD_Lib/Quantization/common/__init__.py",
+      "sha": "10a28959f1d67c95b017ba8a7d24348439777f9d",
+      "mode": "100644",
+      "bytes": 34
+    },
+    {
+      "path": "KD_Lib/Quantization/common/base_class.py",
+      "sha": "5edc4e22b2f44b48df8019f8753e009bdb957bc8",
+      "mode": "100644",
+      "bytes": 3687
+    },
+    {
+      "path": "KD_Lib/Quantization/dynamic/__init__.py",
+      "sha": "1381535cff0424795566d92c2be25cec02282fb6",
+      "mode": "100644",
+      "bytes": 52
+    },
+    {
+      "path": "KD_Lib/Quantization/dynamic/dynamic_quantization.py",
+      "sha": "3d29ea53bf79980f6b4318d55f38c1ca8e5fb48c",
+      "mode": "100644",
+      "bytes": 1270
+    },
+    {
+      "path": "KD_Lib/Quantization/qat/__init__.py",
+      "sha": "3354c1a106fdaf2fe1b14ec0413d7c7e06416ac8",
+      "mode": "100644",
+      "bytes": 31
+    },
+    {
+      "path": "KD_Lib/Quantization/qat/qat.py",
+      "sha": "53aa2487a30e26267d38201cc71dd725742b0b42",
+      "mode": "100644",
+      "bytes": 4293
+    },
+    {
+      "path": "KD_Lib/Quantization/static/__init__.py",
+      "sha": "82d95295732ade9bb39901dcae94bbeb3e21b8a5",
+      "mode": "100644",
+      "bytes": 50
+    },
+    {
+      "path": "KD_Lib/Quantization/static/static_quantization.py",
+      "sha": "fd23fb3e372ff589b50a70b6b94919e805c32531",
+      "mode": "100644",
+      "bytes": 2877
+    },
+    {
+      "path": "KD_Lib/__init__.py",
+      "sha": "53e59dbf3a195f5d94fbfcb6daa74dd90c7f2303",
+      "mode": "100644",
+      "bytes": 163
+    },
+    {
+      "path": "LICENSE",
+      "sha": "373243197d1702066f90467af0172a7b61a8d94f",
+      "mode": "100644",
+      "bytes": 1073
+    },
+    {
+      "path": "README.md",
+      "sha": "b2b748b4f8804ea0ddd827e1c9c57ad55e056e92",
+      "mode": "100644",
+      "bytes": 6406
+    },
+    {
+      "path": "common.py",
+      "sha": "2d9b85f88698448edb1df41d2ee55fd9925e1457",
+      "mode": "100644",
+      "bytes": 4497
+    },
+    {
+      "path": "main_RSFSS.py",
+      "sha": "8fd95274435fc827253b57e2cc49e62508463ac5",
+      "mode": "100644",
+      "bytes": 3013
+    },
+    {
+      "path": "main_RSFSS_raw.py",
+      "sha": "d39c07a604fba5e82234aecc499c7bff5eb95e56",
+      "mode": "100644",
+      "bytes": 3812
+    },
+    {
+      "path": "main_RSFSS_raw_mixed.py",
+      "sha": "224fb4f3532957b8a947ce945bcc56809e7249f6",
+      "mode": "100644",
+      "bytes": 9109
+    },
+    {
+      "path": "main_RS_FSS.py",
+      "sha": "55701fdc66c82e73097e949eab2ffcfeb6de7a81",
+      "mode": "100644",
+      "bytes": 2610
+    },
+    {
+      "path": "main_UniCAM.py",
+      "sha": "222b5a75dcf639f91a03c1f4f507aae47f8d3130",
+      "mode": "100644",
+      "bytes": 8175
+    },
+    {
+      "path": "main_UniCAM_mixed.py",
+      "sha": "8f0f814c654d9bf7a1ba147f7e01688a36a556b0",
+      "mode": "100644",
+      "bytes": 15572
+    },
+    {
+      "path": "main_train.py",
+      "sha": "b6521b28dcae56ff8ee33055860d0340370e3cc3",
+      "mode": "100644",
+      "bytes": 3849
+    },
+    {
+      "path": "pdCor.py",
+      "sha": "778d4c05179367c2d2be14aac648acc5e2217362",
+      "mode": "100644",
+      "bytes": 3126
+    },
+    {
+      "path": "pdCor_CAM.py",
+      "sha": "6fadfcc30ccffe030e0cc5431eafc7437a35ef4f",
+      "mode": "100644",
+      "bytes": 7114
+    },
+    {
+      "path": "pdCor_model.py",
+      "sha": "1d700caf895b073ec711623b0b0a40c656503309",
+      "mode": "100644",
+      "bytes": 6896
+    },
+    {
+      "path": "pytorch_grad_cam/__init__.py",
+      "sha": "84196543824dbb96e0ac92ec0dfe40309416b685",
+      "mode": "100644",
+      "bytes": 1161
+    },
+    {
+      "path": "pytorch_grad_cam/ablation_cam.py",
+      "sha": "77e65fc78960f4869068ca92ccf51299159978df",
+      "mode": "100644",
+      "bytes": 6791
+    },
+    {
+      "path": "pytorch_grad_cam/ablation_cam_multilayer.py",
+      "sha": "9b9dc806d845422e594bd0082dc718b947c593f2",
+      "mode": "100644",
+      "bytes": 5059
+    },
+    {
+      "path": "pytorch_grad_cam/ablation_layer.py",
+      "sha": "b404f3be6390690235f7dc4f1b615fa4770c56d4",
+      "mode": "100644",
+      "bytes": 6170
+    },
+    {
+      "path": "pytorch_grad_cam/activations_and_gradients.py",
+      "sha": "4578a365fa2a806e4b54f9ff061571a09dccc5c7",
+      "mode": "100644",
+      "bytes": 1726
+    },
+    {
+      "path": "pytorch_grad_cam/base_cam.py",
+      "sha": "94503b2ab85580287aa06578748fbc036dfb9606",
+      "mode": "100644",
+      "bytes": 8453
+    },
+    {
+      "path": "pytorch_grad_cam/eigen_cam.py",
+      "sha": "fd6d6bc1884181b3cad7d0ed51614a8be14e37b1",
+      "mode": "100644",
+      "bytes": 839
+    },
+    {
+      "path": "pytorch_grad_cam/eigen_grad_cam.py",
+      "sha": "b5ae08ee2da6a5f7e8ebc0cffc99fe9c2e859db3",
+      "mode": "100644",
+      "bytes": 780
+    },
+    {
+      "path": "pytorch_grad_cam/feature_factorization/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "pytorch_grad_cam/feature_factorization/deep_feature_factorization.py",
+      "sha": "f97412e06efd5386d49ac82df23acc651cc70490",
+      "mode": "100644",
+      "bytes": 3783
+    },
+    {
+      "path": "pytorch_grad_cam/fullgrad_cam.py",
+      "sha": "1a2685eff60d63ee758e4b11510ad148311160e9",
+      "mode": "100644",
+      "bytes": 4095
+    },
+    {
+      "path": "pytorch_grad_cam/grad_cam.py",
+      "sha": "025bf45ddc57ce3105945d7f4a747d001618a428",
+      "mode": "100644",
+      "bytes": 617
+    },
+    {
+      "path": "pytorch_grad_cam/grad_cam_elementwise.py",
+      "sha": "2698d474a08aa0f0aee8f11a92dc887aa6ee3dc8",
+      "mode": "100644",
+      "bytes": 935
+    },
+    {
+      "path": "pytorch_grad_cam/grad_cam_plusplus.py",
+      "sha": "4466826b7dd8707063885a1742332492213b03dd",
+      "mode": "100644",
+      "bytes": 1230
+    },
+    {
+      "path": "pytorch_grad_cam/guided_backprop.py",
+      "sha": "602fbf354397bf8596f700e8dce94dd0b7f49011",
+      "mode": "100644",
+      "bytes": 3271
+    },
+    {
+      "path": "pytorch_grad_cam/hirescam.py",
+      "sha": "381d8d45ec8a4658eeb52a6e5dedcca6a4fc976b",
+      "mode": "100644",
+      "bytes": 1018
+    },
+    {
+      "path": "pytorch_grad_cam/layer_cam.py",
+      "sha": "a349811986fd77870145bc888088927797bbabf0",
+      "mode": "100644",
+      "bytes": 1030
+    },
+    {
+      "path": "pytorch_grad_cam/metrics/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "pytorch_grad_cam/metrics/cam_mult_image.py",
+      "sha": "bd4bf8a2f733f6379d888c09e0589e54d9beb4c5",
+      "mode": "100644",
+      "bytes": 1185
+    },
+    {
+      "path": "pytorch_grad_cam/metrics/perturbation_confidence.py",
+      "sha": "7d3c1711663365ee098777fd73b4b6ff03238489",
+      "mode": "100644",
+      "bytes": 3513
+    },
+    {
+      "path": "pytorch_grad_cam/metrics/road.py",
+      "sha": "befb40ac6d6e0d8626098b149f05483a01e5ecf1",
+      "mode": "100644",
+      "bytes": 7728
+    },
+    {
+      "path": "pytorch_grad_cam/random_cam.py",
+      "sha": "5bb6eccd79960a3dbe77f76ed4aa73bb0a4b74cd",
+      "mode": "100644",
+      "bytes": 657
+    },
+    {
+      "path": "pytorch_grad_cam/score_cam.py",
+      "sha": "38460c55164ad69026d331520fa51f60f4d050c6",
+      "mode": "100644",
+      "bytes": 2307
+    },
+    {
+      "path": "pytorch_grad_cam/sobel_cam.py",
+      "sha": "84168a789ac80f5215238214969b63363237bed2",
+      "mode": "100644",
+      "bytes": 364
+    },
+    {
+      "path": "pytorch_grad_cam/utils/__init__.py",
+      "sha": "269a52681645da3cc2c032877466b1ee6284efb2",
+      "mode": "100644",
+      "bytes": 232
+    },
+    {
+      "path": "pytorch_grad_cam/utils/find_layers.py",
+      "sha": "4b9e44590664fdc30e996f79bd1a3497db40e822",
+      "mode": "100644",
+      "bytes": 1053
+    },
+    {
+      "path": "pytorch_grad_cam/utils/image.py",
+      "sha": "28ca6ab1337d64b807514c1ceaf5f24f4efc187e",
+      "mode": "100644",
+      "bytes": 6324
+    },
+    {
+      "path": "pytorch_grad_cam/utils/model_targets.py",
+      "sha": "489dd198731f76a5631d4e480d68b93561cf2820",
+      "mode": "100644",
+      "bytes": 3031
+    },
+    {
+      "path": "pytorch_grad_cam/utils/reshape_transforms.py",
+      "sha": "509f092d123064fcc75e0208cc8453a75f0ef205",
+      "mode": "100644",
+      "bytes": 1010
+    },
+    {
+      "path": "pytorch_grad_cam/utils/svd_on_activations.py",
+      "sha": "a406aeea85617922e67270a70388256ac214e8e2",
+      "mode": "100644",
+      "bytes": 810
+    },
+    {
+      "path": "pytorch_grad_cam/xgrad_cam.py",
+      "sha": "81a920fe8b81bfb7bce9f317edfcc465c9bffd60",
+      "mode": "100644",
+      "bytes": 860
+    },
+    {
+      "path": "quantifyXAI.py",
+      "sha": "1ff340488c866dd39a0d6d143578a77268fb453e",
+      "mode": "100644",
+      "bytes": 3186
+    },
+    {
+      "path": "rsfss_common.py",
+      "sha": "f785ec64556589d87411f91a89eb8f6c41696a86",
+      "mode": "100644",
+      "bytes": 32822
+    },
+    {
+      "path": "rsfss_table.py",
+      "sha": "53187618c83d27307a911f5e4db9e019190201ce",
+      "mode": "100644",
+      "bytes": 6682
+    },
+    {
+      "path": "utils.py",
+      "sha": "974293da2237498387cc6876eeb82b09cc0a02af",
+      "mode": "100644",
+      "bytes": 2321
+    },
+    {
+      "path": "vanillaKd.py",
+      "sha": "93f2f585b97ee7d7eb7ff5e76de75d849a1cc563",
+      "mode": "100644",
+      "bytes": 3554
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

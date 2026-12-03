@@ -1,0 +1,6 @@
+Original source: https://github.com/gadhane/UniCAM
+Resolved source: https://github.com/gadhane/UniCAM
+Imported upstream SHA: 9968d5728e3eb7040104396b52b1037be06a4b77
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
