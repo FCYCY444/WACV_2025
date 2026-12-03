@@ -1,0 +1,228 @@
+{
+  "folder": "weedsgalore",
+  "repo": "GFZ/weedsgalore",
+  "resolved_repo": "GFZ/weedsgalore",
+  "status": "imported",
+  "upstream_commit": "0ddf3a77bce282daf9d795de6f6c3d98e7fc9dcc",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "f1dcb3329e51dabfc9a815180c32733a81a0d221873b78c466b343d65ad5c2e4",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 34,
+  "code_file_count": 17,
+  "source_bytes": 10502478,
+  "example_file": "src/evaluate.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "61f2dc9f84d472c32fa57194620d6b1e5fa14649",
+      "mode": "100644",
+      "bytes": 16
+    },
+    {
+      "path": "CITATION.cff",
+      "sha": "92bc4db04e41d2e10b67352931b0bed31bb8730c",
+      "mode": "100644",
+      "bytes": 608
+    },
+    {
+      "path": "LICENSE",
+      "sha": "43e91eb0b0d0df6453f29c35cebf1fcd3f4f8827",
+      "mode": "100644",
+      "bytes": 11562
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "sha": "9b5e4019df618fc47d429529c369f4903142669b",
+      "mode": "100644",
+      "bytes": 11558
+    },
+    {
+      "path": "LICENSES/MIT.txt",
+      "sha": "62528074ad968c583b6b4afdc51adaab254443e9",
+      "mode": "100644",
+      "bytes": 1088
+    },
+    {
+      "path": "README.md",
+      "sha": "d60a7f66bb70b0325f1445dcffc6dc8687be6bff",
+      "mode": "100644",
+      "bytes": 4660
+    },
+    {
+      "path": "img.png",
+      "sha": "ec78c790b88b73933df9e1600eb161a29d2d52ee",
+      "mode": "100644",
+      "bytes": 10376321
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "85023cbc9b146bd04acc8aff0e08a3d767872732",
+      "mode": "100644",
+      "bytes": 120
+    },
+    {
+      "path": "src/datasets/__init__.py",
+      "sha": "656017a10b61e82a3e260eb5253b993afbe519aa",
+      "mode": "100644",
+      "bytes": 55
+    },
+    {
+      "path": "src/datasets/__pycache__/__init__.cpython-37.pyc",
+      "sha": "5f756894977b25ca51287b71f1c8d4b622bf16ce",
+      "mode": "100644",
+      "bytes": 224
+    },
+    {
+      "path": "src/datasets/weedsgalore/__pycache__/weedsgalore.cpython-37.pyc",
+      "sha": "bea6afe619573d9cad2902d00ed2c9d805993e5b",
+      "mode": "100644",
+      "bytes": 2160
+    },
+    {
+      "path": "src/datasets/weedsgalore/splits/scenes_list.txt",
+      "sha": "07026643ab40580f2a86d05a8c57871f48ea2968",
+      "mode": "100644",
+      "bytes": 2496
+    },
+    {
+      "path": "src/datasets/weedsgalore/splits/test.txt",
+      "sha": "ede08f25a5832b767a6fa4037c8c91319af4bda9",
+      "mode": "100644",
+      "bytes": 416
+    },
+    {
+      "path": "src/datasets/weedsgalore/splits/train.txt",
+      "sha": "2f78b1f934ba3bc24ce1f8acd98179ad1dd49abd",
+      "mode": "100644",
+      "bytes": 1664
+    },
+    {
+      "path": "src/datasets/weedsgalore/splits/val.txt",
+      "sha": "2b9c43523227772813962532a5938463f8935cce",
+      "mode": "100644",
+      "bytes": 416
+    },
+    {
+      "path": "src/datasets/weedsgalore/weedsgalore.py",
+      "sha": "ead983825c75dc0731e4e0e1334eb501d28d1ec2",
+      "mode": "100644",
+      "bytes": 2488
+    },
+    {
+      "path": "src/evaluate.py",
+      "sha": "a921c8fe03c1d01771657eedc74ffea8d80f3c9c",
+      "mode": "100644",
+      "bytes": 4188
+    },
+    {
+      "path": "src/evaluate_vimc.py",
+      "sha": "a3794e9af88d8d6e081d232a37cc020e059886ec",
+      "mode": "100644",
+      "bytes": 5277
+    },
+    {
+      "path": "src/nets/__init__.py",
+      "sha": "1bed9c59b950b7012161b25f57589a7b06a0be31",
+      "mode": "100644",
+      "bytes": 124
+    },
+    {
+      "path": "src/nets/deeplabv3plus/__pycache__/_deeplab.cpython-37.pyc",
+      "sha": "75e81348ee0960a521bb6e5edaa0c9c98b7eef31",
+      "mode": "100644",
+      "bytes": 6888
+    },
+    {
+      "path": "src/nets/deeplabv3plus/__pycache__/modeling.cpython-37.pyc",
+      "sha": "c825321a5f9451e2f0ddb0fd947a6380f305f8de",
+      "mode": "100644",
+      "bytes": 3078
+    },
+    {
+      "path": "src/nets/deeplabv3plus/__pycache__/utils.cpython-37.pyc",
+      "sha": "1eb3336f2f8694ab8170d168cce58b93959aea6a",
+      "mode": "100644",
+      "bytes": 4597
+    },
+    {
+      "path": "src/nets/deeplabv3plus/_deeplab.py",
+      "sha": "1339dd7be5bc1ce27d2503ee27d5fb672443188d",
+      "mode": "100644",
+      "bytes": 6194
+    },
+    {
+      "path": "src/nets/deeplabv3plus/backbones/__init__.py",
+      "sha": "4bfb3d80c51e037df3d9b29d27c533bddedbd9ae",
+      "mode": "100644",
+      "bytes": 20
+    },
+    {
+      "path": "src/nets/deeplabv3plus/backbones/resnet.py",
+      "sha": "251c6a87fbd5262b548be1912958da8c97f9949c",
+      "mode": "100644",
+      "bytes": 13274
+    },
+    {
+      "path": "src/nets/deeplabv3plus/modeling.py",
+      "sha": "44002c6faabf3938a449e84204badb0815f71c37",
+      "mode": "100644",
+      "bytes": 3849
+    },
+    {
+      "path": "src/nets/deeplabv3plus/utils.py",
+      "sha": "c8f920f3276fbc6519d23e7dc018a79cbf54e8d5",
+      "mode": "100644",
+      "bytes": 4252
+    },
+    {
+      "path": "src/nets/deeplabv3plus_do/_deeplab.py",
+      "sha": "e395ed4c35548f24e18b94d006c41ba3b2b477e2",
+      "mode": "100644",
+      "bytes": 6180
+    },
+    {
+      "path": "src/nets/deeplabv3plus_do/backbones/__init__.py",
+      "sha": "4bfb3d80c51e037df3d9b29d27c533bddedbd9ae",
+      "mode": "100644",
+      "bytes": 20
+    },
+    {
+      "path": "src/nets/deeplabv3plus_do/backbones/resnet.py",
+      "sha": "b6b73a8e5f6073141cbeb6e335e2f7277cf930af",
+      "mode": "100644",
+      "bytes": 13588
+    },
+    {
+      "path": "src/nets/deeplabv3plus_do/modeling.py",
+      "sha": "ac70c8472c69dbaa664cd23affba897d05e4d95d",
+      "mode": "100644",
+      "bytes": 3292
+    },
+    {
+      "path": "src/nets/deeplabv3plus_do/utils.py",
+      "sha": "e3b2c6994072d1021ffc33c2fa23fe38c6acc84a",
+      "mode": "100644",
+      "bytes": 4238
+    },
+    {
+      "path": "src/train.py",
+      "sha": "c847d4ba199fcefcc1e93d27ce38895e1c238c18",
+      "mode": "100644",
+      "bytes": 6194
+    },
+    {
+      "path": "src/utils.py",
+      "sha": "13ae07e60a1ea8c731bf29832647fb9ba0145a15",
+      "mode": "100644",
+      "bytes": 1373
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/GFZ/weedsgalore
+Resolved source: https://github.com/GFZ/weedsgalore
+Imported upstream SHA: 0ddf3a77bce282daf9d795de6f6c3d98e7fc9dcc
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
