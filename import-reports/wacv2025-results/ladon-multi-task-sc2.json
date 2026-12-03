@@ -1,0 +1,1212 @@
+{
+  "folder": "ladon-multi-task-sc2",
+  "repo": "yoshitomo-matsubara/ladon-multi-task-sc2",
+  "resolved_repo": "yoshitomo-matsubara/ladon-multi-task-sc2",
+  "status": "imported",
+  "upstream_commit": "90181c188b046816af72e1868606569a2c52b65f",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "bba2d767103fd118bb95dc5237961b7498b64e9ce237eab3ee5108276a3ec825",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 198,
+  "code_file_count": 22,
+  "source_bytes": 8026957,
+  "example_file": "legacy/__init__.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "79e3679bc2e0b5696398b4a8916019d30e141731",
+      "mode": "100644",
+      "bytes": 1075
+    },
+    {
+      "path": "Pipfile",
+      "sha": "1d6a5335a1c9d1b35ffe44480954d2fefe188794",
+      "mode": "100644",
+      "bytes": 178
+    },
+    {
+      "path": "README.md",
+      "sha": "2cecaad676dcf2cf987241915182cc3a8547901f",
+      "mode": "100644",
+      "bytes": 6775
+    },
+    {
+      "path": "configs/coco2017/baseline/fasterrcnn_mobilenet_v3_large_320_fpn.yaml",
+      "sha": "4605a0313317fa592ce515dc90c12680dc8b385c",
+      "mode": "100644",
+      "bytes": 800
+    },
+    {
+      "path": "configs/coco2017/baseline/ssd300_vgg16.yaml",
+      "sha": "078f25ea438529f9b9bc64cdbf456d74ec9746ba",
+      "mode": "100644",
+      "bytes": 775
+    },
+    {
+      "path": "configs/coco2017/baseline/ssdlite320_mobilenet_v3_large.yaml",
+      "sha": "935e4454b28114c4277e413317118664d00ec0af",
+      "mode": "100644",
+      "bytes": 792
+    },
+    {
+      "path": "configs/coco2017/ladon-runtime/ladon-splittable_resnest269e-fp-beta0.32.yaml",
+      "sha": "9f816de56af61f6d8113c6dca214443874199fec",
+      "mode": "100644",
+      "bytes": 4189
+    },
+    {
+      "path": "configs/coco2017/ladon-runtime/ladon-splittable_resnest269e-fp-beta1.28.yaml",
+      "sha": "6dad45aa86417d636d3f3890a10ea59ffa12dfa2",
+      "mode": "100644",
+      "bytes": 4189
+    },
+    {
+      "path": "configs/coco2017/ladon-runtime/ladon-splittable_resnest269e-fp-beta10.24.yaml",
+      "sha": "00be9b6317cbc93d61e324103b39ee1e984a0df6",
+      "mode": "100644",
+      "bytes": 4193
+    },
+    {
+      "path": "configs/coco2017/ladon-runtime/ladon-splittable_resnest269e-fp-beta20.48.yaml",
+      "sha": "b80119253342255a3059f603529a4bd7cd3fee0b",
+      "mode": "100644",
+      "bytes": 4193
+    },
+    {
+      "path": "configs/coco2017/ladon-runtime/ladon-splittable_resnest269e-fp-beta5.12.yaml",
+      "sha": "6bc7abe5ede8ab5dad5cda2d0718bcc0c10096f2",
+      "mode": "100644",
+      "bytes": 4189
+    },
+    {
+      "path": "configs/coco2017/ladon-runtime/ladon-splittable_resnet50-fp-beta0.32.yaml",
+      "sha": "c6ed3484e1427c2011d68244200ec37563f48979",
+      "mode": "100644",
+      "bytes": 4322
+    },
+    {
+      "path": "configs/coco2017/ladon-runtime/ladon-splittable_resnet50-fp-beta1.28.yaml",
+      "sha": "bc42fcd27091355c32ded16ba821cbc884caa1c1",
+      "mode": "100644",
+      "bytes": 4322
+    },
+    {
+      "path": "configs/coco2017/ladon-runtime/ladon-splittable_resnet50-fp-beta10.24.yaml",
+      "sha": "b75feaa271c7f97fecd35e9dc56e9be08c24232c",
+      "mode": "100644",
+      "bytes": 4327
+    },
+    {
+      "path": "configs/coco2017/ladon-runtime/ladon-splittable_resnet50-fp-beta20.48.yaml",
+      "sha": "7aad100b93ef79ba726ecd0c2f740b296b6406d6",
+      "mode": "100644",
+      "bytes": 4327
+    },
+    {
+      "path": "configs/coco2017/ladon-runtime/ladon-splittable_resnet50-fp-beta5.12.yaml",
+      "sha": "34904bc8fdc76b164bacd83700ab8c575bef6a3a",
+      "mode": "100644",
+      "bytes": 4322
+    },
+    {
+      "path": "configs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta0.32_fpn.yaml",
+      "sha": "bc72b91eb0f5da77d8ded15bd0b2c73fc68a50b9",
+      "mode": "100644",
+      "bytes": 4109
+    },
+    {
+      "path": "configs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta1.28_fpn.yaml",
+      "sha": "08eb7d332b3de813e85a5b81ebd6c7baad565118",
+      "mode": "100644",
+      "bytes": 4109
+    },
+    {
+      "path": "configs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta10.24_fpn.yaml",
+      "sha": "58d812a5a08f2d6d756ce1d66b9ea874bab6b30f",
+      "mode": "100644",
+      "bytes": 4111
+    },
+    {
+      "path": "configs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta20.48_fpn.yaml",
+      "sha": "25b3196b882302eef856ad64da86a46ef42e54f4",
+      "mode": "100644",
+      "bytes": 4111
+    },
+    {
+      "path": "configs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta5.12_fpn.yaml",
+      "sha": "ef2c6df71415683e6b1dd6d6447742d101884baa",
+      "mode": "100644",
+      "bytes": 4109
+    },
+    {
+      "path": "configs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta0.32_fpn.yaml",
+      "sha": "c6749cf6290d2a577342addcc2f7c303fa3018f4",
+      "mode": "100644",
+      "bytes": 4095
+    },
+    {
+      "path": "configs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta1.28_fpn.yaml",
+      "sha": "60f6e3d8b09fea4f9ca46985e1e688d882d0ddff",
+      "mode": "100644",
+      "bytes": 4095
+    },
+    {
+      "path": "configs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta10.24_fpn.yaml",
+      "sha": "7ff45fbd3306b7d7b2028334ca318995cc8b3f84",
+      "mode": "100644",
+      "bytes": 4097
+    },
+    {
+      "path": "configs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta20.48_fpn.yaml",
+      "sha": "811e6305ee5d9a9e218450d080b5b036f91b7aad",
+      "mode": "100644",
+      "bytes": 4097
+    },
+    {
+      "path": "configs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta5.12_fpn.yaml",
+      "sha": "7bccc092845c3868eda2897cc1eecee33c6b9e5f",
+      "mode": "100644",
+      "bytes": 4095
+    },
+    {
+      "path": "configs/ilsvrc2012/baseline/mnasnet0_5.yaml",
+      "sha": "aad9a076e278f13e7c71fb4687dd4af5d0cdc460",
+      "mode": "100644",
+      "bytes": 1489
+    },
+    {
+      "path": "configs/ilsvrc2012/baseline/mnasnet1_3.yaml",
+      "sha": "d026353929c46bb7b8dbe63d6cd6a89d87d51306",
+      "mode": "100644",
+      "bytes": 1488
+    },
+    {
+      "path": "configs/ilsvrc2012/baseline/mobilenet_v2.yaml",
+      "sha": "e74e3d7006683e5683c636433176dfccdedf1e87",
+      "mode": "100644",
+      "bytes": 1491
+    },
+    {
+      "path": "configs/ilsvrc2012/baseline/mobilenet_v3_large.yaml",
+      "sha": "43472dab34c27baf9d565f0d94b0d9fe3afe346e",
+      "mode": "100644",
+      "bytes": 1497
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta0.32.yaml",
+      "sha": "5d5856077be6a43c3595af8bb8ab5490b460a826",
+      "mode": "100644",
+      "bytes": 4624
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta1.28.yaml",
+      "sha": "75a2220ca255b59ed0f31b61d6153d451d51a407",
+      "mode": "100644",
+      "bytes": 4287
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta10.24.yaml",
+      "sha": "01645f47e2365db17da23a3035dcb7407e5e218e",
+      "mode": "100644",
+      "bytes": 4628
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta20.48.yaml",
+      "sha": "4074d90ca1cf12729f2394ebb9719d00291d55cc",
+      "mode": "100644",
+      "bytes": 4628
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta5.12.yaml",
+      "sha": "97fe121affc9ab303b0c22e3f2b7eea1f1f88a32",
+      "mode": "100644",
+      "bytes": 4624
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta0.32.yaml",
+      "sha": "160c6a2a96a957d793b226e1669d74f5e9b3d435",
+      "mode": "100644",
+      "bytes": 4757
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta1.28.yaml",
+      "sha": "16504ce5473545b0f9b0b9f63d1e6e9c14fa5fd1",
+      "mode": "100644",
+      "bytes": 4818
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta10.24.yaml",
+      "sha": "5cdebeda418a4c008cef4a0dd5952788d73c26b8",
+      "mode": "100644",
+      "bytes": 4823
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta20.48.yaml",
+      "sha": "4e5a629c488a643175a8fa042e223c98622b8ac0",
+      "mode": "100644",
+      "bytes": 4823
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta5.12.yaml",
+      "sha": "7fec16be3c6f5a52fdf82a95fe0b4b651d8037ad",
+      "mode": "100644",
+      "bytes": 4818
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta0.32_from_resnest269e.yaml",
+      "sha": "1ade9145f6b45832e2bd60b2cbb39d232d78e2df",
+      "mode": "100644",
+      "bytes": 8950
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta1.28_from_resnest269e.yaml",
+      "sha": "cb8db31469c83749d0e7aa2ff296f1c8522356d6",
+      "mode": "100644",
+      "bytes": 8950
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta10.24_from_resnest269e.yaml",
+      "sha": "fef464ae1b64063c24c55ca45116127e6606d806",
+      "mode": "100644",
+      "bytes": 8952
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta20.48_from_resnest269e.yaml",
+      "sha": "c1a63c34e8058f4e75848158830a7aee9d757e95",
+      "mode": "100644",
+      "bytes": 8952
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta5.12_from_resnest269e.yaml",
+      "sha": "6121ef40ab650ba60930e8007ec6b2bdbc6fe91f",
+      "mode": "100644",
+      "bytes": 8950
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon/splittable_resnet50-fp-beta0.32_from_resnet50.yaml",
+      "sha": "0aca5339e6b0bf1e769cabebc363c7e02a915550",
+      "mode": "100644",
+      "bytes": 9238
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon/splittable_resnet50-fp-beta1.28_from_resnet50.yaml",
+      "sha": "57e7a62c55456cce239d9db907f5e04d3698ad7a",
+      "mode": "100644",
+      "bytes": 9238
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon/splittable_resnet50-fp-beta10.24_from_resnet50.yaml",
+      "sha": "d35d1312a0ec646d6d433962f0bd73055624e38a",
+      "mode": "100644",
+      "bytes": 9240
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon/splittable_resnet50-fp-beta20.48_from_resnet50.yaml",
+      "sha": "f76502a00f5e5437f48c24a17a56d00c5a121fa3",
+      "mode": "100644",
+      "bytes": 9240
+    },
+    {
+      "path": "configs/ilsvrc2012/ladon/splittable_resnet50-fp-beta5.12_from_resnet50.yaml",
+      "sha": "7f9d01431d353f0dbff5a0db77f6140585d2d1b1",
+      "mode": "100644",
+      "bytes": 9238
+    },
+    {
+      "path": "configs/pascal_voc2012/baseline/deeplabv3_mobilenet_v3_large.yaml",
+      "sha": "4def66d53eb9f639dba49dc41ebe46897c9edb5f",
+      "mode": "100644",
+      "bytes": 5019
+    },
+    {
+      "path": "configs/pascal_voc2012/baseline/lraspp_mobilenet_v3_large.yaml",
+      "sha": "f6e086787733e03ae6d3feb2bed50f7a75f18866",
+      "mode": "100644",
+      "bytes": 4893
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta0.32.yaml",
+      "sha": "43439a84f1495974473bf2a4affa1dddcc3c30ce",
+      "mode": "100644",
+      "bytes": 4906
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta1.28.yaml",
+      "sha": "c9e726007f0bb9da5cf6b81652deee6a94bfbd85",
+      "mode": "100644",
+      "bytes": 4906
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta10.24.yaml",
+      "sha": "7194191fedb1221b39bb69e9fc13d891a00a174b",
+      "mode": "100644",
+      "bytes": 4910
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta20.48.yaml",
+      "sha": "f032753109c2276d8a5e59babc68fac4ddb9ad01",
+      "mode": "100644",
+      "bytes": 4910
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta5.12.yaml",
+      "sha": "4fc29dead6532436bc4f3c9f1e6af63cc2526a15",
+      "mode": "100644",
+      "bytes": 4906
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta0.32.yaml",
+      "sha": "7258b0e6a12e6c297f14465617329e242c053bdf",
+      "mode": "100644",
+      "bytes": 5039
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta1.28.yaml",
+      "sha": "c60b9d2cb1891582c4078cf52c926bb5a2b7604a",
+      "mode": "100644",
+      "bytes": 5039
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta10.24.yaml",
+      "sha": "92b4c715bca17d3871571740e057e01fb774c2dd",
+      "mode": "100644",
+      "bytes": 5044
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta20.48.yaml",
+      "sha": "cbf9110d7d0e65601b50fc24d0c4107126212d8c",
+      "mode": "100644",
+      "bytes": 5044
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta5.12.yaml",
+      "sha": "934fd5b917cdd19593c85e56962cc147dec0d0e7",
+      "mode": "100644",
+      "bytes": 5039
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta0.32_two_stages.yaml",
+      "sha": "e1e0bdee047eae1edf1acadf6c48db9b3c2062fa",
+      "mode": "100644",
+      "bytes": 10309
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta1.28_two_stages.yaml",
+      "sha": "29a82c08389d60bf83ce2bdc07cc061144e104f4",
+      "mode": "100644",
+      "bytes": 10309
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta10.24_two_stages.yaml",
+      "sha": "66f848b688ebcdcede6f9f39b6d2f02d4dca234e",
+      "mode": "100644",
+      "bytes": 10311
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta20.48_two_stages.yaml",
+      "sha": "218399fd8f489ceccb3a10aa6fbf2207f2e9e6a0",
+      "mode": "100644",
+      "bytes": 10311
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta5.12_two_stages.yaml",
+      "sha": "c166bfdf8efc1fbe79b57a715ae7bb74797dad08",
+      "mode": "100644",
+      "bytes": 10309
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50-fp-beta0.32_two_stages.yaml",
+      "sha": "63c60ee72ab9ffb8fe3b74380aea9c627d4e103b",
+      "mode": "100644",
+      "bytes": 10270
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50-fp-beta1.28_two_stages.yaml",
+      "sha": "bb4cbf645c6be1be1b7642332aa20d1b996229c8",
+      "mode": "100644",
+      "bytes": 10270
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50-fp-beta10.24_two_stages.yaml",
+      "sha": "4a9d3686491de7a64b94fd64968f8a6e1ce1e906",
+      "mode": "100644",
+      "bytes": 10272
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50-fp-beta20.48_two_stages.yaml",
+      "sha": "4f86327b4a74f755d06917644b92687d7e32d179",
+      "mode": "100644",
+      "bytes": 10272
+    },
+    {
+      "path": "configs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50-fp-beta5.12_two_stages.yaml",
+      "sha": "411708b49a899323008aa3aaed30a83b520b25f6",
+      "mode": "100644",
+      "bytes": 10270
+    },
+    {
+      "path": "imgs/ladon_model-comparison.png",
+      "sha": "09b7960495a6301b674624764fa664fc5c6eab53",
+      "mode": "100644",
+      "bytes": 272001
+    },
+    {
+      "path": "legacy/Pipfile",
+      "sha": "5cbb7c6dd69c9d593a103b66bbc7a71dfb53923e",
+      "mode": "100644",
+      "bytes": 270
+    },
+    {
+      "path": "legacy/README.md",
+      "sha": "a98a832a604338ee792e986bd3b4652f8c7fa026",
+      "mode": "100644",
+      "bytes": 3791
+    },
+    {
+      "path": "legacy/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "legacy/configs/coco2017/baseline/fasterrcnn_mobilenet_v3_large_320_fpn.yaml",
+      "sha": "8993b76bab9710a50cb2040a5925a10c640ffe7a",
+      "mode": "100644",
+      "bytes": 657
+    },
+    {
+      "path": "legacy/configs/coco2017/baseline/ssd300_vgg16.yaml",
+      "sha": "022f7fd18eb9a147c1b6c9b178081306edc74f6d",
+      "mode": "100644",
+      "bytes": 632
+    },
+    {
+      "path": "legacy/configs/coco2017/baseline/ssdlite320_mobilenet_v3_large.yaml",
+      "sha": "9e73afa8b0e1f540c0ac70f7d1467721a0a7c9af",
+      "mode": "100644",
+      "bytes": 649
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon-runtime/ladon-splittable_resnest269e-fp-beta0.32.yaml",
+      "sha": "15a8ca62d1e7e62608c999bcdb6ebcc90bc52375",
+      "mode": "100644",
+      "bytes": 4062
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon-runtime/ladon-splittable_resnest269e-fp-beta1.28.yaml",
+      "sha": "0bd1a51bee857ce009f68344e024de4a7913eb4c",
+      "mode": "100644",
+      "bytes": 4062
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon-runtime/ladon-splittable_resnest269e-fp-beta10.24.yaml",
+      "sha": "96a40b75bde3c0ead6836fbb2683b04b364a4ac9",
+      "mode": "100644",
+      "bytes": 4066
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon-runtime/ladon-splittable_resnest269e-fp-beta20.48.yaml",
+      "sha": "8359d018e72bf355339a3fcc65a232bb0209b10f",
+      "mode": "100644",
+      "bytes": 4066
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon-runtime/ladon-splittable_resnest269e-fp-beta5.12.yaml",
+      "sha": "da91f08e2e0b33c6179702768856ddeb46868eb4",
+      "mode": "100644",
+      "bytes": 4062
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon-runtime/ladon-splittable_resnet50-fp-beta0.32.yaml",
+      "sha": "3dcffe637ea985afae80e486a6d38658863df1b1",
+      "mode": "100644",
+      "bytes": 4191
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon-runtime/ladon-splittable_resnet50-fp-beta1.28.yaml",
+      "sha": "e2d65182678e78692be6f60c94c5c306fb6462a5",
+      "mode": "100644",
+      "bytes": 4191
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon-runtime/ladon-splittable_resnet50-fp-beta10.24.yaml",
+      "sha": "0679b3f12d913dcb56cf1ccedc716a53e314563d",
+      "mode": "100644",
+      "bytes": 4196
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon-runtime/ladon-splittable_resnet50-fp-beta20.48.yaml",
+      "sha": "e98f01020ff9dd48ab7daed1e5917d3a247cff30",
+      "mode": "100644",
+      "bytes": 4196
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon-runtime/ladon-splittable_resnet50-fp-beta5.12.yaml",
+      "sha": "3f201816330b91c6f0003bb251afb729dbf4ec98",
+      "mode": "100644",
+      "bytes": 4191
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta0.32_fpn.yaml",
+      "sha": "10514d82780fe651650e837df4a9e9d6b97f8835",
+      "mode": "100644",
+      "bytes": 3508
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta1.28_fpn.yaml",
+      "sha": "ec4c68e2b3b9e2b23d9a746eb497ef1e6ef2ad4a",
+      "mode": "100644",
+      "bytes": 3508
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta10.24_fpn.yaml",
+      "sha": "493ed4cd268e208f8c8919abe8c8e30cde3700c0",
+      "mode": "100644",
+      "bytes": 3510
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta20.48_fpn.yaml",
+      "sha": "4aed5a735babc298fefacec647095a3cdec841b5",
+      "mode": "100644",
+      "bytes": 3510
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta5.12_fpn.yaml",
+      "sha": "6c5191995971c11d78cd5bedee582e5201cdc92f",
+      "mode": "100644",
+      "bytes": 3508
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta0.32_fpn.yaml",
+      "sha": "4bc861d94b76694d5d8461faf510efcbc472160f",
+      "mode": "100644",
+      "bytes": 3494
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta1.28_fpn.yaml",
+      "sha": "01863d630b6c5d82d73a681129c3b7c86c7498ae",
+      "mode": "100644",
+      "bytes": 3494
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta10.24_fpn.yaml",
+      "sha": "244cf8989d164335f4f362ad85f4ac58407cdb95",
+      "mode": "100644",
+      "bytes": 3496
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta20.48_fpn.yaml",
+      "sha": "88b0171044fe30b3a56830beeea8be9d32763fe5",
+      "mode": "100644",
+      "bytes": 3496
+    },
+    {
+      "path": "legacy/configs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta5.12_fpn.yaml",
+      "sha": "331ddc3d52c708473f462f147b5bec99974d6104",
+      "mode": "100644",
+      "bytes": 3494
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/baseline/mnasnet0_5.yaml",
+      "sha": "ce0a64bfd9ed99f04210a844355a0563d24b7a90",
+      "mode": "100644",
+      "bytes": 943
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/baseline/mnasnet1_3.yaml",
+      "sha": "84d98d1a9d5c09e6903ac3d685a231e39daa3d88",
+      "mode": "100644",
+      "bytes": 943
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/baseline/mobilenet_v2.yaml",
+      "sha": "1d3f74ac09975f197a1ad51ecdebf7840f9f58d9",
+      "mode": "100644",
+      "bytes": 945
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/baseline/mobilenet_v3_large.yaml",
+      "sha": "5cb64d26e7638f8a2dd767ff206394ba686194d9",
+      "mode": "100644",
+      "bytes": 951
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta0.32.yaml",
+      "sha": "c48cc2ed26de129b1d89d6b426381f80e75c3ef9",
+      "mode": "100644",
+      "bytes": 4192
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta1.28.yaml",
+      "sha": "2598865914befcd4e38dc32dbb0174a8d2b18a50",
+      "mode": "100644",
+      "bytes": 4192
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta10.24.yaml",
+      "sha": "3d66bdab947f5448cedd33ea07c0ef388b7c33f2",
+      "mode": "100644",
+      "bytes": 4196
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta20.48.yaml",
+      "sha": "a0e29c11408626674dbafa5425137320afa8ddc2",
+      "mode": "100644",
+      "bytes": 4196
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta5.12.yaml",
+      "sha": "c22c85f83d29011fb65dab4d91f328ccf0f67d25",
+      "mode": "100644",
+      "bytes": 4192
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta0.32.yaml",
+      "sha": "92ecd4b9c39c5cfa9d3cad78416bd0028df5f4f5",
+      "mode": "100644",
+      "bytes": 4321
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta1.28.yaml",
+      "sha": "c53bacd30fa29c4300d237a67e3e3e880db7c46e",
+      "mode": "100644",
+      "bytes": 4321
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta10.24.yaml",
+      "sha": "d8a53ea7a52c5b3a21687878912f97d07a3b5d51",
+      "mode": "100644",
+      "bytes": 4326
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta20.48.yaml",
+      "sha": "2fff00a7a0001509af4731d7ec2b83e8a66d2a3e",
+      "mode": "100644",
+      "bytes": 4326
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta5.12.yaml",
+      "sha": "42a86b09c99d584991e361f9df3621b28b8497c4",
+      "mode": "100644",
+      "bytes": 4321
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta0.32_from_resnest269e.yaml",
+      "sha": "23fe910e569cbd7bf2c22de96866fcbaafd2edfd",
+      "mode": "100644",
+      "bytes": 6829
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta1.28_from_resnest269e.yaml",
+      "sha": "65751c7963a1b4a44abf7a7038f4339d959347a0",
+      "mode": "100644",
+      "bytes": 6829
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta10.24_from_resnest269e.yaml",
+      "sha": "e30e0e0bbdc7981d83e1faae7b4624bf139a97e0",
+      "mode": "100644",
+      "bytes": 6831
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta20.48_from_resnest269e.yaml",
+      "sha": "068eab957b84026b5b9acd5be53f5b6946d2c40f",
+      "mode": "100644",
+      "bytes": 6831
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta5.12_from_resnest269e.yaml",
+      "sha": "a9ec162dfb4e030ba0f5e612009e7a70cc5adde1",
+      "mode": "100644",
+      "bytes": 6829
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon/splittable_resnet50-fp-beta0.32_from_resnet50.yaml",
+      "sha": "8d638d0ee7a0aabda8ff6099f1250ee5dfbee7b0",
+      "mode": "100644",
+      "bytes": 6886
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon/splittable_resnet50-fp-beta1.28_from_resnet50.yaml",
+      "sha": "148422b4f5cf8a49971710a1b9209fe773e6271e",
+      "mode": "100644",
+      "bytes": 6886
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon/splittable_resnet50-fp-beta10.24_from_resnet50.yaml",
+      "sha": "3547f02948fc24c568d5808a85828897309951dd",
+      "mode": "100644",
+      "bytes": 6888
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon/splittable_resnet50-fp-beta20.48_from_resnet50.yaml",
+      "sha": "7394f55ba84446cda59fd4335e2b4fd4ae9493b1",
+      "mode": "100644",
+      "bytes": 6888
+    },
+    {
+      "path": "legacy/configs/ilsvrc2012/ladon/splittable_resnet50-fp-beta5.12_from_resnet50.yaml",
+      "sha": "03baa3bbbf2bf7ba855f3d7168c49ba2d523731b",
+      "mode": "100644",
+      "bytes": 6886
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/baseline/deeplabv3_mobilenet_v3_large.yaml",
+      "sha": "4037d865bb28c4931adbe319c687d37169c0466d",
+      "mode": "100644",
+      "bytes": 3311
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/baseline/lraspp_mobilenet_v3_large.yaml",
+      "sha": "b28bd8fe47dfaa5fb12a362d8813ddd1125b0190",
+      "mode": "100644",
+      "bytes": 3331
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta0.32.yaml",
+      "sha": "e53c240bc14e97e1fa6f4ae20fd38161dd9c549e",
+      "mode": "100644",
+      "bytes": 4395
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta1.28.yaml",
+      "sha": "7b1792efd696aa467256938c38bbd04b13d5c65d",
+      "mode": "100644",
+      "bytes": 4395
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta10.24.yaml",
+      "sha": "eba41237cb3fabb9315beadca2dbf681a1039e9b",
+      "mode": "100644",
+      "bytes": 4399
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta20.48.yaml",
+      "sha": "4bd79bc94295cc89a29b1ed60dc72103d04b8ea0",
+      "mode": "100644",
+      "bytes": 4399
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnest269e-fp-beta5.12.yaml",
+      "sha": "31b8f9035466dafe31d9faf695ac3f506d55ba56",
+      "mode": "100644",
+      "bytes": 4395
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta0.32.yaml",
+      "sha": "6d9b6b4cc976482ea3f18986249709b7546f192f",
+      "mode": "100644",
+      "bytes": 4522
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta1.28.yaml",
+      "sha": "c3edf8631c893e37552cb6bfbcd2f61ce8a6348c",
+      "mode": "100644",
+      "bytes": 4522
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta10.24.yaml",
+      "sha": "9b0c344f80cbfeea95384979512741171ef9d3a2",
+      "mode": "100644",
+      "bytes": 4527
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta20.48.yaml",
+      "sha": "69a67372c5722071db7bc6caf1cdfd46d7428d1c",
+      "mode": "100644",
+      "bytes": 4527
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon-runtime/ladon-splittable_resnet50-fp-beta5.12.yaml",
+      "sha": "63139d0d5da3421ce770e65435412bef520ac873",
+      "mode": "100644",
+      "bytes": 4522
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta0.32_two_stages.yaml",
+      "sha": "7091d2a25d7e6bb6545d7d7c6da7e7b0a36c3697",
+      "mode": "100644",
+      "bytes": 6745
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta1.28_two_stages.yaml",
+      "sha": "f7d1e6dc45fdd6a4f213f9a7e8988d014120760a",
+      "mode": "100644",
+      "bytes": 6745
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta10.24_two_stages.yaml",
+      "sha": "1733442196160dbe3660a00d638c99eef59377bb",
+      "mode": "100644",
+      "bytes": 6747
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta20.48_two_stages.yaml",
+      "sha": "c78904c5ad91c0f4ed94972ce6ffe13243cd67a0",
+      "mode": "100644",
+      "bytes": 6747
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta5.12_two_stages.yaml",
+      "sha": "cda0551e8c01f793b1d70a58c908125da93502cb",
+      "mode": "100644",
+      "bytes": 6745
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50-fp-beta0.32_two_stages.yaml",
+      "sha": "a09d5f96907b84caec5689089bd68497ebd1c2b6",
+      "mode": "100644",
+      "bytes": 6706
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50-fp-beta1.28_two_stages.yaml",
+      "sha": "c010fadd513bab23f87a55b296b498c14e9bdfb2",
+      "mode": "100644",
+      "bytes": 6706
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50-fp-beta10.24_two_stages.yaml",
+      "sha": "7b4be2d4f1354a8c17c3ae0657646959fc187120",
+      "mode": "100644",
+      "bytes": 6708
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50-fp-beta20.48_two_stages.yaml",
+      "sha": "f8567dd3bd7d3f0c9494a9217a5552e902a08f60",
+      "mode": "100644",
+      "bytes": 6708
+    },
+    {
+      "path": "legacy/configs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50-fp-beta5.12_two_stages.yaml",
+      "sha": "27a521172b15d776009aac4ecc3809776e8b7c7a",
+      "mode": "100644",
+      "bytes": 6706
+    },
+    {
+      "path": "legacy/logs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta0.32_fpn.txt",
+      "sha": "6aef91b3f7ab8505ea9131c048711521ac71c727",
+      "mode": "100644",
+      "bytes": 159829
+    },
+    {
+      "path": "legacy/logs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta1.28_fpn.txt",
+      "sha": "1f280cf58bee1381cdd552690b7f20f7d7668718",
+      "mode": "100644",
+      "bytes": 159575
+    },
+    {
+      "path": "legacy/logs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta10.24_fpn.txt",
+      "sha": "c59d15c562d377ea43eba83f10a4c6e6651e9fe0",
+      "mode": "100644",
+      "bytes": 159854
+    },
+    {
+      "path": "legacy/logs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta20.48_fpn.txt",
+      "sha": "47a6bc276cbccae43204a1cb148e088241ab39c8",
+      "mode": "100644",
+      "bytes": 158324
+    },
+    {
+      "path": "legacy/logs/coco2017/ladon/faster_rcnn_splittable_resnest269e-fp-beta5.12_fpn.txt",
+      "sha": "781e023250cf414a32a268343874e79c3bac869b",
+      "mode": "100644",
+      "bytes": 159125
+    },
+    {
+      "path": "legacy/logs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta0.32.txt",
+      "sha": "d49ffb207ec379f51a5c48d2e0cfc7ce40a98b11",
+      "mode": "100644",
+      "bytes": 159723
+    },
+    {
+      "path": "legacy/logs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta1.28.txt",
+      "sha": "d8ee50c818c574be7ee50d2e0235a7f955f8bb75",
+      "mode": "100644",
+      "bytes": 158931
+    },
+    {
+      "path": "legacy/logs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta10.24.txt",
+      "sha": "6fb5b1d1e7599d5a14a7dde5851d805289f94235",
+      "mode": "100644",
+      "bytes": 159480
+    },
+    {
+      "path": "legacy/logs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta20.48.txt",
+      "sha": "cea97994b824571199074d8c7d6bb33625e868d7",
+      "mode": "100644",
+      "bytes": 159482
+    },
+    {
+      "path": "legacy/logs/coco2017/ladon/faster_rcnn_splittable_resnet50-fp-beta5.12.txt",
+      "sha": "1221b6d831d948394167940a21ca99d9d38a1abe",
+      "mode": "100644",
+      "bytes": 158964
+    },
+    {
+      "path": "legacy/logs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta0.32_from_resnest269e.txt",
+      "sha": "b6d5d6af05701a2f2582eb662d0e6f35cf8dad93",
+      "mode": "100644",
+      "bytes": 371926
+    },
+    {
+      "path": "legacy/logs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta1.28_from_resnest269e.txt",
+      "sha": "d42608eee1a4bd936641eb3668200bb3a209f79d",
+      "mode": "100644",
+      "bytes": 371680
+    },
+    {
+      "path": "legacy/logs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta10.24_from_resnest269e.txt",
+      "sha": "2aea053ff389a7986e74713fdcabe1da2fa29268",
+      "mode": "100644",
+      "bytes": 391307
+    },
+    {
+      "path": "legacy/logs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta20.48_from_resnest269e.txt",
+      "sha": "1e7c28d86921d6b025d206fc19c63def4ac48bb7",
+      "mode": "100644",
+      "bytes": 392840
+    },
+    {
+      "path": "legacy/logs/ilsvrc2012/ladon/splittable_resnest269e-fp-beta5.12_from_resnest269e.txt",
+      "sha": "25c825b90178b2b20dc4349ccea95aa5892ea6ea",
+      "mode": "100644",
+      "bytes": 369722
+    },
+    {
+      "path": "legacy/logs/ilsvrc2012/ladon/splittable_resnet50-fp-beta0.32_from_resnet50.txt",
+      "sha": "1a6a7222f53ba68467beee72774f23b964a8a9be",
+      "mode": "100644",
+      "bytes": 292333
+    },
+    {
+      "path": "legacy/logs/ilsvrc2012/ladon/splittable_resnet50-fp-beta1.28_from_resnet50.txt",
+      "sha": "305f25fef431144bc2572d933918f455e9d0f899",
+      "mode": "100644",
+      "bytes": 292965
+    },
+    {
+      "path": "legacy/logs/ilsvrc2012/ladon/splittable_resnet50-fp-beta10.24_from_resnet50.txt",
+      "sha": "8d5d1b9be5f7f26f26d29c45e9e0e8d4c113f5d2",
+      "mode": "100644",
+      "bytes": 292132
+    },
+    {
+      "path": "legacy/logs/ilsvrc2012/ladon/splittable_resnet50-fp-beta20.48_from_resnet50.txt",
+      "sha": "fad3c1ec1f703ae0fb4b18afec677776a425d117",
+      "mode": "100644",
+      "bytes": 291600
+    },
+    {
+      "path": "legacy/logs/ilsvrc2012/ladon/splittable_resnet50-fp-beta5.12_from_resnet50.txt",
+      "sha": "0340fc66f9b023a6fe7aa35f36f98ec01bbd1c40",
+      "mode": "100644",
+      "bytes": 292656
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/baseline/deeplabv3_mobilenet_v3_large.txt",
+      "sha": "93c04112af5547be5b4a0432cc3aa072593c27ec",
+      "mode": "100644",
+      "bytes": 76823
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/baseline/lraspp_mobilenet_v3_large.txt",
+      "sha": "17bb8add04f4069498bfa3bcd01337c8ba9ca34c",
+      "mode": "100644",
+      "bytes": 77196
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta0.32_two_stages.txt",
+      "sha": "613acb13d7d756bf40f3f5d30a0b90746dd5e6eb",
+      "mode": "100644",
+      "bytes": 180602
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta1.28_two_stages.txt",
+      "sha": "9eb91fbb9c02d58d662be7e5e89f96f8e98d66cd",
+      "mode": "100644",
+      "bytes": 181136
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta10.24_two_stages.txt",
+      "sha": "48ee5ffa63b8e38e986e07987046c69e63b96d6c",
+      "mode": "100644",
+      "bytes": 181433
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta20.48_two_stages.txt",
+      "sha": "7867401a8105000856f0067dcf161b7defd49407",
+      "mode": "100644",
+      "bytes": 177298
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/ladon/deeplabv3_splittable_resnest269e-fp-beta5.12_two_stages.txt",
+      "sha": "69bb9939bff1fdc428792c2d0ab38355ccea8cad",
+      "mode": "100644",
+      "bytes": 178998
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50fp-beta0.32_two_stages.txt",
+      "sha": "85f84e36e7badc95b5888c7b0e59ada3f739cd44",
+      "mode": "100644",
+      "bytes": 180914
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50fp-beta1.28_two_stages.txt",
+      "sha": "c85b4890df02bd1c14abdd21a16e65b6d5b9d61c",
+      "mode": "100644",
+      "bytes": 181180
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50fp-beta10.24_two_stages.txt",
+      "sha": "28da9929b7704b59bfcc76e242447984d690b52d",
+      "mode": "100644",
+      "bytes": 179892
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50fp-beta20.48_two_stages.txt",
+      "sha": "5347052d214d58af767393f6745131ef7a51ff0e",
+      "mode": "100644",
+      "bytes": 179874
+    },
+    {
+      "path": "legacy/logs/pascal_voc2012/ladon/deeplabv3_splittable_resnet50fp-beta5.12_two_stages.txt",
+      "sha": "92ff506eab916a506ed4d1663b95ee79a1a8345c",
+      "mode": "100644",
+      "bytes": 178275
+    },
+    {
+      "path": "legacy/scripts/image_classification.py",
+      "sha": "f5c974dc9619bee8f7710764e3f840d071c25d74",
+      "mode": "100644",
+      "bytes": 11899
+    },
+    {
+      "path": "legacy/scripts/modules/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "legacy/scripts/modules/ladon.py",
+      "sha": "71617a0533efaa9332ba34c19ad30ef3d6b30746",
+      "mode": "100644",
+      "bytes": 9054
+    },
+    {
+      "path": "legacy/scripts/object_detection.py",
+      "sha": "22be17465e1e033d54ee6f7b5afcadf0ba4256d6",
+      "mode": "100644",
+      "bytes": 13985
+    },
+    {
+      "path": "legacy/scripts/semantic_segmentation.py",
+      "sha": "5bb2f98661317e3ee93dbe83de7c7aaa7b5b58d3",
+      "mode": "100644",
+      "bytes": 12349
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/coco/__init__.py",
+      "sha": "77c2d99cdcb25a0bb808b15583bc5036190e3a7d",
+      "mode": "100644",
+      "bytes": 28
+    },
+    {
+      "path": "scripts/coco/dataset.py",
+      "sha": "b48bbc7b6ef5c5b33bd5871adbf820876d85c1d4",
+      "mode": "100644",
+      "bytes": 11535
+    },
+    {
+      "path": "scripts/coco/eval.py",
+      "sha": "5815396449a277600447d1c9e9d404889d70c851",
+      "mode": "100644",
+      "bytes": 10948
+    },
+    {
+      "path": "scripts/custom/__init__.py",
+      "sha": "cdf098b736fe9e96712419a262f7a46c02aaf389",
+      "mode": "100644",
+      "bytes": 43
+    },
+    {
+      "path": "scripts/custom/collator.py",
+      "sha": "ebbc872d91a77a8ddf8aba215a949ba0581de0d9",
+      "mode": "100644",
+      "bytes": 1136
+    },
+    {
+      "path": "scripts/custom/sampler.py",
+      "sha": "52d2864c7c50015d31ef1f6cca1e742e3f2ab5ee",
+      "mode": "100644",
+      "bytes": 7458
+    },
+    {
+      "path": "scripts/custom/transform.py",
+      "sha": "fb2944a2e874f671924395eee092aeae68c53e89",
+      "mode": "100644",
+      "bytes": 4238
+    },
+    {
+      "path": "scripts/image_classification.py",
+      "sha": "684c3bf5ede2d677f55e3039cc8c9192098f89cf",
+      "mode": "100644",
+      "bytes": 12661
+    },
+    {
+      "path": "scripts/modules/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/modules/ladon.py",
+      "sha": "9b37b1f489188681a3e3dd1c3a601598869b7a77",
+      "mode": "100644",
+      "bytes": 9346
+    },
+    {
+      "path": "scripts/object_detection.py",
+      "sha": "f072e4238c5f2ffd64c360a23f53f97ae1def729",
+      "mode": "100644",
+      "bytes": 14090
+    },
+    {
+      "path": "scripts/semantic_segmentation.py",
+      "sha": "4629a2320aeb970bc5d96b5314858af4964f6bb2",
+      "mode": "100644",
+      "bytes": 12457
+    },
+    {
+      "path": "scripts/utils/__init__.py",
+      "sha": "470674c2fa486791d785064284502a891ff80edb",
+      "mode": "100644",
+      "bytes": 28
+    },
+    {
+      "path": "scripts/utils/dataset.py",
+      "sha": "9ca81d2f98ce17263edbf3bd1ca5a3742ae5d623",
+      "mode": "100644",
+      "bytes": 168
+    },
+    {
+      "path": "scripts/utils/eval.py",
+      "sha": "c8fa3fb0cbc746546cac16c0ee3946050bf0366a",
+      "mode": "100644",
+      "bytes": 1411
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

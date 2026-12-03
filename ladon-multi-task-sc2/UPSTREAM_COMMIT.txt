@@ -1,0 +1,6 @@
+Original source: https://github.com/yoshitomo-matsubara/ladon-multi-task-sc2
+Resolved source: https://github.com/yoshitomo-matsubara/ladon-multi-task-sc2
+Imported upstream SHA: 90181c188b046816af72e1868606569a2c52b65f
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
