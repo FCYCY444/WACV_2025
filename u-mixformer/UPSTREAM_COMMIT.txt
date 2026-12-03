@@ -1,0 +1,6 @@
+Original source: https://github.com/julian-klitzing/u-mixformer
+Resolved source: https://github.com/julian-klitzing/u-mixformer
+Imported upstream SHA: dda5c227bf8844969bbedd5808d890d177150c1e
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
