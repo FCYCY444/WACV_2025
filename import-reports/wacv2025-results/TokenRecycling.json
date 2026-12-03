@@ -1,0 +1,636 @@
+{
+  "folder": "TokenRecycling",
+  "repo": "jano1906/TokenRecycling",
+  "resolved_repo": "jano1906/TokenRecycling",
+  "status": "imported",
+  "upstream_commit": "0832dd82588e886991634cf8cd31d8d57b71a088",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "3e8a109fdd03bf9e92eac8c70edf18d1eb2f421eb1a00cb6198f6b6dff12c2b1",
+  "scope_paths": [],
+  "license_label": "CC-BY-4.0",
+  "source_file_count": 102,
+  "code_file_count": 76,
+  "source_bytes": 12534636,
+  "example_file": "TORE/AME/predict.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "82f927558a3dff0ea8c20858856e70779fd02c93",
+      "mode": "100644",
+      "bytes": 3139
+    },
+    {
+      "path": "LICENSE",
+      "sha": "52bd1459bd805f5a715e4975287d84c44201a79e",
+      "mode": "100644",
+      "bytes": 18649
+    },
+    {
+      "path": "README.md",
+      "sha": "d80032a5a3777bdcc12078f32d5f5e0168e8e843",
+      "mode": "100644",
+      "bytes": 1345
+    },
+    {
+      "path": "TORE/AME/LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "TORE/AME/README.md",
+      "sha": "f0d7ee95b002f64c2e593d2ceec907ae5961c5db",
+      "mode": "100644",
+      "bytes": 3976
+    },
+    {
+      "path": "TORE/AME/architectures/__init__.py",
+      "sha": "6fe6cef4d42bb58ae82606bad03781e7b0ef5885",
+      "mode": "100644",
+      "bytes": 240
+    },
+    {
+      "path": "TORE/AME/architectures/base.py",
+      "sha": "3b5ed361968e53388ec55eed407a6f17fd4457f9",
+      "mode": "100644",
+      "bytes": 3446
+    },
+    {
+      "path": "TORE/AME/architectures/classification.py",
+      "sha": "ee3f05dbd95a7071ac0c39d526be1fbba2c52661",
+      "mode": "100644",
+      "bytes": 6385
+    },
+    {
+      "path": "TORE/AME/architectures/efficientformer.py",
+      "sha": "acab20efd6f231f0e371b03afdb0f2fe7232c10a",
+      "mode": "100644",
+      "bytes": 7626
+    },
+    {
+      "path": "TORE/AME/architectures/glimpse_mae.py",
+      "sha": "95f15691f0d03e884b7086ab3c5baf57abb1f559",
+      "mode": "100644",
+      "bytes": 11732
+    },
+    {
+      "path": "TORE/AME/architectures/mae.py",
+      "sha": "c75a40530672435087ee8a7a71e7bb1a84ec07f5",
+      "mode": "100644",
+      "bytes": 16239
+    },
+    {
+      "path": "TORE/AME/architectures/mae_utils.py",
+      "sha": "fa5843753ab58e52b585760a83963734e9a4066c",
+      "mode": "100644",
+      "bytes": 4803
+    },
+    {
+      "path": "TORE/AME/architectures/reconstruction.py",
+      "sha": "2e658c985aaeaa886a847a60626449b66eb256c3",
+      "mode": "100644",
+      "bytes": 2528
+    },
+    {
+      "path": "TORE/AME/architectures/retinalize.py",
+      "sha": "2a57c1d40c8c42092b906804e75c08a3ad4989e4",
+      "mode": "100644",
+      "bytes": 3953
+    },
+    {
+      "path": "TORE/AME/architectures/segmentation.py",
+      "sha": "09c554769a70e341689274c6254837ae76db7ea9",
+      "mode": "100644",
+      "bytes": 3004
+    },
+    {
+      "path": "TORE/AME/architectures/selectors.py",
+      "sha": "bf2ee4e0495ac3eb8792403bee235e753d776e2a",
+      "mode": "100644",
+      "bytes": 7788
+    },
+    {
+      "path": "TORE/AME/architectures/utils.py",
+      "sha": "1dadd28689b7654995bf783233d4275de659900d",
+      "mode": "100644",
+      "bytes": 3085
+    },
+    {
+      "path": "TORE/AME/datasets/__init__.py",
+      "sha": "2130ea6670794da276d06d9a27421b0357b2cee3",
+      "mode": "100644",
+      "bytes": 406
+    },
+    {
+      "path": "TORE/AME/datasets/base.py",
+      "sha": "dc7476dfe935f53c8fd9de8fe1e608526a8c3ad8",
+      "mode": "100644",
+      "bytes": 3253
+    },
+    {
+      "path": "TORE/AME/datasets/classification.py",
+      "sha": "d2e84023b670abb2b8295baa46c35dd1fd7ac77d",
+      "mode": "100644",
+      "bytes": 10245
+    },
+    {
+      "path": "TORE/AME/datasets/meta/sun360-dataset26-random.txt",
+      "sha": "66ab1d977eed262f7353ed33d5fa53edb2b92e9e",
+      "mode": "100644",
+      "bytes": 325901
+    },
+    {
+      "path": "TORE/AME/datasets/reconstruction.py",
+      "sha": "9e1ff267d9e327f0486ea3a7a6918be92c9c2b78",
+      "mode": "100644",
+      "bytes": 4693
+    },
+    {
+      "path": "TORE/AME/datasets/segmentation.py",
+      "sha": "503e037d56c7948e7f72d018d5f3fdf1edd61c57",
+      "mode": "100644",
+      "bytes": 3225
+    },
+    {
+      "path": "TORE/AME/datasets/segmentation_transforms.py",
+      "sha": "1b67bb9effe64c000c5354b3bd4fb4af6dcce88b",
+      "mode": "100644",
+      "bytes": 5487
+    },
+    {
+      "path": "TORE/AME/datasets/utils.py",
+      "sha": "032981732d9fd2e689ecc47c971e6aead04b8d99",
+      "mode": "100644",
+      "bytes": 757
+    },
+    {
+      "path": "TORE/AME/environment.yml",
+      "sha": "4628cc60d9eb5f59495e701c219439a9fddbdebb",
+      "mode": "100644",
+      "bytes": 7537
+    },
+    {
+      "path": "TORE/AME/predict.py",
+      "sha": "76f4274b8b4431480a022d34501c1bf90dcca7c6",
+      "mode": "100644",
+      "bytes": 14650
+    },
+    {
+      "path": "TORE/AME/run_viz.sh",
+      "sha": "eb0c12b6800b63e9dd6802205eedde4e3abab9f0",
+      "mode": "100644",
+      "bytes": 1052
+    },
+    {
+      "path": "TORE/AME/supplementary.pdf",
+      "sha": "a262a5ffad5b09054ef9cb1a33832237987546fa",
+      "mode": "100644",
+      "bytes": 11484361
+    },
+    {
+      "path": "TORE/AME/train.py",
+      "sha": "e9a6c30298fccacffce7527a41857a944c455b65",
+      "mode": "100644",
+      "bytes": 3641
+    },
+    {
+      "path": "TORE/AME/utils/prepare.py",
+      "sha": "2ef5d73254fcb57f0fd7add881a650b54bc6ac78",
+      "mode": "100644",
+      "bytes": 1743
+    },
+    {
+      "path": "TORE/AME/utils/train.py",
+      "sha": "b1e9b8f8c3f99e41465b9ba5b86b0cb559fb6fa5",
+      "mode": "100644",
+      "bytes": 724
+    },
+    {
+      "path": "TORE/AME/utils/visualize.py",
+      "sha": "76692d576bebd0b0634a75bc05fe356941983c78",
+      "mode": "100644",
+      "bytes": 3534
+    },
+    {
+      "path": "TORE/LICENSE",
+      "sha": "9537170bf991e9b721e06c976cc4ba659b74b0b6",
+      "mode": "100644",
+      "bytes": 1070
+    },
+    {
+      "path": "TORE/README.md",
+      "sha": "fee6eb48eb7bc15fd3e55f467bf76cc26bad0a1d",
+      "mode": "100644",
+      "bytes": 1222
+    },
+    {
+      "path": "TORE/deit/.circleci/config.yml",
+      "sha": "4c236222ba9fdffbe5873a1e98e48e0da9681d6b",
+      "mode": "100644",
+      "bytes": 605
+    },
+    {
+      "path": "TORE/deit/.gitignore",
+      "sha": "35200066be3259511aff05a19f404222ad218b43",
+      "mode": "100644",
+      "bytes": 103
+    },
+    {
+      "path": "TORE/deit/LICENSE",
+      "sha": "b1395e94b016dd1b95b4c7e3ed493e1d0b342917",
+      "mode": "100644",
+      "bytes": 11354
+    },
+    {
+      "path": "TORE/deit/README.md",
+      "sha": "c01cebfe359484a7f6b61c926ff7da4145fdc8a7",
+      "mode": "100644",
+      "bytes": 4007
+    },
+    {
+      "path": "TORE/deit/README_3things.md",
+      "sha": "12b4c74ee4b3d91e7e3bbf49c0024fd535333cd7",
+      "mode": "100644",
+      "bytes": 2238
+    },
+    {
+      "path": "TORE/deit/README_cait.md",
+      "sha": "105be8292219a570fe2650cc25057743f29c85ed",
+      "mode": "100644",
+      "bytes": 3524
+    },
+    {
+      "path": "TORE/deit/README_cosub.md",
+      "sha": "34ea0740ef79f9d199552ded512435e40a26a472",
+      "mode": "100644",
+      "bytes": 1410
+    },
+    {
+      "path": "TORE/deit/README_deit.md",
+      "sha": "7be0f14e44a9a0aefab8aa3f7fe89127e7228a6e",
+      "mode": "100644",
+      "bytes": 9710
+    },
+    {
+      "path": "TORE/deit/README_patchconvnet.md",
+      "sha": "35ccc218c165a368ff6fe7cbf715b101ed634f3b",
+      "mode": "100644",
+      "bytes": 4277
+    },
+    {
+      "path": "TORE/deit/README_resmlp.md",
+      "sha": "8203969c3df6d0d782f16ed64d4324fbafca359e",
+      "mode": "100644",
+      "bytes": 4004
+    },
+    {
+      "path": "TORE/deit/README_revenge.md",
+      "sha": "27f5843d905acdf866dec1b470394994d8a831b3",
+      "mode": "100644",
+      "bytes": 30192
+    },
+    {
+      "path": "TORE/deit/augment.py",
+      "sha": "8dd021b8f263cfb92903beebefd6d51ae19fddc4",
+      "mode": "100644",
+      "bytes": 3437
+    },
+    {
+      "path": "TORE/deit/cait_models.py",
+      "sha": "7822b24d074a7d36fe52bf8f345a0e5b7514e8c3",
+      "mode": "100644",
+      "bytes": 17915
+    },
+    {
+      "path": "TORE/deit/datasets.py",
+      "sha": "8b787b7406dfe326a4d0608c2a48f1d8f881b48d",
+      "mode": "100644",
+      "bytes": 6766
+    },
+    {
+      "path": "TORE/deit/engine.py",
+      "sha": "f31220b25b1df40579abb32ec2766534d82a6845",
+      "mode": "100644",
+      "bytes": 5200
+    },
+    {
+      "path": "TORE/deit/eval_knn.py",
+      "sha": "6b44609c7a9b3d4bb1bf4688a548665effcabf3b",
+      "mode": "100644",
+      "bytes": 3187
+    },
+    {
+      "path": "TORE/deit/eval_video_segmentation.py",
+      "sha": "7a5f2c75ea164c6ac8c53a2c801153bb2534b67c",
+      "mode": "100644",
+      "bytes": 13955
+    },
+    {
+      "path": "TORE/deit/hubconf.py",
+      "sha": "281bb5408dff9841ab960949e66874236a015450",
+      "mode": "100644",
+      "bytes": 227
+    },
+    {
+      "path": "TORE/deit/inference.py",
+      "sha": "8416f499f4dc180be123fa5557342c51b51e9ac0",
+      "mode": "100644",
+      "bytes": 14835
+    },
+    {
+      "path": "TORE/deit/losses.py",
+      "sha": "b3867692bfab77ba61a142d3228957c80cfa4d2f",
+      "mode": "100644",
+      "bytes": 3388
+    },
+    {
+      "path": "TORE/deit/main.py",
+      "sha": "afef7f2a81173cca4cffe6af5ca7090dc43b941f",
+      "mode": "100644",
+      "bytes": 24933
+    },
+    {
+      "path": "TORE/deit/mask_const.py",
+      "sha": "8b772ee1712322ae8e28b410597218b461e954bb",
+      "mode": "100644",
+      "bytes": 3911
+    },
+    {
+      "path": "TORE/deit/models.py",
+      "sha": "cf73dc3f98361ef8c71ad07156748f12da4660d7",
+      "mode": "100644",
+      "bytes": 6931
+    },
+    {
+      "path": "TORE/deit/models_dino.py",
+      "sha": "526264f23e9515dd2fcca1896a74a3dd1e059a4a",
+      "mode": "100644",
+      "bytes": 16933
+    },
+    {
+      "path": "TORE/deit/models_v2.py",
+      "sha": "d1ec4e5e2340550d15925237a398519001db674d",
+      "mode": "100644",
+      "bytes": 29094
+    },
+    {
+      "path": "TORE/deit/pascal_voc.py",
+      "sha": "560d81c8b8f0554e86fa86eb7f4d7f959bc2db52",
+      "mode": "100644",
+      "bytes": 9017
+    },
+    {
+      "path": "TORE/deit/patchconvnet_models.py",
+      "sha": "efc0387ee09cc2b617d429d04f7d7b1d0f33bd06",
+      "mode": "100644",
+      "bytes": 16957
+    },
+    {
+      "path": "TORE/deit/prepare_imagenet_memfs.py",
+      "sha": "f62ade1924f38b731898911406e715976a284b5c",
+      "mode": "100644",
+      "bytes": 892
+    },
+    {
+      "path": "TORE/deit/requirements.txt",
+      "sha": "040b33f09a7e4c5b62f33308331c2ebcd1772063",
+      "mode": "100644",
+      "bytes": 45
+    },
+    {
+      "path": "TORE/deit/resmlp_models.py",
+      "sha": "ae574edef0189d67f673e209d20127bb6589e7cb",
+      "mode": "100644",
+      "bytes": 6542
+    },
+    {
+      "path": "TORE/deit/run_with_submitit.py",
+      "sha": "af3144d0b9de2f9a10c746dd28b85967d62f91d4",
+      "mode": "100644",
+      "bytes": 4017
+    },
+    {
+      "path": "TORE/deit/samplers.py",
+      "sha": "e49775890ec8740f3be1157a75dcec705dfa873d",
+      "mode": "100644",
+      "bytes": 2584
+    },
+    {
+      "path": "TORE/deit/tox.ini",
+      "sha": "5554a882ac345a2c795b66d7419f9ef8ea2c5397",
+      "mode": "100644",
+      "bytes": 65
+    },
+    {
+      "path": "TORE/deit/tsne.py",
+      "sha": "bd500b9c459304625af207c2b0bfa01f54bb22b0",
+      "mode": "100644",
+      "bytes": 1469
+    },
+    {
+      "path": "TORE/deit/utils.py",
+      "sha": "3e1a7f5bce759d5099ecdb4147986aedd7c28b52",
+      "mode": "100644",
+      "bytes": 10816
+    },
+    {
+      "path": "TORE/deit/visualize_attention.py",
+      "sha": "5de22f301714f66cf34c3be9c8cadc25843bda43",
+      "mode": "100644",
+      "bytes": 9632
+    },
+    {
+      "path": "TORE/deit/visualize_pca.py",
+      "sha": "c17d8a06e5195d4f4fdf4ed262e2a9850edc431e",
+      "mode": "100644",
+      "bytes": 9591
+    },
+    {
+      "path": "TORE/dino/LICENSE",
+      "sha": "b09cd7856d58590578ee1a4f3ad45d1310a97f87",
+      "mode": "100644",
+      "bytes": 11324
+    },
+    {
+      "path": "TORE/dino/README.md",
+      "sha": "affca658f19b5509920ec065797b6abb88149982",
+      "mode": "100644",
+      "bytes": 22561
+    },
+    {
+      "path": "TORE/dino/eval_copy_detection.py",
+      "sha": "73dcd507893f204a47a5036cc61bd65b30cf1ead",
+      "mode": "100644",
+      "bytes": 12631
+    },
+    {
+      "path": "TORE/dino/eval_image_retrieval.py",
+      "sha": "999f8c9009a9abcc28308c5995c286f65b1522ac",
+      "mode": "100644",
+      "bytes": 9288
+    },
+    {
+      "path": "TORE/dino/eval_knn.py",
+      "sha": "fe99a26049cda2d764086727223e6cc9a8f2bfb8",
+      "mode": "100644",
+      "bytes": 11128
+    },
+    {
+      "path": "TORE/dino/eval_linear.py",
+      "sha": "cdef16b473d216889b493aa0c7a63e15f945092c",
+      "mode": "100644",
+      "bytes": 13256
+    },
+    {
+      "path": "TORE/dino/eval_video_segmentation.py",
+      "sha": "f30d4c36938bc11ea64f0c77d9d90ef2cd3d287e",
+      "mode": "100644",
+      "bytes": 11851
+    },
+    {
+      "path": "TORE/dino/hubconf.py",
+      "sha": "3709271ed2b52bb86fbeb70fc02bc47d1add207e",
+      "mode": "100644",
+      "bytes": 5653
+    },
+    {
+      "path": "TORE/dino/main_dino.py",
+      "sha": "b4ad6c883914f7d2423e21e1ab3f1633f45e4daa",
+      "mode": "100644",
+      "bytes": 23512
+    },
+    {
+      "path": "TORE/dino/mask_const.py",
+      "sha": "70160d1f3c5278159928c21cb03e7f2d7624f736",
+      "mode": "100644",
+      "bytes": 3209
+    },
+    {
+      "path": "TORE/dino/prepare_imagenet_memfs.py",
+      "sha": "f62ade1924f38b731898911406e715976a284b5c",
+      "mode": "100644",
+      "bytes": 892
+    },
+    {
+      "path": "TORE/dino/run_with_submitit.py",
+      "sha": "09cbe92b9d67cb958144b5ff9284e9bbdaf38775",
+      "mode": "100644",
+      "bytes": 3937
+    },
+    {
+      "path": "TORE/dino/utils.py",
+      "sha": "e8cf4098e253ab105d646adc0936e89446c80c6b",
+      "mode": "100644",
+      "bytes": 28493
+    },
+    {
+      "path": "TORE/dino/video_generation.py",
+      "sha": "94da9836ad0e9bd8dccf0f989b93a93ed11cfd7e",
+      "mode": "100644",
+      "bytes": 13669
+    },
+    {
+      "path": "TORE/dino/vision_transformer.py",
+      "sha": "e0101229c1eeaf017e0c9c7dd7b568409a9a2966",
+      "mode": "100644",
+      "bytes": 13267
+    },
+    {
+      "path": "TORE/dino/visualize_attention.py",
+      "sha": "4288265b9b8865bebfcaad1d350a114da35ff055",
+      "mode": "100644",
+      "bytes": 9389
+    },
+    {
+      "path": "TORE/environment.yml",
+      "sha": "9dcc1af59b93baa7efaa921e8c34b3735c780024",
+      "mode": "100644",
+      "bytes": 10145
+    },
+    {
+      "path": "TORE/flops/flops.py",
+      "sha": "cce00743f4daada87147f2f89b428a6b0fc412c9",
+      "mode": "100644",
+      "bytes": 20985
+    },
+    {
+      "path": "TORE/flops/unstructured_efficientformer.py",
+      "sha": "50a4376496d59a94a73ad0711106f5a3eabb6f2a",
+      "mode": "100644",
+      "bytes": 12660
+    },
+    {
+      "path": "TORE/test_AME.sh",
+      "sha": "450b0d0fd207ff8945a112bd720efd8d84a11483",
+      "mode": "100755",
+      "bytes": 2234
+    },
+    {
+      "path": "TORE/test_AME_explo.sh",
+      "sha": "a55a2d2b2787a8dbcc9b0cf7fd21d5b39c393d0d",
+      "mode": "100755",
+      "bytes": 1454
+    },
+    {
+      "path": "TORE/test_deit.sh",
+      "sha": "e5b6964d21485e414be479f2382a85ad267204a7",
+      "mode": "100644",
+      "bytes": 82
+    },
+    {
+      "path": "TORE/train_AME.sh",
+      "sha": "1c50a11b882146ad211d1519ac13e13d7a980d13",
+      "mode": "100755",
+      "bytes": 5634
+    },
+    {
+      "path": "TORE/train_big_multi_random.sh",
+      "sha": "c0cffadc0377b5acd5ee13aad5698e357253d78a",
+      "mode": "100755",
+      "bytes": 2307
+    },
+    {
+      "path": "TORE/train_small_multi_ra_cifar.sh",
+      "sha": "2823cd7abb469540a10c51a39dc17f06e0e2a013",
+      "mode": "100755",
+      "bytes": 2312
+    },
+    {
+      "path": "TORE/train_small_single_random_no_tore.sh",
+      "sha": "4930579a7b9caecfdfc5e64304230edc26c4cd46",
+      "mode": "100755",
+      "bytes": 2614
+    },
+    {
+      "path": "TORE/train_tore_deit_e2e.sh",
+      "sha": "101a8682fcc4a9d6a0c41a603274347ff1cb3200",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "TORE/train_tore_deit_finetune100ep.sh",
+      "sha": "4f933b193f0f0259eb13616a3bb1bcea64b08b8f",
+      "mode": "100644",
+      "bytes": 736
+    },
+    {
+      "path": "TORE/train_tore_deit_transfer.sh",
+      "sha": "a9df5852f473abc802f39c5e74c7cfcd071f3004",
+      "mode": "100755",
+      "bytes": 1793
+    },
+    {
+      "path": "TORE/train_tore_dino_finetune15ep.sh",
+      "sha": "a866f7a9962e6de5248e6d7338391a176aa19239",
+      "mode": "100755",
+      "bytes": 389
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

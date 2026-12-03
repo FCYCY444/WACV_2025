@@ -1,0 +1,6 @@
+Original source: https://github.com/jano1906/TokenRecycling
+Resolved source: https://github.com/jano1906/TokenRecycling
+Imported upstream SHA: 0832dd82588e886991634cf8cd31d8d57b71a088
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
