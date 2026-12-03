@@ -1,0 +1,192 @@
+{
+  "folder": "cosnet",
+  "repo": "techmn/cosnet",
+  "resolved_repo": "techmn/cosnet",
+  "status": "imported",
+  "upstream_commit": "351ae81715633b0a2061147027143d7b2b0f9f0a",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "c34aed6bde616020c1784bc4ef2c147fd214a3e427b5d3d7646fc174bb286a9f",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 28,
+  "code_file_count": 23,
+  "source_bytes": 3154313,
+  "example_file": "align_resize.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "d606f325c2857134bc79bb6765a4665cbce4b168",
+      "mode": "100644",
+      "bytes": 4172
+    },
+    {
+      "path": "align_resize.py",
+      "sha": "ed5cfc6f8cc5d63753f1177d3f7a849a20f03971",
+      "mode": "100644",
+      "bytes": 9187
+    },
+    {
+      "path": "configs/_base_/datasets/ade20k.py",
+      "sha": "5ebd160fc9d75181159f2ab1b4c717091b39afd6",
+      "mode": "100644",
+      "bytes": 2031
+    },
+    {
+      "path": "configs/_base_/datasets/spec_waste.py",
+      "sha": "8c5a1dc509ea4b07e563fbcca4473241353df9d9",
+      "mode": "100644",
+      "bytes": 1932
+    },
+    {
+      "path": "configs/_base_/datasets/zero_waste.py",
+      "sha": "0b3af47dda1d0b38dcc99f94889bc1465f912ab4",
+      "mode": "100644",
+      "bytes": 1931
+    },
+    {
+      "path": "configs/_base_/default_runtime.py",
+      "sha": "b564cc4e7e7d9a67dacaaddecb100e4d8f5c005b",
+      "mode": "100644",
+      "bytes": 321
+    },
+    {
+      "path": "configs/_base_/models/fpn_r50.py",
+      "sha": "e37d7ecc951c07c97d0b3db56b7ac68f1be304ec",
+      "mode": "100644",
+      "bytes": 1105
+    },
+    {
+      "path": "configs/_base_/models/segformer_mit-b0.py",
+      "sha": "838b7c89054ba5ce416027b7a692b643b803948d",
+      "mode": "100644",
+      "bytes": 992
+    },
+    {
+      "path": "configs/_base_/models/upernet_r50.py",
+      "sha": "b2f799219a533f14a1457fd5495fbdaef1f6746e",
+      "mode": "100644",
+      "bytes": 1291
+    },
+    {
+      "path": "configs/_base_/schedules/schedule_160k.py",
+      "sha": "52603890b10f25faf8eec9f9e5a4468fae09b811",
+      "mode": "100644",
+      "bytes": 382
+    },
+    {
+      "path": "configs/_base_/schedules/schedule_20k.py",
+      "sha": "bf780a1b6f6521833c6a5859675147824efa599d",
+      "mode": "100644",
+      "bytes": 379
+    },
+    {
+      "path": "configs/_base_/schedules/schedule_40k.py",
+      "sha": "cdbf841abcb26eed87bf76ab816aff4bae0630ee",
+      "mode": "100644",
+      "bytes": 379
+    },
+    {
+      "path": "configs/_base_/schedules/schedule_80k.py",
+      "sha": "c190cee6bdc7922b688ea75dc8f152fa15c24617",
+      "mode": "100644",
+      "bytes": 379
+    },
+    {
+      "path": "configs/cosnet/uper_cosnet_ade20k_160k.py",
+      "sha": "39a259186467a9c628686185765129b81ca30dcb",
+      "mode": "100644",
+      "bytes": 1340
+    },
+    {
+      "path": "configs/cosnet/uper_cosnet_specwaste_40k.py",
+      "sha": "a06731b0d10fb2994879a60298c8e4156462833e",
+      "mode": "100644",
+      "bytes": 1340
+    },
+    {
+      "path": "configs/cosnet/uper_cosnet_zerowaste_40k.py",
+      "sha": "fbdc64b68d13ff49b572518d3919a2decc949b52",
+      "mode": "100644",
+      "bytes": 1397
+    },
+    {
+      "path": "cosnet.py",
+      "sha": "f1474fb107993f9c919d159024296a63fb3dff60",
+      "mode": "100644",
+      "bytes": 5392
+    },
+    {
+      "path": "cosnet_modules.py",
+      "sha": "8f4bb203f36c0c413e4c740d1e219e0191ae5e47",
+      "mode": "100644",
+      "bytes": 5528
+    },
+    {
+      "path": "dist_utils.py",
+      "sha": "073b072da6bc7872872a594b7995dbd4de797df2",
+      "mode": "100644",
+      "bytes": 5595
+    },
+    {
+      "path": "images/ade20k_visualizations.jpg",
+      "sha": "e6fe4f22003c72b549a112da44749da7817b0ce0",
+      "mode": "100644",
+      "bytes": 646469
+    },
+    {
+      "path": "images/cosnet_encoder.jpg",
+      "sha": "79e1f547ee502cf19b1dde7663b2a2d0afe65369",
+      "mode": "100644",
+      "bytes": 847151
+    },
+    {
+      "path": "images/zero_waste_visualizations.jpg",
+      "sha": "bb73484c10fa37c71898e782e709afd125b14ff1",
+      "mode": "100644",
+      "bytes": 1588139
+    },
+    {
+      "path": "specwaste.py",
+      "sha": "ae7468101e443e5e287be39f9a1adf603bc2a203",
+      "mode": "100644",
+      "bytes": 1053
+    },
+    {
+      "path": "test.py",
+      "sha": "f7734c64c9a679f79f04762470fa180b68021a61",
+      "mode": "100644",
+      "bytes": 6153
+    },
+    {
+      "path": "train.py",
+      "sha": "ead8a6dc76b61676ac66a856a32e2c4bf24afdc3",
+      "mode": "100644",
+      "bytes": 6089
+    },
+    {
+      "path": "version_utils.py",
+      "sha": "52ad852f8f789c9d1d3e1881261b81d2a9f8c948",
+      "mode": "100644",
+      "bytes": 1831
+    },
+    {
+      "path": "zerowaste.py",
+      "sha": "f26f3910de8e00d6d8cebd480cde1c5486d56de2",
+      "mode": "100644",
+      "bytes": 998
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

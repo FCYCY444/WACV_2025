@@ -1,0 +1,6 @@
+Original source: https://github.com/techmn/cosnet
+Resolved source: https://github.com/techmn/cosnet
+Imported upstream SHA: 351ae81715633b0a2061147027143d7b2b0f9f0a
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
