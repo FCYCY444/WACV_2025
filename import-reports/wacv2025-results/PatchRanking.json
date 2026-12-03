@@ -1,0 +1,768 @@
+{
+  "folder": "PatchRanking",
+  "repo": "CEWu/PatchRanking",
+  "resolved_repo": "CEWu/PatchRanking",
+  "status": "imported",
+  "upstream_commit": "2094b17188c4643d5f9e05720d618179efb3cba6",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "d1aee4f3e1632aae66bf3008a6eede1803b7407e8fb46bc22bc16ee7ecf9a2db",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 124,
+  "code_file_count": 76,
+  "source_bytes": 2235000,
+  "example_file": "collect_res.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "4656a3b89b0e9aade66132a47d4fed6d13c10fa7",
+      "mode": "100644",
+      "bytes": 1111
+    },
+    {
+      "path": "README.md",
+      "sha": "98a12aeb57a7df96c27db5574851d1b8a5dac755",
+      "mode": "100644",
+      "bytes": 3898
+    },
+    {
+      "path": "clip/__init__.py",
+      "sha": "dcc5619538c0f7c782508bdbd9587259d805e0d9",
+      "mode": "100644",
+      "bytes": 20
+    },
+    {
+      "path": "clip/clip.py",
+      "sha": "b1e4140861a7232189999e05a9d716c0e4911f79",
+      "mode": "100644",
+      "bytes": 8256
+    },
+    {
+      "path": "clip/model.py",
+      "sha": "6b97338fc37be8d2b40e1e02b2cf9849d7f70686",
+      "mode": "100644",
+      "bytes": 49162
+    },
+    {
+      "path": "clip/simple_tokenizer.py",
+      "sha": "0a66286b7d5019c6e221932a813768038f839c91",
+      "mode": "100644",
+      "bytes": 4632
+    },
+    {
+      "path": "clip_words.csv",
+      "sha": "29009c3e00286a25f48b6db46344c2affb3bedc1",
+      "mode": "100644",
+      "bytes": 763671
+    },
+    {
+      "path": "collect_res.py",
+      "sha": "ff3d4972ef209dff6577d5cccc662e50871faddc",
+      "mode": "100644",
+      "bytes": 2079
+    },
+    {
+      "path": "configs/datasets/caltech101.yaml",
+      "sha": "4d3465f9a6f4153de383c6810c10d8fedef34908",
+      "mode": "100644",
+      "bytes": 30
+    },
+    {
+      "path": "configs/datasets/dtd.yaml",
+      "sha": "8e4b05216f78afa6d9b2508ef5a753aa394032f0",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "configs/datasets/eurosat.yaml",
+      "sha": "88e9b8342a3215f136627806c951138b7ddd4aef",
+      "mode": "100644",
+      "bytes": 27
+    },
+    {
+      "path": "configs/datasets/fgvc_aircraft.yaml",
+      "sha": "fa72f469c9d228ecf6f1c89e965a5d9b788b3f6e",
+      "mode": "100644",
+      "bytes": 32
+    },
+    {
+      "path": "configs/datasets/food101.yaml",
+      "sha": "c9f8bfed4c46d8f2fc62447f3439275ce84b6285",
+      "mode": "100644",
+      "bytes": 27
+    },
+    {
+      "path": "configs/datasets/imagenet.yaml",
+      "sha": "d1170ff671826c2027f51f18485eac69e1d070cd",
+      "mode": "100644",
+      "bytes": 28
+    },
+    {
+      "path": "configs/datasets/imagenet_a.yaml",
+      "sha": "ccd3b30ffbef74ac5ad985e2d29d3ef28bdb651b",
+      "mode": "100644",
+      "bytes": 29
+    },
+    {
+      "path": "configs/datasets/imagenet_r.yaml",
+      "sha": "f34269f7619443e5a0d38ecd916ba31297820373",
+      "mode": "100644",
+      "bytes": 29
+    },
+    {
+      "path": "configs/datasets/imagenet_sketch.yaml",
+      "sha": "feff22b0492bd3fe0b4f5baac1ad30122791bc0d",
+      "mode": "100644",
+      "bytes": 34
+    },
+    {
+      "path": "configs/datasets/imagenetv2.yaml",
+      "sha": "9fcdc0f10b16986534e1dafe533d3ff66207c886",
+      "mode": "100644",
+      "bytes": 30
+    },
+    {
+      "path": "configs/datasets/oxford_flowers.yaml",
+      "sha": "769ecfa84e5ae273c249c8ce63adb24189217d8a",
+      "mode": "100644",
+      "bytes": 32
+    },
+    {
+      "path": "configs/datasets/oxford_pets.yaml",
+      "sha": "14ea5099cf884c922fb62066466abc6e6cac6f65",
+      "mode": "100644",
+      "bytes": 29
+    },
+    {
+      "path": "configs/datasets/stanford_cars.yaml",
+      "sha": "0362affb74a0c123ea384ea8fe2f77a96d12348c",
+      "mode": "100644",
+      "bytes": 32
+    },
+    {
+      "path": "configs/datasets/sun397.yaml",
+      "sha": "461bfb6b388e03c9ab0b5877a7caa88e2f35bfd8",
+      "mode": "100644",
+      "bytes": 26
+    },
+    {
+      "path": "configs/datasets/ucf101.yaml",
+      "sha": "5467a6d9c2ce16944cbf3b35f0ae3a57b3a77202",
+      "mode": "100644",
+      "bytes": 26
+    },
+    {
+      "path": "configs/trainers/CoCoOp/vit_b16_c16_ep10_batch1.yaml",
+      "sha": "b403143cd0167b044de17646038989e5dcfd73a3",
+      "mode": "100644",
+      "bytes": 581
+    },
+    {
+      "path": "configs/trainers/CoCoOp/vit_b16_c4_ep10_batch1.yaml",
+      "sha": "048d9a2f3a5e67ecd85a40e5088a3f89b730247b",
+      "mode": "100644",
+      "bytes": 580
+    },
+    {
+      "path": "configs/trainers/CoCoOp/vit_b16_c4_ep10_batch1_ctxv1.yaml",
+      "sha": "4611d87efa33246c0d821ba492876034135cac48",
+      "mode": "100644",
+      "bytes": 592
+    },
+    {
+      "path": "configs/trainers/CoCoOp/vit_b16_c8_ep10_batch1.yaml",
+      "sha": "3349c1495842dcdc7cdf34f9aaf78052d180a5e2",
+      "mode": "100644",
+      "bytes": 580
+    },
+    {
+      "path": "configs/trainers/CoOp/rn101.yaml",
+      "sha": "c67838f4f179620f4847f9fec95b9f9942a85d94",
+      "mode": "100644",
+      "bytes": 511
+    },
+    {
+      "path": "configs/trainers/CoOp/rn101_ep50.yaml",
+      "sha": "a291895a382806955b5dc2e83ae29a15603d80c5",
+      "mode": "100644",
+      "bytes": 510
+    },
+    {
+      "path": "configs/trainers/CoOp/rn50.yaml",
+      "sha": "7638b1bbf69990e9062eea96249c4a1ef6252e44",
+      "mode": "100644",
+      "bytes": 510
+    },
+    {
+      "path": "configs/trainers/CoOp/rn50_ctxv1.yaml",
+      "sha": "e902b566b75e6a63701699cb0bfa9b2c8c5b6f27",
+      "mode": "100644",
+      "bytes": 558
+    },
+    {
+      "path": "configs/trainers/CoOp/rn50_ep100.yaml",
+      "sha": "fd0968f831c709b8985088e815a53c1c23b42b09",
+      "mode": "100644",
+      "bytes": 511
+    },
+    {
+      "path": "configs/trainers/CoOp/rn50_ep50.yaml",
+      "sha": "8d7ef34ea7173d21a96af13b0ff8022583483721",
+      "mode": "100644",
+      "bytes": 509
+    },
+    {
+      "path": "configs/trainers/CoOp/rn50_ep50_ctxv1.yaml",
+      "sha": "5bf06f917e53d50e747971a82a25eae2b239dff9",
+      "mode": "100644",
+      "bytes": 556
+    },
+    {
+      "path": "configs/trainers/CoOp/rn50_val.yaml",
+      "sha": "6b0e97e62566f3d1b8a62cc57d11d9047846978a",
+      "mode": "100644",
+      "bytes": 344
+    },
+    {
+      "path": "configs/trainers/CoOp/vit_b16.yaml",
+      "sha": "00e1df5275f1f72d7ef2364f3bc8e29fc77e4921",
+      "mode": "100644",
+      "bytes": 514
+    },
+    {
+      "path": "configs/trainers/CoOp/vit_b16_ep100.yaml",
+      "sha": "31bd7bcdf83974d8a599bfb93306a6e6c0a53e2c",
+      "mode": "100644",
+      "bytes": 514
+    },
+    {
+      "path": "configs/trainers/CoOp/vit_b16_ep50.yaml",
+      "sha": "786b9805e31b981075573df343aa51ad25f22e2b",
+      "mode": "100644",
+      "bytes": 513
+    },
+    {
+      "path": "configs/trainers/CoOp/vit_b32.yaml",
+      "sha": "991984066bbcb99bc5c1240b41e9d8714a11c80c",
+      "mode": "100644",
+      "bytes": 514
+    },
+    {
+      "path": "configs/trainers/CoOp/vit_b32_ep50.yaml",
+      "sha": "cf9f8e1a110a6c2e5d5feffaab05e0a69f4f4e2e",
+      "mode": "100644",
+      "bytes": 513
+    },
+    {
+      "path": "configs/trainers/IVLP/vit_b16_c2_ep5_batch4_2+2ctx.yaml",
+      "sha": "70ecad2ad1f69b1407e2f44420c1e862557aec17",
+      "mode": "100644",
+      "bytes": 702
+    },
+    {
+      "path": "configs/trainers/IVLP/vit_b16_c2_ep5_batch4_4ctx_language_only.yaml",
+      "sha": "94a962e567bc078bb46f1cadb0246db2d2119b3e",
+      "mode": "100644",
+      "bytes": 695
+    },
+    {
+      "path": "configs/trainers/MaPLe/vit_b16_c2_ep5_batch4_2ctx.yaml",
+      "sha": "f5b06f2aaef9296a09feba109dc21c3cc2d72a72",
+      "mode": "100644",
+      "bytes": 611
+    },
+    {
+      "path": "configs/trainers/MaPLe/vit_b16_c2_ep5_batch4_2ctx_cross_datasets.yaml",
+      "sha": "2f91f656daa1341d1702d6e2bad37647e4318842",
+      "mode": "100644",
+      "bytes": 611
+    },
+    {
+      "path": "configs/trainers/VPT/vit_b16_c2_ep5_batch4_4.yaml",
+      "sha": "73e32b5c58a1c597d7243922a6a8a913e5d3b40e",
+      "mode": "100644",
+      "bytes": 648
+    },
+    {
+      "path": "datasets/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "datasets/caltech101.py",
+      "sha": "77f74f21a321d0bd88308850c71efe64d1ec30e0",
+      "mode": "100644",
+      "bytes": 2438
+    },
+    {
+      "path": "datasets/dtd.py",
+      "sha": "4005f1da15edca269d8f90ec02400d0bec99ad37",
+      "mode": "100644",
+      "bytes": 3939
+    },
+    {
+      "path": "datasets/eurosat.py",
+      "sha": "e4d27d3e37e0ecb80965d8f50636b29b537217b9",
+      "mode": "100644",
+      "bytes": 2973
+    },
+    {
+      "path": "datasets/fgvc_aircraft.py",
+      "sha": "d04182a3665e674f152d32bce1eca95ee471520b",
+      "mode": "100644",
+      "bytes": 2878
+    },
+    {
+      "path": "datasets/food101.py",
+      "sha": "01725ba9558e8f8bb926acd25a5b04d59800d9ca",
+      "mode": "100644",
+      "bytes": 2203
+    },
+    {
+      "path": "datasets/imagenet.py",
+      "sha": "4357105fd1498cd3624a69745f1f957c2657ae77",
+      "mode": "100644",
+      "bytes": 3723
+    },
+    {
+      "path": "datasets/imagenet_a.py",
+      "sha": "607985010cae47381a7f1c016647a594f2c68369",
+      "mode": "100644",
+      "bytes": 1439
+    },
+    {
+      "path": "datasets/imagenet_r.py",
+      "sha": "396902c67341993f9e488b045e728bd6b4057929",
+      "mode": "100644",
+      "bytes": 1435
+    },
+    {
+      "path": "datasets/imagenet_sketch.py",
+      "sha": "b0069eb05163a818a1a63ebe0045ebe4e480fa2a",
+      "mode": "100644",
+      "bytes": 1331
+    },
+    {
+      "path": "datasets/imagenetv2.py",
+      "sha": "69f9a8aee12d2b0a1b40d8b4759b53247449390d",
+      "mode": "100644",
+      "bytes": 1416
+    },
+    {
+      "path": "datasets/oxford_flowers.py",
+      "sha": "514dc3efb5b641fab2a3862ddebc627fc422c573",
+      "mode": "100644",
+      "bytes": 3763
+    },
+    {
+      "path": "datasets/oxford_pets.py",
+      "sha": "b66bce1f08a7a9db2b3dfb5ae618c8c31383c2b4",
+      "mode": "100644",
+      "bytes": 6703
+    },
+    {
+      "path": "datasets/stanford_cars.py",
+      "sha": "3bff66e4936b8ac4c02a67e845bdbcd01cc6d0ab",
+      "mode": "100644",
+      "bytes": 3322
+    },
+    {
+      "path": "datasets/sun397.py",
+      "sha": "b4507f5c593b1933e1d07382a21b98cc80418fb2",
+      "mode": "100644",
+      "bytes": 3401
+    },
+    {
+      "path": "datasets/ucf101.py",
+      "sha": "94439e40c966bcc10e2948e78fb6871e3dabcbe5",
+      "mode": "100644",
+      "bytes": 3549
+    },
+    {
+      "path": "docs/Co-CoOp.md",
+      "sha": "afa642d476b04df64e6fde3acc37614fbf7ef3e0",
+      "mode": "100644",
+      "bytes": 3544
+    },
+    {
+      "path": "docs/CoOp.md",
+      "sha": "c7a4e7b991f7375fdac1c4e6e666772449309558",
+      "mode": "100644",
+      "bytes": 5936
+    },
+    {
+      "path": "docs/DATASETS.md",
+      "sha": "d07c672cde24ddac201d7a15f9c80b4005b18e91",
+      "mode": "100644",
+      "bytes": 9498
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "sha": "e6192a723eb6a58a69275ef5a28d1a4740a751d8",
+      "mode": "100644",
+      "bytes": 1283
+    },
+    {
+      "path": "docs/RUN.md",
+      "sha": "79d7d299e7af09f8a84b468de3513ed8181a3fe3",
+      "mode": "100644",
+      "bytes": 8761
+    },
+    {
+      "path": "docs/main_figure.png",
+      "sha": "9e1c7a70e3bd9f7e7f0c2522f0ba47be10770ec7",
+      "mode": "100644",
+      "bytes": 368114
+    },
+    {
+      "path": "interpret_prompts/clip_words.csv",
+      "sha": "29009c3e00286a25f48b6db46344c2affb3bedc1",
+      "mode": "100644",
+      "bytes": 763671
+    },
+    {
+      "path": "interpret_prompts/interpret_prompt.py",
+      "sha": "9ba5dbd130c07d0fbae8c4fda5ffec390cb3b5e2",
+      "mode": "100644",
+      "bytes": 2600
+    },
+    {
+      "path": "lpclip/feat_extractor.py",
+      "sha": "440192a6291e2fa220cd7853a0f336fceac0b7db",
+      "mode": "100644",
+      "bytes": 6080
+    },
+    {
+      "path": "lpclip/feat_extractor.sh",
+      "sha": "c1b5a1bcf249f276bc815b177aef611769d772d3",
+      "mode": "100644",
+      "bytes": 566
+    },
+    {
+      "path": "lpclip/linear_probe.py",
+      "sha": "455453df94fa66c29ac59a204cdd95cb7ddf4c49",
+      "mode": "100644",
+      "bytes": 5870
+    },
+    {
+      "path": "lpclip/linear_probe.sh",
+      "sha": "2c654c3cd4a833de6b1a4940d4e6fbad97e2fcae",
+      "mode": "100644",
+      "bytes": 183
+    },
+    {
+      "path": "parse_test_res.py",
+      "sha": "92f4684de477b7505727d2858bd88b148119df61",
+      "mode": "100644",
+      "bytes": 4618
+    },
+    {
+      "path": "process.py",
+      "sha": "2faf91636c1e6dd6561bb51231c35d199c9aa5d2",
+      "mode": "100644",
+      "bytes": 2183
+    },
+    {
+      "path": "replace_path.py",
+      "sha": "c8796e0d2e91576b014b2e5e9714fe0ef1f4b4fc",
+      "mode": "100644",
+      "bytes": 925
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "6262826740c10ee2bf9c2db11e3f06a657e17d60",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "scripts/cocoop/base2new_test.sh",
+      "sha": "4e545ac9913e69e02136c893c592d933ab3c7b34",
+      "mode": "100644",
+      "bytes": 1318
+    },
+    {
+      "path": "scripts/cocoop/base2new_train.sh",
+      "sha": "eb37fdcf567650b59cca5fe3dfaeb73c53d313ec",
+      "mode": "100644",
+      "bytes": 990
+    },
+    {
+      "path": "scripts/cocoop/xd_test.sh",
+      "sha": "6ed4e24f98b56c838942228298b267616c28641c",
+      "mode": "100644",
+      "bytes": 717
+    },
+    {
+      "path": "scripts/cocoop/xd_train.sh",
+      "sha": "777cd72751efe0843599ac355d939dd24e4932ed",
+      "mode": "100644",
+      "bytes": 627
+    },
+    {
+      "path": "scripts/coop/eval.sh",
+      "sha": "d1ad12e914c48372766de5ac1ec6f50732d5dafe",
+      "mode": "100644",
+      "bytes": 750
+    },
+    {
+      "path": "scripts/coop/main.sh",
+      "sha": "ed088fdac6d2b0453e7d58ec611e20ea4433b516",
+      "mode": "100644",
+      "bytes": 984
+    },
+    {
+      "path": "scripts/generate_tokens_rank_dict.sh",
+      "sha": "a1afe6207d7f1594a1d1ba17edac10bd59a7073d",
+      "mode": "100644",
+      "bytes": 2128
+    },
+    {
+      "path": "scripts/independent-vlp/base2new_test_ivlp.sh",
+      "sha": "fd9bacfc35c49b95619ad28cb4a3e53e4ffa904e",
+      "mode": "100644",
+      "bytes": 1315
+    },
+    {
+      "path": "scripts/independent-vlp/base2new_train_ivlp.sh",
+      "sha": "a0fe3380c408c19058e570d1b98db5c411103b8b",
+      "mode": "100644",
+      "bytes": 988
+    },
+    {
+      "path": "scripts/independent-vlp/reproduce_ivlp.sh",
+      "sha": "4d9a193e4689a37338140a15f479c5e1c03d4b81",
+      "mode": "100644",
+      "bytes": 1472
+    },
+    {
+      "path": "scripts/independent-vlp/xd_test_ivlp.sh",
+      "sha": "d4bd0635cf14650ba386ff3305f8014cfeafc498",
+      "mode": "100644",
+      "bytes": 722
+    },
+    {
+      "path": "scripts/independent-vlp/xd_train_ivlp.sh",
+      "sha": "485c1f5fb2e19fdf481faf6e1895c5a04f082658",
+      "mode": "100644",
+      "bytes": 613
+    },
+    {
+      "path": "scripts/language-prompting/base2new_test_lp.sh",
+      "sha": "3f60ab6234d18c2a02c059bd234c5b4810bd9cf9",
+      "mode": "100644",
+      "bytes": 1327
+    },
+    {
+      "path": "scripts/language-prompting/base2new_train_lp.sh",
+      "sha": "38fc235b62250438e1e3136e8c183d4348080396",
+      "mode": "100644",
+      "bytes": 1000
+    },
+    {
+      "path": "scripts/language-prompting/reproduce_lp.sh",
+      "sha": "27ddb1ab154e326b725b62b109e021a322db07df",
+      "mode": "100644",
+      "bytes": 1484
+    },
+    {
+      "path": "scripts/language-prompting/xd_test_lp.sh",
+      "sha": "a02b2a9c51cf1ec50d0a2931f62042aae58b0096",
+      "mode": "100644",
+      "bytes": 734
+    },
+    {
+      "path": "scripts/language-prompting/xd_train_lp.sh",
+      "sha": "4bc6991dc39c944ca8ea8d8724232b615dabd214",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "scripts/maple/base2new_test_maple.sh",
+      "sha": "658e141d41245983357753a3b4da5b3a7fa6c989",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "scripts/maple/base2new_train_maple.sh",
+      "sha": "72528d97e24184d8b8dd78a6af415e32588c0b8b",
+      "mode": "100644",
+      "bytes": 968
+    },
+    {
+      "path": "scripts/maple/reproduce_maple.sh",
+      "sha": "3a173a47d3a779df0792e72b49b0ea955c4e156b",
+      "mode": "100644",
+      "bytes": 1473
+    },
+    {
+      "path": "scripts/maple/reproduce_maple_xd.sh",
+      "sha": "7f8548f78ec874e62dfa9d91fdcfc537c0fa67f6",
+      "mode": "100644",
+      "bytes": 879
+    },
+    {
+      "path": "scripts/maple/xd_test_maple.sh",
+      "sha": "11828ec035305048f48be061c34b42d5dd1c3ef1",
+      "mode": "100644",
+      "bytes": 736
+    },
+    {
+      "path": "scripts/maple/xd_train_maple.sh",
+      "sha": "2829c513f222665e09ae367c5e63cc4215df9633",
+      "mode": "100644",
+      "bytes": 627
+    },
+    {
+      "path": "scripts/vpt/base2new_test_vpt.sh",
+      "sha": "faa8dde656da6c469bbf3801b74dfb6870daf1d1",
+      "mode": "100644",
+      "bytes": 1290
+    },
+    {
+      "path": "scripts/vpt/base2new_train_vpt.sh",
+      "sha": "13d8d9de4ee195f24ae5f7d36f541219ceec4e51",
+      "mode": "100644",
+      "bytes": 963
+    },
+    {
+      "path": "scripts/vpt/reproduce_vpt.sh",
+      "sha": "979588233c32a6fb13ed9afd384eb5a327d96d51",
+      "mode": "100644",
+      "bytes": 1447
+    },
+    {
+      "path": "scripts/vpt/xd_test_vpt.sh",
+      "sha": "26435323b27edec38f70349d4d06212888db19df",
+      "mode": "100644",
+      "bytes": 697
+    },
+    {
+      "path": "scripts/vpt/xd_train_vpt.sh",
+      "sha": "9e40b06f3930d63a38b3db5e9579e76f6c6a30d9",
+      "mode": "100644",
+      "bytes": 588
+    },
+    {
+      "path": "scripts/zsclip/gpu0_INexp.sh",
+      "sha": "4386613f359e690606937b649d16c0378578bbec",
+      "mode": "100644",
+      "bytes": 1501
+    },
+    {
+      "path": "scripts/zsclip/zeroshot.sh",
+      "sha": "29e4ad2c49f433ed472d0f06696a25d50d011dd9",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "scripts/zsclip/zeroshot_eval.sh",
+      "sha": "f07ca55dd3d05024b68d0bf73268eede830990ea",
+      "mode": "100644",
+      "bytes": 947
+    },
+    {
+      "path": "scripts/zsclip/zeroshot_mask.sh",
+      "sha": "59ff614f472756f8cf65ae5323de6eda3fd6c356",
+      "mode": "100644",
+      "bytes": 1443
+    },
+    {
+      "path": "scripts/zsclip/zeroshot_prune.sh",
+      "sha": "a2701fabcba816c66557834ab134b35a0d9a2b63",
+      "mode": "100644",
+      "bytes": 2183
+    },
+    {
+      "path": "scripts/zsclip/zeroshot_rank.sh",
+      "sha": "82c84859806b611f54f631bea139ab49afa35fda",
+      "mode": "100644",
+      "bytes": 1516
+    },
+    {
+      "path": "scripts/zsclip/zeroshot_train.sh",
+      "sha": "8ee6cc5a224815869d6d25bf7721d54b8acf138d",
+      "mode": "100644",
+      "bytes": 1705
+    },
+    {
+      "path": "test/replace_str.py",
+      "sha": "8ed4742c74b712d1e5860aa8e694dffe8b0bc354",
+      "mode": "100644",
+      "bytes": 619
+    },
+    {
+      "path": "train.py",
+      "sha": "d753d02507196a432fadcdabcd859503e7e46c2d",
+      "mode": "100644",
+      "bytes": 10071
+    },
+    {
+      "path": "train_predictor.py",
+      "sha": "e2dad6f09c9c9f9c19392ab7cd14b5a6c40e6a41",
+      "mode": "100644",
+      "bytes": 20397
+    },
+    {
+      "path": "trainers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "trainers/cocoop.py",
+      "sha": "fa4b81d5b0e69c9df65dc74808099105fb7221d8",
+      "mode": "100644",
+      "bytes": 11615
+    },
+    {
+      "path": "trainers/coop.py",
+      "sha": "9ada6ecaa2fa9ae0e6bf74fe1dfb992291c50327",
+      "mode": "100644",
+      "bytes": 12128
+    },
+    {
+      "path": "trainers/imagenet_templates.py",
+      "sha": "560c5a508db67c483dcce1e5f955dcfae1918bec",
+      "mode": "100644",
+      "bytes": 2653
+    },
+    {
+      "path": "trainers/independentVL.py",
+      "sha": "7e51b04d700f1674d668ad42a032e0d325fdb18a",
+      "mode": "100644",
+      "bytes": 11478
+    },
+    {
+      "path": "trainers/maple.py",
+      "sha": "e2e217f36546d93fb0ef5d78f5784494903ba4b3",
+      "mode": "100644",
+      "bytes": 13227
+    },
+    {
+      "path": "trainers/vpt.py",
+      "sha": "4a4576927888e0f4cd71fe949970185ccb9c7c21",
+      "mode": "100644",
+      "bytes": 8596
+    },
+    {
+      "path": "trainers/zsclip.py",
+      "sha": "1ec9333f1b0d7767b865d315f65805e2e668f1c8",
+      "mode": "100644",
+      "bytes": 23424
+    },
+    {
+      "path": "viz_exmaple.py",
+      "sha": "accba386b11b97de5ceeb4fafccec68408330cd2",
+      "mode": "100644",
+      "bytes": 8521
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

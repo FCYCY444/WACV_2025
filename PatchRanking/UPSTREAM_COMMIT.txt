@@ -1,0 +1,6 @@
+Original source: https://github.com/CEWu/PatchRanking
+Resolved source: https://github.com/CEWu/PatchRanking
+Imported upstream SHA: 2094b17188c4643d5f9e05720d618179efb3cba6
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
