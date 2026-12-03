@@ -1,0 +1,252 @@
+{
+  "folder": "MLFD",
+  "repo": "AdrianIordache/MLFD",
+  "resolved_repo": "AdrianIordache/MLFD",
+  "status": "imported",
+  "upstream_commit": "4868c4da5f581cac3e01f0283a18fa1e28749d62",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "d48ff513db1bf1c659d137b02f9a01ae6aba67ec8e33dfc0e9465869716574f5",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 38,
+  "code_file_count": 31,
+  "source_bytes": 5009127,
+  "example_file": "common.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "f0960e6740d898fc3efc28ec5dc4f08371f162b5",
+      "mode": "100644",
+      "bytes": 290
+    },
+    {
+      "path": "LICENSE",
+      "sha": "cc31572d2d8f979b071ddb999ef3bd411d9f19d2",
+      "mode": "100644",
+      "bytes": 11349
+    },
+    {
+      "path": "README.md",
+      "sha": "785ccf2b395d6cd03e9cc1434cc0baab984ad295",
+      "mode": "100644",
+      "bytes": 2361
+    },
+    {
+      "path": "common.py",
+      "sha": "1e80480d7b00778e009973e679b2d2734d9c6a11",
+      "mode": "100644",
+      "bytes": 24088
+    },
+    {
+      "path": "config_file.py",
+      "sha": "5c324a99ce0a750d82046db61ea9c9285efe14c2",
+      "mode": "100644",
+      "bytes": 5486
+    },
+    {
+      "path": "dataset-cartography/README_stratified.md",
+      "sha": "1ef00073591d470dfe84243d6a61ce9114a98b46",
+      "mode": "100644",
+      "bytes": 3691
+    },
+    {
+      "path": "dataset-cartography/analyze_class_imbalance.py",
+      "sha": "56cacce74115fbb53e2c73bc1f2c21085f7cb571",
+      "mode": "100644",
+      "bytes": 8986
+    },
+    {
+      "path": "dataset-cartography/inspect_cartography_data.py",
+      "sha": "62deead3f799cac64b8356fb783d68d88102e8f5",
+      "mode": "100644",
+      "bytes": 2906
+    },
+    {
+      "path": "dataset-cartography/preprocess_dataset.py",
+      "sha": "eaa4e557203a29f9847d02b4cb387ecd56d1f9e5",
+      "mode": "100644",
+      "bytes": 8480
+    },
+    {
+      "path": "dataset-cartography/preprocess_dataset_old.py",
+      "sha": "49abe40eb2494ca6847bfa03a8529387e1ec8e58",
+      "mode": "100644",
+      "bytes": 8916
+    },
+    {
+      "path": "dataset-cartography/preprocess_dataset_stratified.py",
+      "sha": "2e628bd8480b12fa9788f922a437219da12f5993",
+      "mode": "100644",
+      "bytes": 16472
+    },
+    {
+      "path": "dataset-cartography/preprocess_dataset_stratified_v0.py",
+      "sha": "e39895be95b258ae66e5d6e2a1edac1ba72036ac",
+      "mode": "100644",
+      "bytes": 11956
+    },
+    {
+      "path": "dataset-cartography/run_tinyimagenet_visualization.sh",
+      "sha": "e8e8c59217f8af7db8eb00385467c145965ea603",
+      "mode": "100644",
+      "bytes": 1424
+    },
+    {
+      "path": "dataset-cartography/visualize_dataset.py",
+      "sha": "36ce27de9f190b98b3744864b28272356c1d35cb",
+      "mode": "100644",
+      "bytes": 5368
+    },
+    {
+      "path": "dataset-cartography/visualize_partitioned_datamap.py",
+      "sha": "9c7140209c3118b8f058d8c4d755e59cef400d6f",
+      "mode": "100644",
+      "bytes": 6911
+    },
+    {
+      "path": "dataset-cartography/visualize_tinyimagenet_datamap.py",
+      "sha": "5c1457144a5c1a702e3f4078ef5eb991aa36f1aa",
+      "mode": "100644",
+      "bytes": 9963
+    },
+    {
+      "path": "dataset.py",
+      "sha": "ae44a4bad37baefa8a63b508aade6d40f42944b8",
+      "mode": "100644",
+      "bytes": 20926
+    },
+    {
+      "path": "docs/imgs/incomplete.jpg",
+      "sha": "a2c6b42247cc769990ca27dde09fb5bdeb0082fd",
+      "mode": "100644",
+      "bytes": 32102
+    },
+    {
+      "path": "docs/imgs/pipeline.jpg",
+      "sha": "1e91661c20450597abd48e5f7e654ac56d7cb3ca",
+      "mode": "100644",
+      "bytes": 3251118
+    },
+    {
+      "path": "docs/pipeline.pdf",
+      "sha": "dab16d4e74225e88bf87b0995dc8b9bd06c44395",
+      "mode": "100644",
+      "bytes": 1333990
+    },
+    {
+      "path": "embeddings.py",
+      "sha": "c3d08acfa069f14ea4c1c383d80d26b466784163",
+      "mode": "100644",
+      "bytes": 19985
+    },
+    {
+      "path": "evaluate.py",
+      "sha": "6778085014e1e21ac9373d8580a1bc13e261c014",
+      "mode": "100644",
+      "bytes": 6511
+    },
+    {
+      "path": "labels.py",
+      "sha": "4d68b06b3ba9a91b6fff7f721d0c47beabaca873",
+      "mode": "100644",
+      "bytes": 46824
+    },
+    {
+      "path": "models.py",
+      "sha": "1e925fa9c4610d9eab2edba61fbd500dcafc9c2e",
+      "mode": "100644",
+      "bytes": 18746
+    },
+    {
+      "path": "norm_distillation.py",
+      "sha": "a47fa03fdb68c99277f70be27a1ca3349fbffb6d",
+      "mode": "100644",
+      "bytes": 8682
+    },
+    {
+      "path": "procedures.py",
+      "sha": "c9ece42bf5e108e6e0a0c9a94178729ae1f750de",
+      "mode": "100644",
+      "bytes": 29631
+    },
+    {
+      "path": "sketch-image-retrieval/contrastive.py",
+      "sha": "9904177ea594e7d5a0405d99d1331874207ee58a",
+      "mode": "100644",
+      "bytes": 6009
+    },
+    {
+      "path": "sketch-image-retrieval/evaluate.py",
+      "sha": "b4a8dfcd6dc88c0b248d207a295bb746864464d3",
+      "mode": "100644",
+      "bytes": 6251
+    },
+    {
+      "path": "sketch-image-retrieval/generate.py",
+      "sha": "a27b99f2fede9115a250d3d5dc8f3b01170f672b",
+      "mode": "100644",
+      "bytes": 5856
+    },
+    {
+      "path": "sketch-image-retrieval/preprocessing.py",
+      "sha": "40aca7139e47216522863235c1a0bfd4c11fd3a4",
+      "mode": "100644",
+      "bytes": 3905
+    },
+    {
+      "path": "sketch-image-retrieval/qualitative_analysis.py",
+      "sha": "78f7ebef6bc333301c7120c702c63d135464380c",
+      "mode": "100644",
+      "bytes": 22421
+    },
+    {
+      "path": "sketch-image-retrieval/qualitative_analysis_backup.py",
+      "sha": "f31d8a63a7ce920b425d787b0e13500d4208f228",
+      "mode": "100644",
+      "bytes": 25237
+    },
+    {
+      "path": "sketch-image-retrieval/qualitative_analysis_backup2.py",
+      "sha": "af1c2b78b4a74dc572b95257ecd7c881d2022391",
+      "mode": "100644",
+      "bytes": 24127
+    },
+    {
+      "path": "teacher_free_distillation.py",
+      "sha": "ab6fb6e70e4d37ea88cef1e95661d4876b3f042e",
+      "mode": "100644",
+      "bytes": 6922
+    },
+    {
+      "path": "train_baseline.py",
+      "sha": "13ede8dad87d12ccfb02a28f3aa86133bb36da7e",
+      "mode": "100644",
+      "bytes": 1589
+    },
+    {
+      "path": "train_distillation.py",
+      "sha": "7251e0ab678eadef5dabdd5a620374c513dfa115",
+      "mode": "100644",
+      "bytes": 4721
+    },
+    {
+      "path": "train_experts.py",
+      "sha": "13f30234cebe77ebc23cb141213c4bde144d3ba6",
+      "mode": "100644",
+      "bytes": 2136
+    },
+    {
+      "path": "train_teacher.py",
+      "sha": "c95e8702ffac3f2af385300a662109f2b1726a0c",
+      "mode": "100644",
+      "bytes": 2791
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

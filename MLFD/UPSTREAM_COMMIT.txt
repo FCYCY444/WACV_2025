@@ -1,0 +1,6 @@
+Original source: https://github.com/AdrianIordache/MLFD
+Resolved source: https://github.com/AdrianIordache/MLFD
+Imported upstream SHA: 4868c4da5f581cac3e01f0283a18fa1e28749d62
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
