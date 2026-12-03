@@ -1,0 +1,6 @@
+Original source: https://github.com/imedslab/SAUNA
+Resolved source: https://github.com/imedslab/SAUNA
+Imported upstream SHA: 740d7381ebfa29749511f88cefe86bae868fa8d0
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

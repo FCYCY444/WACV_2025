@@ -1,0 +1,588 @@
+{
+  "folder": "SAUNA",
+  "repo": "imedslab/SAUNA",
+  "resolved_repo": "imedslab/SAUNA",
+  "status": "imported",
+  "upstream_commit": "740d7381ebfa29749511f88cefe86bae868fa8d0",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "016f10d4fe7a7aa2ba71c4c414ea37fd184fa2b3919d78d16c9b37d1e6473bcc",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 94,
+  "code_file_count": 83,
+  "source_bytes": 852744,
+  "example_file": "setup.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "df01d43207c102e3c496f11e61479155517691cd",
+      "mode": "100644",
+      "bytes": 3170
+    },
+    {
+      "path": "Dockerfile",
+      "sha": "28cebdb0de41d8c6f92f7e365bdbbc494650e686",
+      "mode": "100644",
+      "bytes": 1743
+    },
+    {
+      "path": "LICENSE",
+      "sha": "ab4ac6fe89624502042707d4848a4c3a84bd6912",
+      "mode": "100644",
+      "bytes": 1099
+    },
+    {
+      "path": "README.md",
+      "sha": "5b719e471501336f73678ff0def0513669684feb",
+      "mode": "100644",
+      "bytes": 1531
+    },
+    {
+      "path": "env.yaml",
+      "sha": "cdc9f2506aadb73d1cb8e72c8a74719113976659",
+      "mode": "100644",
+      "bytes": 2438
+    },
+    {
+      "path": "imgs/SAUNA_transform.png",
+      "sha": "2ddb92ff76ff19a7cc370980dc436b7d66ebe99e",
+      "mode": "100644",
+      "bytes": 334143
+    },
+    {
+      "path": "mlpipeline/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/data/5fold_splitter.py",
+      "sha": "c0b29a9f942eed9dcdf1294b7359b448c97b60ec",
+      "mode": "100644",
+      "bytes": 2711
+    },
+    {
+      "path": "mlpipeline/data/__init__.py",
+      "sha": "8d7a75963d622d763234352918b421cc4d556ecb",
+      "mode": "100644",
+      "bytes": 36
+    },
+    {
+      "path": "mlpipeline/data/_oai_most.py",
+      "sha": "ddeefdf563ce109a804d81838286e73b5216de66",
+      "mode": "100644",
+      "bytes": 29409
+    },
+    {
+      "path": "mlpipeline/data/augs.py",
+      "sha": "637efa058f4dc3b981f32cecdebd7ac65d71f619",
+      "mode": "100644",
+      "bytes": 25513
+    },
+    {
+      "path": "mlpipeline/data/data_provider.py",
+      "sha": "3e8800e56fc52358a5495ff16654a38ddf01d5f6",
+      "mode": "100644",
+      "bytes": 7794
+    },
+    {
+      "path": "mlpipeline/data/dataset.py",
+      "sha": "ababe22db9d70cd6e3a83c0848e2bfe4957ba457",
+      "mode": "100644",
+      "bytes": 20469
+    },
+    {
+      "path": "mlpipeline/losses/__init__.py",
+      "sha": "50753c1dbce9864ab14d49fd1d60602bdcd82655",
+      "mode": "100644",
+      "bytes": 64
+    },
+    {
+      "path": "mlpipeline/losses/boundary_loss.py",
+      "sha": "3cd034f3e67305c0f8168aad5b83c9b3e79edd61",
+      "mode": "100644",
+      "bytes": 3794
+    },
+    {
+      "path": "mlpipeline/losses/seman_segmentation_losses.py",
+      "sha": "3ec3ff15fc55fd07d773d43615dbdf303d7cbdd2",
+      "mode": "100644",
+      "bytes": 11951
+    },
+    {
+      "path": "mlpipeline/metrics/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/metrics/metric_collectors.py",
+      "sha": "ff46393c3c4c1a480da5725fae07e2cbe1aea5ab",
+      "mode": "100644",
+      "bytes": 12418
+    },
+    {
+      "path": "mlpipeline/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/_resnet_tiny.py",
+      "sha": "4e36de750d24bde4e0e7eede01224b95fc3eeaf8",
+      "mode": "100644",
+      "bytes": 5102
+    },
+    {
+      "path": "mlpipeline/models/acc_unet.py",
+      "sha": "c714ba0e291a006113bc775975d22aed87104912",
+      "mode": "100644",
+      "bytes": 22244
+    },
+    {
+      "path": "mlpipeline/models/segmentation/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/cenet/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/cenet/backbones/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/cenet/backbones/resnet/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/cenet/backbones/resnet/basic_module.py",
+      "sha": "f69d1c415bbe221de7bb45ec5731381d68c1a59c",
+      "mode": "100644",
+      "bytes": 2530
+    },
+    {
+      "path": "mlpipeline/models/segmentation/cenet/backbones/resnet/build_resnet.py",
+      "sha": "ac42909a86e62d5f546922b5182ff65fd29b0a47",
+      "mode": "100644",
+      "bytes": 4053
+    },
+    {
+      "path": "mlpipeline/models/segmentation/cenet/backbones/resnet/resnet_factory.py",
+      "sha": "79e8cf4c94af8ec7c3f103b904d47cb1c9dfce99",
+      "mode": "100644",
+      "bytes": 902
+    },
+    {
+      "path": "mlpipeline/models/segmentation/cenet/cenet.py",
+      "sha": "22d50560fd52512bbbb2e96f95e29a06c9b9e302",
+      "mode": "100644",
+      "bytes": 17155
+    },
+    {
+      "path": "mlpipeline/models/segmentation/cga_net.py",
+      "sha": "69a6a6ee524fd16117513fc1cc7b211863afa71a",
+      "mode": "100644",
+      "bytes": 19380
+    },
+    {
+      "path": "mlpipeline/models/segmentation/ctf_net.py",
+      "sha": "d66de092c92be160326667e1e1143bb5517809e6",
+      "mode": "100644",
+      "bytes": 8227
+    },
+    {
+      "path": "mlpipeline/models/segmentation/danet/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/danet/backbone.py",
+      "sha": "84d32d9cebadf7abea49ccfc35ac9df64701e99a",
+      "mode": "100644",
+      "bytes": 10141
+    },
+    {
+      "path": "mlpipeline/models/segmentation/danet/danet.py",
+      "sha": "ed34df5dc804e8fd8c16d0d4ec8ebd682fee5550",
+      "mode": "100644",
+      "bytes": 5037
+    },
+    {
+      "path": "mlpipeline/models/segmentation/danet/vit.py",
+      "sha": "6df1acc867160f080703edb0312d83a684772024",
+      "mode": "100644",
+      "bytes": 5815
+    },
+    {
+      "path": "mlpipeline/models/segmentation/dunet/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/dunet/deform_conv_v2.py",
+      "sha": "e86d2f4f79994f0cc5e65d694322341d133deb38",
+      "mode": "100644",
+      "bytes": 5689
+    },
+    {
+      "path": "mlpipeline/models/segmentation/dunet/deform_part.py",
+      "sha": "3e93df2b58c5ef5eeed73c6210d40dbf7b5304ca",
+      "mode": "100644",
+      "bytes": 2795
+    },
+    {
+      "path": "mlpipeline/models/segmentation/dunet/deform_unet.py",
+      "sha": "84c151a6fb907efc865edfc007b200176fe77ebe",
+      "mode": "100644",
+      "bytes": 2243
+    },
+    {
+      "path": "mlpipeline/models/segmentation/dunet/unet_parts.py",
+      "sha": "48b291c778b667598f430730621970e437d3ec3d",
+      "mode": "100644",
+      "bytes": 2320
+    },
+    {
+      "path": "mlpipeline/models/segmentation/fr_unet.py",
+      "sha": "e5477fee910fb06899467a74d96047d5d7477247",
+      "mode": "100644",
+      "bytes": 8392
+    },
+    {
+      "path": "mlpipeline/models/segmentation/iternet.py",
+      "sha": "251bad77387026ee6c691039efbc45e50669a743",
+      "mode": "100644",
+      "bytes": 6457
+    },
+    {
+      "path": "mlpipeline/models/segmentation/magfnet/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/magfnet/base.py",
+      "sha": "25809d993ccc8c6ab727de88633b442d62f18a20",
+      "mode": "100644",
+      "bytes": 2382
+    },
+    {
+      "path": "mlpipeline/models/segmentation/magfnet/encoder_decoder.py",
+      "sha": "39c4fae85a19aea6a41e3651d734f907a04af514",
+      "mode": "100644",
+      "bytes": 4525
+    },
+    {
+      "path": "mlpipeline/models/segmentation/magfnet/magfnet.py",
+      "sha": "986cb0d82f3233969a098e42744e6538efef7f7f",
+      "mode": "100644",
+      "bytes": 4988
+    },
+    {
+      "path": "mlpipeline/models/segmentation/r2unet.py",
+      "sha": "6709ff8aa37d3fa6e896e3703ecf79667a90694d",
+      "mode": "100644",
+      "bytes": 4242
+    },
+    {
+      "path": "mlpipeline/models/segmentation/sa_unet/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/sa_unet/attention.py",
+      "sha": "ac026da4dc19c9f42cda977c1b04147cce68cb42",
+      "mode": "100644",
+      "bytes": 812
+    },
+    {
+      "path": "mlpipeline/models/segmentation/sa_unet/dropblock.py",
+      "sha": "ac4d08c73b7e8e094515256194a723e193d187d2",
+      "mode": "100644",
+      "bytes": 2918
+    },
+    {
+      "path": "mlpipeline/models/segmentation/sa_unet/sa_unet.py",
+      "sha": "2db2d2915997a6398a5108ac9e36c2df0eecaf64",
+      "mode": "100644",
+      "bytes": 4588
+    },
+    {
+      "path": "mlpipeline/models/segmentation/scsnet/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/scsnet/layers.py",
+      "sha": "5118e7e7ec69e56038b535e23ba7b1907993d447",
+      "mode": "100644",
+      "bytes": 6126
+    },
+    {
+      "path": "mlpipeline/models/segmentation/scsnet/scsnet.py",
+      "sha": "6ae545a2012f14f8ff5eebdbc3e88613b2206ad2",
+      "mode": "100644",
+      "bytes": 7751
+    },
+    {
+      "path": "mlpipeline/models/segmentation/sgat/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/sgat/res_modules.py",
+      "sha": "23f5053f37891cc148d7d6249da60be271aee5c6",
+      "mode": "100644",
+      "bytes": 7676
+    },
+    {
+      "path": "mlpipeline/models/segmentation/sgat/sgat.py",
+      "sha": "bcec163f817d482b347b0b0577374c711296175a",
+      "mode": "100644",
+      "bytes": 3883
+    },
+    {
+      "path": "mlpipeline/models/segmentation/sgat/vit.py",
+      "sha": "32d89640ee694ce248ca4a56493226b1deed4def",
+      "mode": "100644",
+      "bytes": 6886
+    },
+    {
+      "path": "mlpipeline/models/segmentation/skelcon/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/skelcon/model_basic.py",
+      "sha": "5642752238573aedb4e5447b265c236f619ea7a4",
+      "mode": "100644",
+      "bytes": 3998
+    },
+    {
+      "path": "mlpipeline/models/segmentation/skelcon/model_siam.py",
+      "sha": "1964f479b27740f050f49c105ce261aae5af7d36",
+      "mode": "100644",
+      "bytes": 7730
+    },
+    {
+      "path": "mlpipeline/models/segmentation/skelcon/model_unet.py",
+      "sha": "b237b8e7596189d16007fce35bb4ed2112d32d6d",
+      "mode": "100644",
+      "bytes": 4241
+    },
+    {
+      "path": "mlpipeline/models/segmentation/skelcon/sampler.py",
+      "sha": "5ee7407e13bbe52dedb0674fff66d078abb8de4a",
+      "mode": "100644",
+      "bytes": 4756
+    },
+    {
+      "path": "mlpipeline/models/segmentation/swin_unet/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/models/segmentation/swin_unet/config.py",
+      "sha": "685ab0b81fdee950d76ca86ea9f2a9b2f000e732",
+      "mode": "100644",
+      "bytes": 7386
+    },
+    {
+      "path": "mlpipeline/models/segmentation/swin_unet/swin_transformer_unet_skip_expand_decoder_sys.py",
+      "sha": "513decf75a8f486f81c528690e025965ed5e5bc4",
+      "mode": "100644",
+      "bytes": 32611
+    },
+    {
+      "path": "mlpipeline/models/segmentation/swin_unet/vision_transformer.py",
+      "sha": "26d71a7fda1982a67cf9d81eb737b90fca130c4f",
+      "mode": "100644",
+      "bytes": 4683
+    },
+    {
+      "path": "mlpipeline/models/segmentation/utils.py",
+      "sha": "e498bf8d783810c2fcbdfd85704172f4343fd03d",
+      "mode": "100644",
+      "bytes": 234
+    },
+    {
+      "path": "mlpipeline/models/semantic_segmentation.py",
+      "sha": "1707868576f391106bb9dfc1c181569857637e8e",
+      "mode": "100644",
+      "bytes": 10075
+    },
+    {
+      "path": "mlpipeline/models/vit.py",
+      "sha": "c5f1d261508e8fa52662faa564e587b3f9c6b051",
+      "mode": "100644",
+      "bytes": 7019
+    },
+    {
+      "path": "mlpipeline/samplers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/samplers/inferer.py",
+      "sha": "bcd6ff80251d3b7a20bc28e11040de8cf6a78b46",
+      "mode": "100644",
+      "bytes": 14475
+    },
+    {
+      "path": "mlpipeline/samplers/m_per_class_sampler.py",
+      "sha": "3ca8fdbafc5c5b0a49f5b978500dd608e20bb443",
+      "mode": "100644",
+      "bytes": 3810
+    },
+    {
+      "path": "mlpipeline/samplers/utils.py",
+      "sha": "07422b43154a03e6b69667c6d80a62340823f12e",
+      "mode": "100644",
+      "bytes": 16048
+    },
+    {
+      "path": "mlpipeline/train/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/train/checkpointer.py",
+      "sha": "69c2e9a859fdf42fdf9b80bea62f33a41f6ac481",
+      "mode": "100644",
+      "bytes": 2020
+    },
+    {
+      "path": "mlpipeline/train/evaluate.py",
+      "sha": "049874648ecac9fc119454aadb6b7cb9aa31f5cd",
+      "mode": "100644",
+      "bytes": 9455
+    },
+    {
+      "path": "mlpipeline/train/pipeline.py",
+      "sha": "5b39713b17461b7437c0ec6c21c3416fa657915c",
+      "mode": "100644",
+      "bytes": 16940
+    },
+    {
+      "path": "mlpipeline/train/run.py",
+      "sha": "3b5a19f7b89b3999e563b953bcbb90867d681ca2",
+      "mode": "100644",
+      "bytes": 2631
+    },
+    {
+      "path": "mlpipeline/train/scheduler.py",
+      "sha": "042dcc3ef5f86afb72f26e159a40ac14dcbdd8e7",
+      "mode": "100644",
+      "bytes": 1985
+    },
+    {
+      "path": "mlpipeline/train/semantic_segmentation.py",
+      "sha": "3e5e4b398c3f9efafb3e3b4c22c041d8a4406f8d",
+      "mode": "100644",
+      "bytes": 14951
+    },
+    {
+      "path": "mlpipeline/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mlpipeline/utils/common.py",
+      "sha": "e0b66dc579c9a8d7c789cc8f94c22710d39af927",
+      "mode": "100644",
+      "bytes": 7385
+    },
+    {
+      "path": "mlpipeline/utils/eval.py",
+      "sha": "e606b48ecadcad21330070fa6ca9a78e5a035ee0",
+      "mode": "100644",
+      "bytes": 611
+    },
+    {
+      "path": "mlpipeline/utils/generate_fives_dataframe.py",
+      "sha": "d3b06a8c0fe256949090b257d0822d2b5de3ef40",
+      "mode": "100644",
+      "bytes": 1619
+    },
+    {
+      "path": "mlpipeline/utils/generate_mixed_retinal_datasets.py",
+      "sha": "69a208a64aeaef68dbe6ba374e8c7b60cfd5997f",
+      "mode": "100644",
+      "bytes": 5954
+    },
+    {
+      "path": "mlpipeline/utils/generate_uncertainty_masks.py",
+      "sha": "27e0da5080fd6495b604fec1ab20a9dd130fc2f8",
+      "mode": "100644",
+      "bytes": 11194
+    },
+    {
+      "path": "mlpipeline/utils/split_fives.py",
+      "sha": "944821215c6451c5ffb82580039e4958c43e8e46",
+      "mode": "100644",
+      "bytes": 2226
+    },
+    {
+      "path": "setup.py",
+      "sha": "9bf50a0f8182129219ea94431dd7b8593f44ab46",
+      "mode": "100644",
+      "bytes": 238
+    },
+    {
+      "path": "workdir/config/config.yaml",
+      "sha": "2b8475f97782d74f8453b641e83a42a9a70c42c7",
+      "mode": "100644",
+      "bytes": 2114
+    },
+    {
+      "path": "workdir/config/experiment/fives_patch_sem_seg.yaml",
+      "sha": "d16d7a527d7dcf86187c632bb0ecaa52c4ff8507",
+      "mode": "100644",
+      "bytes": 4802
+    },
+    {
+      "path": "workdir/config/experiment/fives_uncertainty_sem_seg.yaml",
+      "sha": "f6a27f0765ebc0a62c3857be9c60cfe414ef3496",
+      "mode": "100644",
+      "bytes": 3505
+    },
+    {
+      "path": "workdir/config/experiment/fives_whole_sem_seg.yaml",
+      "sha": "f3641c24f310bfed44a77c2165fa8b425107d15b",
+      "mode": "100644",
+      "bytes": 3608
+    },
+    {
+      "path": "workdir/config/test_dataset.yaml",
+      "sha": "3b016b76ac912e7c7ba00b0b52f3a1e85efafe73",
+      "mode": "100644",
+      "bytes": 898
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
