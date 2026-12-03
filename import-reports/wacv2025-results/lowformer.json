@@ -1,0 +1,642 @@
+{
+  "folder": "lowformer",
+  "repo": "altair199797/lowformer",
+  "resolved_repo": "altair199797/lowformer",
+  "status": "imported",
+  "upstream_commit": "661dd347af51daf1dccbf18e0d48778de59e04af",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "5aa2d02ce9b5d092fd1630691417651e139786dceb7cee4f5648b3919560a24f",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 103,
+  "code_file_count": 69,
+  "source_bytes": 955183,
+  "example_file": "eval_cls_model.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "b613e6e7b70a119607172855abc550f9988f0a72",
+      "mode": "100644",
+      "bytes": 280
+    },
+    {
+      "path": "Beyond_MACs_journal_extension.md",
+      "sha": "e1a8bef9ebcf847787a46db447e276395e0cc5ad",
+      "mode": "100644",
+      "bytes": 5640
+    },
+    {
+      "path": "LICENSE",
+      "sha": "2221d6c90a5dc7bd17c74e45b6d818b7e6b8e1c4",
+      "mode": "100644",
+      "bytes": 11350
+    },
+    {
+      "path": "README.md",
+      "sha": "44973e86cfff504f1cf57fc7ff39de478c687831",
+      "mode": "100644",
+      "bytes": 14768
+    },
+    {
+      "path": "assets_images/architecture.png",
+      "sha": "aec22863975cae0d47165905d1e0ba6e81de8bc9",
+      "mode": "100644",
+      "bytes": 57755
+    },
+    {
+      "path": "assets_images/introfigure.png",
+      "sha": "f27b2dc6313570bcffebea115f2419d857c0ebe9",
+      "mode": "100644",
+      "bytes": 100780
+    },
+    {
+      "path": "assets_images/resscalinglat.png",
+      "sha": "5bc5b76398b6eb69b5cfd38a8ceee15adea29f54",
+      "mode": "100644",
+      "bytes": 84900
+    },
+    {
+      "path": "configs/cls/imagenet/E1.yaml",
+      "sha": "7f291928baaf054adfd3d9ddc2717caad1ba3b51",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "configs/cls/imagenet/E2.yaml",
+      "sha": "8219647f4987ae7c82bab127257aeb1f3c8a2c01",
+      "mode": "100644",
+      "bytes": 633
+    },
+    {
+      "path": "configs/cls/imagenet/E3.yaml",
+      "sha": "74425a15a4d2ebce5d5982a36199789d4afbe87d",
+      "mode": "100644",
+      "bytes": 616
+    },
+    {
+      "path": "configs/cls/imagenet/b0.yaml",
+      "sha": "798adabfb55eb19f3c0affea84013cc12b823246",
+      "mode": "100644",
+      "bytes": 450
+    },
+    {
+      "path": "configs/cls/imagenet/b1.yaml",
+      "sha": "1a28168feabf1fc3a6e45847f36d2be11cc8ddf6",
+      "mode": "100644",
+      "bytes": 395
+    },
+    {
+      "path": "configs/cls/imagenet/b15.yaml",
+      "sha": "0172d8fc46348bda57fe42dcd73fb3f292d68b91",
+      "mode": "100644",
+      "bytes": 690
+    },
+    {
+      "path": "configs/cls/imagenet/b1_ablation.yaml",
+      "sha": "ae5daf84bc21a56aa3955054e9eb7afa247db7b3",
+      "mode": "100644",
+      "bytes": 418
+    },
+    {
+      "path": "configs/cls/imagenet/b1_ablation2.yaml",
+      "sha": "185ee4a6f38f32767c61b2ca6daf88258583acad",
+      "mode": "100644",
+      "bytes": 464
+    },
+    {
+      "path": "configs/cls/imagenet/b1_ablation3.yaml",
+      "sha": "8319eefb33c54ab44e96bf6add46802db4ff2e81",
+      "mode": "100644",
+      "bytes": 467
+    },
+    {
+      "path": "configs/cls/imagenet/b1_ablation4.yaml",
+      "sha": "12cd3f2414090508a95dd3c11277187a2416a68f",
+      "mode": "100644",
+      "bytes": 477
+    },
+    {
+      "path": "configs/cls/imagenet/b2.yaml",
+      "sha": "7ad05e8692ef0272954a22204360f9a26261ea7e",
+      "mode": "100644",
+      "bytes": 868
+    },
+    {
+      "path": "configs/cls/imagenet/b3.yaml",
+      "sha": "48c90374fe1736ffae78e66b34d548d9b888eeb6",
+      "mode": "100644",
+      "bytes": 723
+    },
+    {
+      "path": "configs/cls/imagenet/default.yaml",
+      "sha": "eac84f1223f2b1fcf0e0bdd6c2885ad06fed162c",
+      "mode": "100644",
+      "bytes": 1047
+    },
+    {
+      "path": "eval_cls_model.py",
+      "sha": "afe59976d33632dc7976f16f960c2a5dcc0ed9ad",
+      "mode": "100644",
+      "bytes": 36835
+    },
+    {
+      "path": "fast_eval.py",
+      "sha": "18bc50b23bd4bad3b3b544825db759eef339e0de",
+      "mode": "100644",
+      "bytes": 3801
+    },
+    {
+      "path": "featured_models.txt",
+      "sha": "16a181f23442c3075d3d03fd2d54ba05543a4726",
+      "mode": "100644",
+      "bytes": 193
+    },
+    {
+      "path": "lowformer/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "lowformer/apps/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "lowformer/apps/data_provider/__init__.py",
+      "sha": "47dde9b3bb08d8bc29f75883b452d03f105c7e35",
+      "mode": "100644",
+      "bytes": 282
+    },
+    {
+      "path": "lowformer/apps/data_provider/augment/__init__.py",
+      "sha": "16c72d63c62c095339afbc716cd5bf408d67001a",
+      "mode": "100644",
+      "bytes": 251
+    },
+    {
+      "path": "lowformer/apps/data_provider/augment/bbox.py",
+      "sha": "dfa2efc695c44ef563fcde3df9c8bc4ad6195dab",
+      "mode": "100644",
+      "bytes": 797
+    },
+    {
+      "path": "lowformer/apps/data_provider/augment/color_aug.py",
+      "sha": "813ec1da8d0f5e90da3774069dbcc99ed19cdf58",
+      "mode": "100644",
+      "bytes": 2556
+    },
+    {
+      "path": "lowformer/apps/data_provider/base.py",
+      "sha": "6ed05de2f92ad76014ab05ae76db13c9ac23f29a",
+      "mode": "100644",
+      "bytes": 7786
+    },
+    {
+      "path": "lowformer/apps/data_provider/random_resolution/__init__.py",
+      "sha": "c51894fabf53857c493fb9a933bd28b69ac4a62b",
+      "mode": "100644",
+      "bytes": 273
+    },
+    {
+      "path": "lowformer/apps/data_provider/random_resolution/_data_loader.py",
+      "sha": "cb4370c5aeb8a76ba6e2435659bcf1c7abbba130",
+      "mode": "100644",
+      "bytes": 75260
+    },
+    {
+      "path": "lowformer/apps/data_provider/random_resolution/_data_worker.py",
+      "sha": "4d2a096399ba005ce6451e2ff706c557c4b13502",
+      "mode": "100644",
+      "bytes": 13589
+    },
+    {
+      "path": "lowformer/apps/data_provider/random_resolution/controller.py",
+      "sha": "ee020a6e18a93543580ac9719f463ca52f367c90",
+      "mode": "100644",
+      "bytes": 2981
+    },
+    {
+      "path": "lowformer/apps/setup.py",
+      "sha": "df29adec1adb6dbe262b30b0b190a444e6d31a93",
+      "mode": "100644",
+      "bytes": 4678
+    },
+    {
+      "path": "lowformer/apps/trainer/__init__.py",
+      "sha": "8214f09f32c05ebc1fca00eab3872d77d4741298",
+      "mode": "100644",
+      "bytes": 252
+    },
+    {
+      "path": "lowformer/apps/trainer/base.py",
+      "sha": "47c3b194c49d0d077bbc5221e2e3431528cd61c0",
+      "mode": "100644",
+      "bytes": 12058
+    },
+    {
+      "path": "lowformer/apps/trainer/run_config.py",
+      "sha": "52289a015ca7bfb5243793f7a6e34f0657526851",
+      "mode": "100644",
+      "bytes": 4253
+    },
+    {
+      "path": "lowformer/apps/utils/__init__.py",
+      "sha": "5b1baa9cfbf2677c0b15c9f0be39d66fb244435c",
+      "mode": "100644",
+      "bytes": 366
+    },
+    {
+      "path": "lowformer/apps/utils/dist.py",
+      "sha": "afababf446f9723ae13b8977fb0418050758ddeb",
+      "mode": "100644",
+      "bytes": 1919
+    },
+    {
+      "path": "lowformer/apps/utils/ema.py",
+      "sha": "e1259aceeceb1602d49d177fe600386d909b43fb",
+      "mode": "100644",
+      "bytes": 1528
+    },
+    {
+      "path": "lowformer/apps/utils/export.py",
+      "sha": "5303a51975bff6c9a560e3f1f61f1cb0ed15c2a3",
+      "mode": "100644",
+      "bytes": 1396
+    },
+    {
+      "path": "lowformer/apps/utils/init.py",
+      "sha": "4d7fa713e857978e4cafcbfb13520cd0d830fa01",
+      "mode": "100644",
+      "bytes": 2636
+    },
+    {
+      "path": "lowformer/apps/utils/lr.py",
+      "sha": "358c00087bd9f42009cd2dd2c5faeaf2076fea86",
+      "mode": "100644",
+      "bytes": 1618
+    },
+    {
+      "path": "lowformer/apps/utils/metric.py",
+      "sha": "6568f51f77937e8f85c823a905b11e70c5fe6e0c",
+      "mode": "100644",
+      "bytes": 1201
+    },
+    {
+      "path": "lowformer/apps/utils/misc.py",
+      "sha": "be668823ced6f947f9c61a31e3afdec78708be4e",
+      "mode": "100644",
+      "bytes": 3336
+    },
+    {
+      "path": "lowformer/apps/utils/opt.py",
+      "sha": "7670275ab1e521e3ca4b9016d862cc8fdf16dea2",
+      "mode": "100644",
+      "bytes": 1148
+    },
+    {
+      "path": "lowformer/cls_model_zoo.py",
+      "sha": "ee1e59d7ea4ebf3ea5b788d288352675e8e777a9",
+      "mode": "100644",
+      "bytes": 1795
+    },
+    {
+      "path": "lowformer/clscore/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "lowformer/clscore/data_provider/__init__.py",
+      "sha": "4e67a61d5a0186f911597934da199760060493b8",
+      "mode": "100644",
+      "bytes": 230
+    },
+    {
+      "path": "lowformer/clscore/data_provider/imagenet.py",
+      "sha": "56b9fa56eb40d3e47088b8057958d8fa750b0aba",
+      "mode": "100644",
+      "bytes": 5313
+    },
+    {
+      "path": "lowformer/clscore/trainer/__init__.py",
+      "sha": "ff5fd45325c0096052cc32631b07dec44f0a4e5a",
+      "mode": "100644",
+      "bytes": 263
+    },
+    {
+      "path": "lowformer/clscore/trainer/cls_run_config.py",
+      "sha": "7bbdbab45730a8966b7a18bfde4bbfe8e45b7f02",
+      "mode": "100644",
+      "bytes": 537
+    },
+    {
+      "path": "lowformer/clscore/trainer/cls_trainer.py",
+      "sha": "e61b61d00b066be6ab04ece9e708204227a24ac3",
+      "mode": "100644",
+      "bytes": 11707
+    },
+    {
+      "path": "lowformer/clscore/trainer/utils/__init__.py",
+      "sha": "0733d0daa7850ec2880cc744ff17e86c74afdde5",
+      "mode": "100644",
+      "bytes": 277
+    },
+    {
+      "path": "lowformer/clscore/trainer/utils/label_smooth.py",
+      "sha": "a25ae179ee8fa79fc3949a52e37d91ea25cbd282",
+      "mode": "100644",
+      "bytes": 689
+    },
+    {
+      "path": "lowformer/clscore/trainer/utils/metric.py",
+      "sha": "4cdb871180840f488ffc702ba0a9d4b4fc1e09c1",
+      "mode": "100644",
+      "bytes": 761
+    },
+    {
+      "path": "lowformer/clscore/trainer/utils/mixup.py",
+      "sha": "5ccf64bfe0c6b5f4f0a7de41e17716d3b928650c",
+      "mode": "100644",
+      "bytes": 1902
+    },
+    {
+      "path": "lowformer/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "lowformer/models/lowformer/__init__.py",
+      "sha": "303ef1358884c5651a228000b34c9c2ed4ea4458",
+      "mode": "100644",
+      "bytes": 249
+    },
+    {
+      "path": "lowformer/models/lowformer/backbone.py",
+      "sha": "26008d6af8d714aaff435fea06b87a51dddd42e3",
+      "mode": "100644",
+      "bytes": 21235
+    },
+    {
+      "path": "lowformer/models/lowformer/cls.py",
+      "sha": "5690a8461ed425836fbd3346a2191630660ee8d4",
+      "mode": "100644",
+      "bytes": 7017
+    },
+    {
+      "path": "lowformer/models/nn/__init__.py",
+      "sha": "bc9596ece9f0566e22a9aa404e64a2f5be1d27c3",
+      "mode": "100644",
+      "bytes": 284
+    },
+    {
+      "path": "lowformer/models/nn/act.py",
+      "sha": "563d928ee85956f65cc41e48a54f57a6db4b07dd",
+      "mode": "100644",
+      "bytes": 826
+    },
+    {
+      "path": "lowformer/models/nn/drop.py",
+      "sha": "f78f3967d1c67baf1e521cb1f9f4de5fd1563f0d",
+      "mode": "100644",
+      "bytes": 2925
+    },
+    {
+      "path": "lowformer/models/nn/norm.py",
+      "sha": "6598bec170775b163554057e1562d4e54886fd88",
+      "mode": "100644",
+      "bytes": 5100
+    },
+    {
+      "path": "lowformer/models/nn/ops.py",
+      "sha": "75ffb2fc15ec0b50e3436456fbf9fe688d352d03",
+      "mode": "100644",
+      "bytes": 27498
+    },
+    {
+      "path": "lowformer/models/utils/__init__.py",
+      "sha": "652fe47e5eb24331c2ba19b23f1ed689e0dff98f",
+      "mode": "100644",
+      "bytes": 271
+    },
+    {
+      "path": "lowformer/models/utils/list.py",
+      "sha": "0bccb84ca561bcb4d7f8f4d1ce924a4092743fac",
+      "mode": "100644",
+      "bytes": 1389
+    },
+    {
+      "path": "lowformer/models/utils/network.py",
+      "sha": "643f1ea8cdeefe30fde8a44a35f1527236b85389",
+      "mode": "100644",
+      "bytes": 2388
+    },
+    {
+      "path": "lowformer/models/utils/random.py",
+      "sha": "45afe8dfe3f96bdf1562cbdfe81475fa7d42768b",
+      "mode": "100644",
+      "bytes": 2154
+    },
+    {
+      "path": "lowformer_model.py",
+      "sha": "c4024435a5accaf8b77408d01fd9b4288ba4b7b4",
+      "mode": "100644",
+      "bytes": 30688
+    },
+    {
+      "path": "model_prints copy/b0.txt",
+      "sha": "1cb86d00c233ace6475e107461e3c9ec9826d936",
+      "mode": "100644",
+      "bytes": 8463
+    },
+    {
+      "path": "model_prints copy/b1.txt",
+      "sha": "683af21bb84e5bd9d6e8d5ac789849ed861cb69a",
+      "mode": "100644",
+      "bytes": 8463
+    },
+    {
+      "path": "model_prints copy/b15.txt",
+      "sha": "971fe8ad9a4a4d4a1b4ee624ccbf547a2cc47180",
+      "mode": "100644",
+      "bytes": 8466
+    },
+    {
+      "path": "model_prints copy/b3.txt",
+      "sha": "968b65299f7c68039dc769200ddf13017a116c6a",
+      "mode": "100644",
+      "bytes": 10567
+    },
+    {
+      "path": "model_prints/b0.txt",
+      "sha": "1cb86d00c233ace6475e107461e3c9ec9826d936",
+      "mode": "100644",
+      "bytes": 8463
+    },
+    {
+      "path": "model_prints/b1.txt",
+      "sha": "683af21bb84e5bd9d6e8d5ac789849ed861cb69a",
+      "mode": "100644",
+      "bytes": 8463
+    },
+    {
+      "path": "model_prints/b15.txt",
+      "sha": "971fe8ad9a4a4d4a1b4ee624ccbf547a2cc47180",
+      "mode": "100644",
+      "bytes": 8466
+    },
+    {
+      "path": "model_prints/b3.txt",
+      "sha": "968b65299f7c68039dc769200ddf13017a116c6a",
+      "mode": "100644",
+      "bytes": 10567
+    },
+    {
+      "path": "other_models/FAT.py",
+      "sha": "9d8d22687524422033f789055c60fcf1a3175248",
+      "mode": "100644",
+      "bytes": 21190
+    },
+    {
+      "path": "other_models/coatnet.py",
+      "sha": "baa1649dfba3832502896a984397e8260adb1237",
+      "mode": "100644",
+      "bytes": 9780
+    },
+    {
+      "path": "other_models/edgevit.py",
+      "sha": "e65440cbf9e6c4c5197d1e468dbb045a7e1efb23",
+      "mode": "100644",
+      "bytes": 14457
+    },
+    {
+      "path": "other_models/efficientModulation.py",
+      "sha": "acb5ffa926d5900878cffd688c8c6177fb6b581b",
+      "mode": "100644",
+      "bytes": 21238
+    },
+    {
+      "path": "other_models/efficientformerv2.py",
+      "sha": "7b3022da25bbda984c193369f9239a6023da6703",
+      "mode": "100644",
+      "bytes": 26746
+    },
+    {
+      "path": "other_models/efficientvitmemory.py",
+      "sha": "85c4c35ae8c5819cf37915436aa24925548811e6",
+      "mode": "100644",
+      "bytes": 26539
+    },
+    {
+      "path": "other_models/fastvit.py",
+      "sha": "5f346a06f35ffa716d538ecf16fa58283bd67c52",
+      "mode": "100644",
+      "bytes": 170
+    },
+    {
+      "path": "other_models/fat_configs/FAT_b0.yaml",
+      "sha": "5ab2ecff174c02b3f10954cd2faacc73c2998d9b",
+      "mode": "100644",
+      "bytes": 440
+    },
+    {
+      "path": "other_models/fat_configs/FAT_b1.yaml",
+      "sha": "f2b5a061fcef345e3d6732468a4e01cc9a501eb6",
+      "mode": "100644",
+      "bytes": 439
+    },
+    {
+      "path": "other_models/fat_configs/FAT_b2.yaml",
+      "sha": "a495124f21a7c4931ce87350935398eaee316ef5",
+      "mode": "100644",
+      "bytes": 436
+    },
+    {
+      "path": "other_models/fat_configs/FAT_b3.yaml",
+      "sha": "47e2d98d24537f20782a22b736eee7cd21070caa",
+      "mode": "100644",
+      "bytes": 441
+    },
+    {
+      "path": "other_models/ffnet.py",
+      "sha": "771fbd1db112ccacb7d2c8989a6c1cf711771893",
+      "mode": "100644",
+      "bytes": 22806
+    },
+    {
+      "path": "other_models/ghostnetv2.py",
+      "sha": "5b00d21ccec169b202fdff7af5b065618cb41ae6",
+      "mode": "100644",
+      "bytes": 18573
+    },
+    {
+      "path": "other_models/inceptionFormer.py",
+      "sha": "4d7ad601f01228140f7ed7ae6d8867e6a8e3f336",
+      "mode": "100644",
+      "bytes": 26133
+    },
+    {
+      "path": "other_models/merge_conv_bn.py",
+      "sha": "74b6c49e0e11bfe7624ea2de89f0729d03eeb20c",
+      "mode": "100644",
+      "bytes": 4137
+    },
+    {
+      "path": "other_models/mobileone.py",
+      "sha": "92bbcc3fcaa9c75d744fef363611398909c6fc2f",
+      "mode": "100644",
+      "bytes": 17836
+    },
+    {
+      "path": "other_models/mobileone_repr.py",
+      "sha": "dc503dcee4db67abdf6605d4924bb98ed0369f99",
+      "mode": "100644",
+      "bytes": 15371
+    },
+    {
+      "path": "other_models/mobilevig.py",
+      "sha": "e70722f49a2fcf50261cfe19e7b0e2ec451e5b95",
+      "mode": "100644",
+      "bytes": 12910
+    },
+    {
+      "path": "other_models/pvtv2.py",
+      "sha": "05bfafc0b06fd9e50e5204eb7d326b53fa85760b",
+      "mode": "100644",
+      "bytes": 17755
+    },
+    {
+      "path": "other_models/repvit.py",
+      "sha": "390a7593c4bc0ac5bacd04711980c1d8993444a4",
+      "mode": "100644",
+      "bytes": 17740
+    },
+    {
+      "path": "other_models/shvit_temp.py",
+      "sha": "ee497091bc6d80dd098fdf18e98a9473b8f22224",
+      "mode": "100644",
+      "bytes": 11972
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "74754708f39130ebd6cb65745f4ec82ef54ffd2c",
+      "mode": "100644",
+      "bytes": 215
+    },
+    {
+      "path": "train_cls_model.py",
+      "sha": "12adbfe43a5346eda55b4931f5e1831fa8c56c51",
+      "mode": "100644",
+      "bytes": 6214
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

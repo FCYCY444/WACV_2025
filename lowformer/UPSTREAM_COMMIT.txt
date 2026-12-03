@@ -1,0 +1,6 @@
+Original source: https://github.com/altair199797/lowformer
+Resolved source: https://github.com/altair199797/lowformer
+Imported upstream SHA: 661dd347af51daf1dccbf18e0d48778de59e04af
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
