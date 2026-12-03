@@ -1,0 +1,6 @@
+Original source: https://github.com/ssi-research/DGH
+Resolved source: https://github.com/ssi-research/DGH
+Imported upstream SHA: 203490a8c4a309d1ba4902dc80eae03e0cb9f92d
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

@@ -1,0 +1,336 @@
+{
+  "folder": "DGH",
+  "repo": "ssi-research/DGH",
+  "resolved_repo": "ssi-research/DGH",
+  "status": "imported",
+  "upstream_commit": "203490a8c4a309d1ba4902dc80eae03e0cb9f92d",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "079f86bbe3a10be151f793b4ab026db41fae3f7bab9b3a602f048966c6e46b5d",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 52,
+  "code_file_count": 45,
+  "source_bytes": 2985883,
+  "example_file": "constants.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "d7ef2309b2c96e1ab979d71e0079f1c8c0d7cc2f",
+      "mode": "100644",
+      "bytes": 5983
+    },
+    {
+      "path": "brecq/LICENSE",
+      "sha": "aeef76864c89c0aa8382d04c68b639e4b363c54e",
+      "mode": "100644",
+      "bytes": 1066
+    },
+    {
+      "path": "brecq/README.md",
+      "sha": "66e894b73d946febe62b1dbb7bf87b6e9ab22f79",
+      "mode": "100644",
+      "bytes": 1206
+    },
+    {
+      "path": "brecq/__init__.py",
+      "sha": "62f954a727bcf547750e8f8f3e00928d18a094ca",
+      "mode": "100644",
+      "bytes": 387
+    },
+    {
+      "path": "brecq/brecq.py",
+      "sha": "d91af528e6d830f3c770f6b2841cc725459e7d67",
+      "mode": "100644",
+      "bytes": 6167
+    },
+    {
+      "path": "brecq/data/__init__.py",
+      "sha": "62f954a727bcf547750e8f8f3e00928d18a094ca",
+      "mode": "100644",
+      "bytes": 387
+    },
+    {
+      "path": "brecq/data/imagenet.py",
+      "sha": "1c33923cfd7a5eaf230b500c11ea913569baf16c",
+      "mode": "100644",
+      "bytes": 2143
+    },
+    {
+      "path": "brecq/hubconf.py",
+      "sha": "f251bf0743d39b717647fc3ee79420f22184355a",
+      "mode": "100644",
+      "bytes": 3200
+    },
+    {
+      "path": "brecq/linklink/__init__.py",
+      "sha": "62f954a727bcf547750e8f8f3e00928d18a094ca",
+      "mode": "100644",
+      "bytes": 387
+    },
+    {
+      "path": "brecq/linklink/dist_helper.py",
+      "sha": "f9ebaa28368ccc5797b3023667be5b49bd8804d9",
+      "mode": "100644",
+      "bytes": 5145
+    },
+    {
+      "path": "brecq/linklink/log_helper.py",
+      "sha": "d761ed3434c2f527196a13dd69f814c6f6e17791",
+      "mode": "100644",
+      "bytes": 1518
+    },
+    {
+      "path": "brecq/models/__init__.py",
+      "sha": "62f954a727bcf547750e8f8f3e00928d18a094ca",
+      "mode": "100644",
+      "bytes": 387
+    },
+    {
+      "path": "brecq/models/mnasnet.py",
+      "sha": "fd740152d1a54769fbb5ed25530384047f0b0258",
+      "mode": "100644",
+      "bytes": 5411
+    },
+    {
+      "path": "brecq/models/mobilenetv2.py",
+      "sha": "b89a0ca11a740caa89bdf049592faffcca1e4154",
+      "mode": "100644",
+      "bytes": 4886
+    },
+    {
+      "path": "brecq/models/regnet.py",
+      "sha": "efb4c8e799127deea8d65f67e4d454c712019b37",
+      "mode": "100644",
+      "bytes": 15076
+    },
+    {
+      "path": "brecq/models/resnet.py",
+      "sha": "302f48fd8dc1d8628c9162ffc626758743d362bb",
+      "mode": "100644",
+      "bytes": 10355
+    },
+    {
+      "path": "brecq/models/utils.py",
+      "sha": "62f954a727bcf547750e8f8f3e00928d18a094ca",
+      "mode": "100644",
+      "bytes": 387
+    },
+    {
+      "path": "brecq/quant/__init__.py",
+      "sha": "62f954a727bcf547750e8f8f3e00928d18a094ca",
+      "mode": "100644",
+      "bytes": 387
+    },
+    {
+      "path": "brecq/quant/adaptive_rounding.py",
+      "sha": "2f59cefe4ee5c667349d941d3540775f8cee0c9e",
+      "mode": "100644",
+      "bytes": 3290
+    },
+    {
+      "path": "brecq/quant/block_recon.py",
+      "sha": "01a072d128faee6b1638556bfc25f8514161d19a",
+      "mode": "100644",
+      "bytes": 8753
+    },
+    {
+      "path": "brecq/quant/data_utils.py",
+      "sha": "8c1098bf4c6d102ddee24dce4154bf7cc197d39b",
+      "mode": "100644",
+      "bytes": 8355
+    },
+    {
+      "path": "brecq/quant/fold_bn.py",
+      "sha": "eb97361165ef081afe3639a41783b9e56f2aea45",
+      "mode": "100644",
+      "bytes": 3134
+    },
+    {
+      "path": "brecq/quant/layer_recon.py",
+      "sha": "6008017f3c23bcee036f2276bf261232e30efd78",
+      "mode": "100644",
+      "bytes": 7514
+    },
+    {
+      "path": "brecq/quant/quant_block.py",
+      "sha": "0d5d2f2e9a747d1d2329a488b3a113f7dc7061d9",
+      "mode": "100644",
+      "bytes": 7796
+    },
+    {
+      "path": "brecq/quant/quant_layer.py",
+      "sha": "4b4e832aef1601aa6024ef8ab08a29db94e3c315",
+      "mode": "100644",
+      "bytes": 9149
+    },
+    {
+      "path": "brecq/quant/quant_model.py",
+      "sha": "b4420acdf7ef6d38d7e00acb325053621ce57ba6",
+      "mode": "100644",
+      "bytes": 3745
+    },
+    {
+      "path": "constants.py",
+      "sha": "a79e617990dc63a5057d3ecd0e52493f46baa834",
+      "mode": "100644",
+      "bytes": 1743
+    },
+    {
+      "path": "data_loaders/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "data_loaders/calibration_dataset.py",
+      "sha": "b9cdd4001dd34b5459b9d429972c9118b74cec57",
+      "mode": "100644",
+      "bytes": 2793
+    },
+    {
+      "path": "data_loaders/data_loaders.py",
+      "sha": "ac5e06974bf6aa8f23d3e1ead251f38a0f1ce776",
+      "mode": "100644",
+      "bytes": 8551
+    },
+    {
+      "path": "dgh/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "dgh/data_generation.py",
+      "sha": "31ea8d4d401c019afc0aa27d9e74f89ed576fe49",
+      "mode": "100644",
+      "bytes": 8841
+    },
+    {
+      "path": "dgh/default_functions.py",
+      "sha": "bbbbefab4c817e0f4490575f3c22cf255a35a1d8",
+      "mode": "100644",
+      "bytes": 3489
+    },
+    {
+      "path": "dgh/image_pipeline.py",
+      "sha": "14a70fe66de5b05b8088c93c2b0ed1058ee61f06",
+      "mode": "100644",
+      "bytes": 4951
+    },
+    {
+      "path": "dgh/layer_weighting_functions.py",
+      "sha": "d09e5946b3e9e0325d92d285b82fd4322e6d9435",
+      "mode": "100644",
+      "bytes": 1522
+    },
+    {
+      "path": "dgh/lr_scheduler.py",
+      "sha": "c6b7769fa4d66f928b69e2712263eee7bcbc4233",
+      "mode": "100644",
+      "bytes": 9491
+    },
+    {
+      "path": "dgh/model_info_exctractors.py",
+      "sha": "e56cc3d15df1257897e7ecda0634399513e98071",
+      "mode": "100644",
+      "bytes": 12572
+    },
+    {
+      "path": "dgh/optimization_utils.py",
+      "sha": "652b1c1054237674083efa0725dd35f58c9e101e",
+      "mode": "100644",
+      "bytes": 22096
+    },
+    {
+      "path": "dgh/output_loss.py",
+      "sha": "dd5eee2d7f89a5d4f5198067765492fe53aa2968",
+      "mode": "100644",
+      "bytes": 2939
+    },
+    {
+      "path": "image_processing_utils.py",
+      "sha": "1e6aeeebfab40e51d58f19c39cc3f11cc8679c05",
+      "mode": "100644",
+      "bytes": 3217
+    },
+    {
+      "path": "images/resnet18_generated_images_1k.png",
+      "sha": "d3b8c8a755f2e7dac3b6f31a7a3f57cbf66acaab",
+      "mode": "100644",
+      "bytes": 1441715
+    },
+    {
+      "path": "images/resnet18_generated_images_40k.png",
+      "sha": "7cca1be33f8d212a15a7a0e1dc1dfdc1d0011799",
+      "mode": "100644",
+      "bytes": 1308509
+    },
+    {
+      "path": "main.py",
+      "sha": "1f3482be471ebb85e111c7a17d8eb25440f274af",
+      "mode": "100644",
+      "bytes": 9392
+    },
+    {
+      "path": "model_evaluation/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "model_evaluation/classification_accuracy.py",
+      "sha": "e3e0f916c6ea4295d5159503bfb8682f26dc61fe",
+      "mode": "100644",
+      "bytes": 3478
+    },
+    {
+      "path": "model_params/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "model_params/model_configs.py",
+      "sha": "41de62ada421a5b656524cfab8cd2a4aae2a5fe3",
+      "mode": "100644",
+      "bytes": 3350
+    },
+    {
+      "path": "model_params/model_dict.py",
+      "sha": "4f6f266ed1230b2b6c2eb095523f560519207fad",
+      "mode": "100644",
+      "bytes": 1020
+    },
+    {
+      "path": "model_params/model_graph_reader.py",
+      "sha": "aa119c645c440535d26c4470702f1b4209e4b83e",
+      "mode": "100644",
+      "bytes": 5814
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "9cd55b455dd3aa6139089937fcf89bc6789853a8",
+      "mode": "100644",
+      "bytes": 42
+    },
+    {
+      "path": "utils.py",
+      "sha": "1fd95fbeeccb8984c887b7f5690107629be54723",
+      "mode": "100644",
+      "bytes": 2787
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
