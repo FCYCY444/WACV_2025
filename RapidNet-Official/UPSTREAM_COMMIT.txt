@@ -1,0 +1,6 @@
+Original source: https://github.com/mmunir127/RapidNet-Official
+Resolved source: https://github.com/mmunir127/RapidNet-Official
+Imported upstream SHA: 74c70715b6c34e61fbc5aeaa2f6bf51a97cb77ee
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
