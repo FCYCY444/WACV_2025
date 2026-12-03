@@ -1,0 +1,6 @@
+Original source: https://github.com/mkang315/PK-YOLO
+Resolved source: https://github.com/mkang315/PK-YOLO
+Imported upstream SHA: 94655feddefa184fd8b0fb0587da38c2f0858ae7
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
