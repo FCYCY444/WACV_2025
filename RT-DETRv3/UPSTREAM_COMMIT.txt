@@ -1,0 +1,6 @@
+Original source: https://github.com/clxia12/RT-DETRv3
+Resolved source: https://github.com/clxia12/RT-DETRv3
+Imported upstream SHA: 349e7d99a5065e7b684118912e6a74178d4f4625
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
