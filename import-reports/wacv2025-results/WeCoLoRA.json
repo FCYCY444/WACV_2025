@@ -1,0 +1,240 @@
+{
+  "folder": "WeCoLoRA",
+  "repo": "dianagrigore/WeCoLoRA",
+  "resolved_repo": "dianagrigore/WeCoLoRA",
+  "status": "imported",
+  "upstream_commit": "6888dd58eacf5c0008a8e620d391134ca869c110",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "442f55e3fc62dd95e37a31ebf9b1e90c05c26c240824da887ca0cffba7502a2a",
+  "scope_paths": [],
+  "license_label": "CC-BY-NC-4.0",
+  "source_file_count": 36,
+  "code_file_count": 30,
+  "source_bytes": 7993734,
+  "example_file": "mae/main_finetune.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "License.txt",
+      "sha": "fc499a762021e7edcec2d7ecfb0d9148d949a53c",
+      "mode": "100644",
+      "bytes": 19338
+    },
+    {
+      "path": "README.md",
+      "sha": "cb3ed24fec2e78293474169ea1316a2be411f61c",
+      "mode": "100644",
+      "bytes": 7142
+    },
+    {
+      "path": "commands/commands_distillation.md",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "commands/commands_linear_probing.md",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "figures/fig_main.png",
+      "sha": "9635d88af4f8d093b6ffe4b129a76d853bd6dff9",
+      "mode": "100644",
+      "bytes": 644449
+    },
+    {
+      "path": "mae/datasets/cxr_dataset.py",
+      "sha": "f1867406f1646b07496116e0d21244e69d22e2bc",
+      "mode": "100644",
+      "bytes": 2393
+    },
+    {
+      "path": "mae/datasets/dataset_folders/dataset_folder_with_path.py",
+      "sha": "33aacd7b5749cbca8949cc030662dde262f3cc34",
+      "mode": "100644",
+      "bytes": 3780
+    },
+    {
+      "path": "mae/datasets/dataset_folders/image_folder_with_ratio.py",
+      "sha": "351b524e31a8cb69c0165411b3b39de675469c77",
+      "mode": "100644",
+      "bytes": 3253
+    },
+    {
+      "path": "mae/datasets/medical_dataset.py",
+      "sha": "b80d615ec96affb52ac559a894381f80e42079e8",
+      "mode": "100644",
+      "bytes": 5853
+    },
+    {
+      "path": "mae/datasets/rsna_dataset.py",
+      "sha": "3cd6fa1e4e59e79071b69a9a7e37a24e636de0d3",
+      "mode": "100644",
+      "bytes": 5131
+    },
+    {
+      "path": "mae/datasets/satellite_dataset.py",
+      "sha": "15f2ebdfa7c8dab8a4e699897160766f6ac635cd",
+      "mode": "100644",
+      "bytes": 2147
+    },
+    {
+      "path": "mae/engines/engine_finetune.py",
+      "sha": "3ce574ad4ea967bbf560fc225cd484da6bd4a9c7",
+      "mode": "100644",
+      "bytes": 7859
+    },
+    {
+      "path": "mae/engines/engine_kd.py",
+      "sha": "fc98f40da477ea87b933b7433345b98e00b891a6",
+      "mode": "100644",
+      "bytes": 4083
+    },
+    {
+      "path": "mae/engines/engine_pretrain.py",
+      "sha": "de05c1f93c61177e817fe8f1bf3e4cd4f7aba2cf",
+      "mode": "100644",
+      "bytes": 3400
+    },
+    {
+      "path": "mae/main_finetune.py",
+      "sha": "abcc487b6f9f42618e816258134b422294eb3427",
+      "mode": "100644",
+      "bytes": 17496
+    },
+    {
+      "path": "mae/main_linprobe.py",
+      "sha": "df4b91ab4989c853128ac715dc8113fec8edf066",
+      "mode": "100644",
+      "bytes": 21887
+    },
+    {
+      "path": "mae/main_standard_kd.py",
+      "sha": "50a559b0e17445e0b59df0e566f1c6bd45a2f0ca",
+      "mode": "100644",
+      "bytes": 12067
+    },
+    {
+      "path": "mae/models/deit_models.py",
+      "sha": "aa8bc187bc2c1a1b19e7c448d7cf01538f4257cb",
+      "mode": "100644",
+      "bytes": 9372
+    },
+    {
+      "path": "mae/models/models_mae.py",
+      "sha": "0b9267b20ff9aad082ff7a227975515d5cd58c75",
+      "mode": "100644",
+      "bytes": 44296
+    },
+    {
+      "path": "mae/models/models_vit.py",
+      "sha": "29a172283c692aa9be131ed21724e9cdc4fd39fe",
+      "mode": "100644",
+      "bytes": 7767
+    },
+    {
+      "path": "mae/parameter_update_techniques/dora_layers.py",
+      "sha": "462da64235ed3d0c3d7d1ce775472f4cf6b5d48d",
+      "mode": "100644",
+      "bytes": 6976
+    },
+    {
+      "path": "mae/parameter_update_techniques/lora_layers.py",
+      "sha": "ff1ded7b481bf9330b6967cb7bb1c01c367fcbe5",
+      "mode": "100644",
+      "bytes": 9278
+    },
+    {
+      "path": "mae/util/crop.py",
+      "sha": "fcb26125cca771791b0c5eea2f1c1fabcca0348b",
+      "mode": "100644",
+      "bytes": 1361
+    },
+    {
+      "path": "mae/util/datasets.py",
+      "sha": "3fa18bbe2ac20bd05a9c08ae1ed03399e3f2b7c4",
+      "mode": "100644",
+      "bytes": 2880
+    },
+    {
+      "path": "mae/util/lars.py",
+      "sha": "509c5f65b7f68423343121d5676d05ce32d5a6c0",
+      "mode": "100644",
+      "bytes": 1851
+    },
+    {
+      "path": "mae/util/lr_decay.py",
+      "sha": "7fa11f1c581190f1a93c24c7dedde60804ab980b",
+      "mode": "100644",
+      "bytes": 2461
+    },
+    {
+      "path": "mae/util/lr_sched.py",
+      "sha": "9e07a138cee42819c1fa42e0048f565bbd775685",
+      "mode": "100644",
+      "bytes": 1012
+    },
+    {
+      "path": "mae/util/misc.py",
+      "sha": "cb3dd7046e507ae42324d23b637c91652a52d687",
+      "mode": "100644",
+      "bytes": 11455
+    },
+    {
+      "path": "mae/util/pos_embed.py",
+      "sha": "2bce1ed17f56b1f44dfe091681d92d5551ef63f4",
+      "mode": "100644",
+      "bytes": 4078
+    },
+    {
+      "path": "notebooks/compare_features.ipynb",
+      "sha": "1f712560bc820953bd3bcada66d0b3eb2d7e8555",
+      "mode": "100644",
+      "bytes": 6697
+    },
+    {
+      "path": "notebooks/compute_stats_satellite.ipynb",
+      "sha": "341162246ed7c46d52b5575278e400e2930bd084",
+      "mode": "100644",
+      "bytes": 1086328
+    },
+    {
+      "path": "notebooks/convert_mae_to_transunet.ipynb",
+      "sha": "43f8ee75e7d1c507266152378e21b93c6ff1b4cb",
+      "mode": "100644",
+      "bytes": 38879
+    },
+    {
+      "path": "notebooks/mae_visualize_satellite.ipynb",
+      "sha": "107e832b44728e0a8b5b266514315ee3350c9afc",
+      "mode": "100644",
+      "bytes": 1441203
+    },
+    {
+      "path": "notebooks/mean_stddev_satellite.ipynb",
+      "sha": "5dc1af8dba19ff8311593221c39209edff1b2212",
+      "mode": "100644",
+      "bytes": 1003517
+    },
+    {
+      "path": "notebooks/visualize_WeCoLoRa.ipynb",
+      "sha": "e12491910ef0b837ff158e0b80b7de1736d311a2",
+      "mode": "100644",
+      "bytes": 3550761
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "5be20c03b1c4358a813eb560433ef9f6452bf4d9",
+      "mode": "100644",
+      "bytes": 3284
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
