@@ -1,0 +1,6 @@
+Original source: https://github.com/eceo-epfl/ScaleProtoSeg
+Resolved source: https://github.com/eceo-epfl/ScaleProtoSeg
+Imported upstream SHA: 457d07c1e131ef067898ae1264db085073516b11
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
